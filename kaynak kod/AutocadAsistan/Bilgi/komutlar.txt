@@ -1,0 +1,1293 @@
+; Biçim:
+; # KOMUT | Türkçe adı | kısayol | grup
+; d: ne yapar        w: ne zaman kullanılır     s: adım (sırayla)
+; i: ipucu           k: anahtar kökler          q: örnek sorular
+; r: ilgili komutlar p: 1 = önceden seçili nesneyi kullanır
+
+# LINE | Çizgi | L | Çizim
+d: İki nokta arasına düz çizgi çizer. Durdurana kadar uç uca yeni parçalar ekler; her parça ayrı bir nesnedir.
+w: Tek tek düz çizgiler gerekiyorsa
+s: L yazıp Enter'a bas.
+s: Başlangıç noktasına tıkla.
+s: Fareyle yönü göster, uzunluğu yaz (örneğin 500) ve Enter'a bas.
+s: Bitirmek için Enter ya da Esc. Şekli başlangıca kapatmak için C yazıp Enter.
+i: F8 (Ortho) açıkken çizgi yalnızca yatay ve düşey gider; duvar ve aks çizerken çok işe yarar.
+k: çiz, çizgi, doğru, düz, hat, line
+q: çizgi nasıl çizilir | düz çizgi çizmek istiyorum | belirli uzunlukta çizgi çizmek istiyorum | 5 metre çizgi nasıl çizerim | line komutu ne işe yarar | doğru çizmek
+r: PLINE, XLINE, OFFSET
+
+# PLINE | Birleşik çizgi (polyline) | PL | Çizim
+d: Birbirine bağlı parçalardan oluşan TEK nesne çizer. İçinde yay olabilir, kalınlık verilebilir.
+w: Çizginin tek parça kalmasını, alanını ölçmeyi ya da kalınlık vermeyi istiyorsan
+s: PL yazıp Enter'a bas, ilk noktaya tıkla.
+s: Köşeleri sırayla göster ya da uzunluk yaz.
+s: Yay çizmek için A, düz çizgiye dönmek için L yaz. Kalınlık için W yaz.
+s: Şekli kapatmak için C, bitirmek için Enter.
+i: Donatı çubuğunu W ile kalınlık vererek (örneğin 1.6) tek polyline olarak çizebilirsin.
+k: polyline, pline, birleşik, bağlı, tek parça, sürekli, kalın çizgi, donatı, demir
+q: birleşik çizgi çizmek istiyorum | tek parça halinde çizgi çizmek | kalın çizgi nasıl çizilir | polyline nedir | çizgiler ayrı ayrı oluyor tek nesne olsun | donatı çubuğu nasıl çizilir
+r: LINE, PEDIT, JOIN, DONUT
+
+# CIRCLE | Çember | C | Çizim
+d: Merkez ve yarıçap vererek çember çizer. Çap, 2 nokta, 3 nokta ve teğet seçenekleri de vardır.
+w: Yuvarlak kolon, delik ya da aks balonu çiziyorsan
+s: C yazıp Enter'a bas.
+s: Merkez noktasına tıkla.
+s: Yarıçapı yazıp Enter'a bas. Çap girmek için önce D yaz.
+i: Merkezi bilmiyorsan komutun başında 2P (çapın iki ucu) ya da 3P (üç nokta) yaz.
+k: çember, daire, yuvarlak, halka, circle
+q: çember nasıl çizilir | daire çizmek istiyorum | yuvarlak kolon çizmek | çapını bildiğim daire nasıl çizilir | aks balonu çizmek
+r: ARC, ELLIPSE, DONUT, POLYGON
+
+# ARC | Yay | A | Çizim
+d: Çemberin bir parçası olan yay çizer. Varsayılan yöntem üç noktadır.
+w: Kapı açılışı ya da eğri bir kenar çiziyorsan
+s: A yazıp Enter'a bas.
+s: Sırayla başlangıç noktasını, yay üzerinde bir noktayı ve bitiş noktasını göster.
+s: Merkezden çizmek için komutun başında C yaz.
+i: Üç nokta dışındaki yöntemlerde yay saat yönünün tersine çizilir. Ters tarafa çiziyorsa Ctrl tuşunu basılı tut.
+k: yay, kavis, eğri, kemer, arc, kapı açılış
+q: yay nasıl çizilir | kapı açılışı nasıl çizilir | kavisli çizgi çizmek istiyorum | kemer çizmek
+r: CIRCLE, FILLET, SPLINE
+
+# RECTANG | Dikdörtgen | REC | Çizim
+d: İki köşesini vererek dikdörtgen çizer. Sonuç tek bir kapalı polyline olur.
+w: Kolon, kiriş kesiti, oda ya da pafta çerçevesi çiziyorsan
+s: REC yazıp Enter'a bas, ilk köşeye tıkla.
+s: Ölçüyü 25,50 biçiminde yazıp Enter'a bas (en,boy).
+s: Eğik çizmek için ilk köşeden sonra R yazıp açıyı gir.
+i: Dinamik giriş (F12) kapalıysa ikinci köşeyi @25,50 olarak yaz. Dört kenarı ayrı çizgilere çevirmek için EXPLODE kullan.
+k: dikdörtgen, kare, kutu, kolon, çerçeve, rectangle, rectang
+q: dikdörtgen nasıl çizilir | kare çizmek istiyorum | 25x50 kolon çizmek istiyorum | ölçülü dikdörtgen çizmek | kiriş kesiti çizmek
+r: POLYGON, PLINE, EXPLODE, OFFSET
+
+# POLYGON | Düzgün çokgen | POL | Çizim
+d: Kenarları eşit çokgen (üçgen, altıgen, sekizgen) çizer.
+w: Üçgen ya da altıgen gibi eşit kenarlı bir şekil gerekiyorsa
+s: POL yazıp Enter'a bas, kenar sayısını gir.
+s: Merkeze tıkla.
+s: I (çemberin içine) ya da C (çemberin dışına) seçeneğini seç, yarıçapı gir.
+k: çokgen, üçgen, altıgen, beşgen, sekizgen, polygon
+q: altıgen nasıl çizilir | üçgen çizmek istiyorum | çokgen çizmek
+r: RECTANG, CIRCLE
+
+# ELLIPSE | Elips | EL | Çizim
+d: İki eksenini vererek elips çizer.
+w: Oval bir şekil gerekiyorsa
+s: EL yazıp Enter'a bas.
+s: Bir eksenin iki ucunu göster.
+s: Diğer eksenin yarı uzunluğunu gir.
+k: elips, oval, ellipse
+q: elips nasıl çizilir | oval şekil çizmek istiyorum
+r: CIRCLE, ARC
+
+# HATCH | Tarama | H | Çizim
+d: Kapalı bir alanın içini desenle ya da düz renkle doldurur.
+w: Beton kesiti, toprak, duvar ya da zemin gibi alanları işaretlemek istiyorsan
+s: H yazıp Enter'a bas; şeritte Hatch Creation sekmesi açılır.
+s: Deseni seç: beton için AR-CONC, kesit için ANSI31, toprak için EARTH, düz dolgu için SOLID.
+s: Alanın içine tıkla (Pick Points).
+s: Desen çok sık ya da seyrekse Scale değerini değiştir, sonra Enter.
+i: "Sınır bulunamadı" uyarısı alıyorsan alan tam kapalı değildir; köşelerdeki boşlukları FILLET ya da JOIN ile kapat.
+k: tarama, tara, doldur, dolgu, desen, boya, hatch, beton, toprak, içini
+q: beton taraması nasıl yapılır | alanın içini doldurmak istiyorum | tarama yapmak istiyorum | kesiti taramak | içini boyamak istiyorum | toprak deseni nasıl eklenir | alanı renklendirmek
+r: HATCHEDIT, GRADIENT, BOUNDARY
+
+# BOUNDARY | Sınır oluştur | BO | Çizim
+d: Tıkladığın kapalı bölgenin çevresini tek bir polyline olarak çıkarır.
+w: Ayrı çizgilerle çevrili bir bölgenin alanına ya da çevresine ihtiyacın varsa
+s: BO yazıp Enter'a bas.
+s: Pick Points düğmesine bas, bölgenin içine tıkla ve Enter'a bas.
+s: Oluşan polyline'ı seçip Ctrl+1 ile alanını oku.
+i: Oda metrajı çıkarırken çok pratiktir.
+k: sınır, boundary, çevre çıkar, kapalı bölge
+q: kapalı bölgenin sınırını çıkarmak | odanın çevresinden polyline oluşturmak | sınır oluşturmak istiyorum
+r: AREA, HATCH, PEDIT
+
+# SPLINE | Serbest eğri | SPL | Çizim
+d: Verdiğin noktalardan geçen yumuşak bir eğri çizer.
+w: Arazi çizgisi ya da eşyükselti eğrisi gibi düzensiz bir eğri gerekiyorsa
+s: SPL yazıp Enter'a bas.
+s: Eğrinin geçeceği noktalara sırayla tıkla.
+s: Enter ile bitir.
+i: Noktaları sonradan mavi tutamaçlardan sürükleyebilirsin.
+k: spline, serbest eğri, yumuşak, arazi, eşyükselti, kıvrım
+q: eğri çizgi çizmek istiyorum | arazi çizgisi nasıl çizilir | serbest eğri çizmek | eşyükselti eğrisi çizmek
+r: ARC, PLINE
+
+# XLINE | Sonsuz yardımcı çizgi | XL | Çizim
+d: İki yöne sonsuza kadar giden yardımcı çizgi çizer.
+w: Aks ya da hizalama için geçici kılavuz çizgi istiyorsan
+s: XL yazıp Enter'a bas.
+s: Yatay için H, düşey için V, belli açı için A yaz.
+s: Geçeceği noktalara tıkla, Enter ile bitir.
+i: Yardımcı çizgileri ayrı bir katmana koy; iş bitince katmanı kapatırsın.
+k: sonsuz, yardımcı, kılavuz, hizalama, xline, konstrüksiyon
+q: yardımcı çizgi çizmek istiyorum | sonsuz çizgi nasıl çizilir | hizalama çizgisi
+r: RAY, LINE, OFFSET
+
+# POINT | Nokta | PO | Çizim
+d: Çizime nokta koyar.
+w: Bir yeri işaretlemek istiyorsan
+s: PO yazıp Enter'a bas ve noktanın yerine tıkla.
+s: Nokta görünmüyorsa PTYPE yaz ve daha belirgin bir işaret seç.
+k: nokta, point, işaretle
+q: nokta koymak istiyorum | nokta nasıl eklenir | koyduğum nokta görünmüyor
+r: PTYPE, DIVIDE, MEASURE
+
+# DIVIDE | Eşit parçaya böl | DIV | Çizim
+d: Bir nesneyi istediğin sayıda eşit parçaya ayıran noktalar koyar. Nesneyi kesmez.
+w: Parça SAYISINI biliyorsan (örneğin 5 eşit açıklık)
+s: DIV yazıp Enter'a bas, nesneyi seç.
+s: Kaç parçaya bölüneceğini yaz ve Enter'a bas.
+s: Noktalar görünmüyorsa PTYPE ile nokta biçimini değiştir.
+i: Noktalara yakalanmak için OSNAP ayarlarında Node seçeneğini aç.
+k: eşit parça, böl, eşit aralık, divide, eşit böl
+q: çizgiyi eşit parçalara bölmek istiyorum | 5 eşit parçaya bölmek | çizgiyi 3 e bölmek | eşit aralıklarla nokta koymak
+r: MEASURE, ARRAYPATH, PTYPE
+
+# MEASURE | Eşit aralıkla işaretle | ME | Çizim
+d: Nesne üzerine verdiğin uzunluk aralığıyla noktalar koyar.
+w: Aralığın UZUNLUĞUNU biliyorsan (örneğin her 20 cm'de bir etriye)
+s: ME yazıp Enter'a bas, nesneyi başlangıç tarafından seç.
+s: Aralık uzunluğunu yaz ve Enter'a bas.
+i: Uzunluk ölçmek için bu komut değil, DIST kullanılır; adı yanıltıcıdır.
+k: aralıkla, belirli mesafede, etriye aralığı
+q: her 20 cm de bir nokta koymak | belirli aralıklarla işaretlemek | etriye aralığı işaretlemek
+r: DIVIDE, DIST, ARRAYPATH
+
+# DONUT | Dolu halka | DO | Çizim
+d: İçi dolu halka ya da dolu daire çizer.
+w: Kesitte donatı çubuğunu dolu daire olarak göstermek istiyorsan
+s: DO yazıp Enter'a bas.
+s: İç çapa 0, dış çapa donatı çapını yaz (cm ile çiziyorsan Ø16 için 1.6).
+s: Donatıların yerine sırayla tıkla, Enter ile bitir.
+i: Kiriş ve kolon kesitinde boyuna donatı için en hızlı yöntem budur.
+k: donut, dolu daire, dolu çember, donatı kesit, halka, demir kesit
+q: donatı kesiti nasıl çizilir | içi dolu daire çizmek istiyorum | kolon kesitinde donatı göstermek | dolu yuvarlak çizmek
+r: CIRCLE, HATCH, PLINE
+
+# WIPEOUT | Maske | | Çizim
+d: Arkasındakileri gizleyen boş bir alan oluşturur.
+w: Yazının altındaki çizgi ya da taramayı silmeden gizlemek istiyorsan
+s: WIPEOUT yazıp Enter'a bas.
+s: Gizlenecek alanın köşelerini göster, Enter ile kapat.
+s: Yazı maskenin altında kaldıysa yazıyı seçip DRAWORDER ile öne al.
+k: maske, gizle, arkasını kapat, wipeout, örtü
+q: yazının arkasındaki çizgileri gizlemek | arkasını kapatmak istiyorum
+r: DRAWORDER, MTEXT
+
+# REVCLOUD | Revizyon bulutu | | Çizim
+d: Değişen yeri işaretlemek için bulut şeklinde çerçeve çizer.
+w: Çizimde bir değişikliği ya da hatayı işaretlemek istiyorsan
+s: REVCLOUD yazıp Enter'a bas.
+s: R (dikdörtgen) yaz ve iki köşe göster.
+k: bulut, revizyon, işaretle, revcloud
+q: revizyon bulutu nasıl çizilir | değişen yeri bulut içine almak
+r: MLEADER, MTEXT
+
+# MLINE | Çift çizgi | ML | Çizim
+d: Aynı anda birbirine paralel iki ya da daha çok çizgi çizer.
+w: Duvarı tek seferde iki çizgiyle çizmek istiyorsan
+s: ML yazıp Enter'a bas.
+s: S yazıp duvar kalınlığını gir (örneğin 20).
+s: J yazıp hizalamayı seç: T üstten, Z ortadan, B alttan.
+s: Duvarın köşelerini sırayla göster, C ile kapat ya da Enter ile bitir.
+i: Duvar kesişimlerini düzeltmek için çift çizgiye iki kez tıkla. Sık değiştireceğin planlarda LINE + OFFSET daha esnektir.
+k: çift çizgi, duvar, paralel iki, mline, multiline
+q: duvar nasıl çizilir | çift çizgi çizmek istiyorum | 20 lik duvar çizmek | iki paralel çizgi birden çizmek
+r: OFFSET, LINE, TRIM
+
+# REGION | Bölge | REG | Çizim
+d: Kapalı bir şekli, alanı ve atalet momenti hesaplanabilen bir yüzeye çevirir.
+w: Kesitin ağırlık merkezi ya da atalet momenti gerekiyorsa
+s: REG yazıp Enter'a bas, kapalı şekli seçip Enter'a bas.
+s: MASSPROP yazıp bölgeyi seç; alan, ağırlık merkezi ve atalet momentleri listelenir.
+i: Mukavemet ve betonarme derslerindeki kesit hesaplarını kontrol etmek için çok kullanışlıdır.
+k: bölge, region, atalet, ağırlık merkezi, kesit özellik, massprop
+q: atalet momenti nasıl bulunur | kesitin ağırlık merkezini bulmak | bölge oluşturmak
+r: BOUNDARY, AREA, UNION
+
+# MOVE | Taşı | M | Değiştirme
+d: Nesneleri bir yerden başka bir yere taşır.
+w: Nesnenin yerini değiştirmek istiyorsan
+s: M yazıp Enter'a bas, nesneleri seçip Enter'a bas.
+s: Taban noktasına tıkla (nesneyi tutacağın yer).
+s: Yeni yere tıkla ya da yön gösterip mesafeyi yaz.
+p: 1
+k: taşı, yer değiştir, kaydır, götür, move, konum
+q: nesneyi taşımak istiyorum | bunu başka yere almak istiyorum | seçili nesneyi 50 birim sağa kaydırmak | yerini değiştirmek | nesneyi sola kaydırmak | nesnenin konumunu ayarlamak
+r: COPY, ALIGN, STRETCH
+
+# COPY | Kopyala | CO | Değiştirme
+d: Nesnelerin kopyasını çıkarır; art arda birden çok kopya koyabilirsin.
+w: Aynı nesneden bir ya da birkaç tane daha gerekiyorsa
+s: CO yazıp Enter'a bas, nesneleri seçip Enter'a bas.
+s: Taban noktasına tıkla.
+s: Kopyaların yerine sırayla tıkla, Enter ile bitir.
+i: Eşit aralıklı çok sayıda kopya için komut içinde A (Array) yaz ya da ARRAYRECT kullan. Başka bir dosyaya kopyalamak için Ctrl+Shift+C (COPYBASE) kullan.
+p: 1
+k: kopyala, çoğalt, aynısından, copy, tekrarla
+q: nesneyi kopyalamak istiyorum | aynı kolondan bir tane daha | çoğaltmak istiyorum | seçili nesneyi kopyala
+r: ARRAYRECT, MIRROR, COPYBASE, OFFSET
+
+# ROTATE | Döndür | RO | Değiştirme
+d: Nesneleri bir nokta etrafında döndürür.
+w: Nesnenin açısını değiştirmek istiyorsan
+s: RO yazıp Enter'a bas, nesneleri seçip Enter'a bas.
+s: Dönme merkezine tıkla.
+s: Açıyı yaz (90, saat yönünün tersine döndürür; -90 saat yönünde).
+i: Açıyı bilmiyorsan R (Reference) yaz ve önce şimdiki, sonra istediğin doğrultuyu göster.
+p: 1
+k: döndür, çevir, açı, eğik, rotate, yan yatır
+q: nesneyi döndürmek istiyorum | 90 derece çevirmek | seçili nesneyi 45 derece döndür | çizimi döndürmek istiyorum | yazıyı dik çevirmek
+r: ALIGN, MIRROR
+
+# SCALE | Ölçekle (orantılı büyüt / küçült) | SC | Değiştirme
+d: Nesneleri en-boy oranını bozmadan büyütür ya da küçültür.
+w: Nesneyi orantılı biçimde büyütmek ya da küçültmek istiyorsan
+s: SC yazıp Enter'a bas, nesneleri seçip Enter'a bas.
+s: Sabit kalacak taban noktasına tıkla.
+s: Çarpanı yaz: 2 iki katına çıkarır, 0.5 yarıya indirir.
+s: Belli bir uzunluğa getirmek için R (Reference) yaz, şimdiki uzunluğun iki ucunu göster, sonra olması gereken uzunluğu yaz.
+i: Taranmış plan ya da ölçüsü yanlış gelen çizimi gerçek ölçüsüne getirmenin yolu R seçeneğidir.
+p: 1
+k: ölçekle, orantı, büyüt, küçült, oran, boyut değiştir, kat, yarı, scale, ölçeklendir
+q: bu seçili nesneyi orantılamak istiyorum | nesneyi büyütmek istiyorum | küçültmek istiyorum | iki katına çıkarmak | orantılı büyütme nasıl yapılır | çizimi gerçek ölçüsüne getirmek | nesnenin boyutunu değiştirmek
+r: ALIGN, STRETCH, LENGTHEN
+
+# STRETCH | Esnet | S | Değiştirme
+d: Nesnelerin yalnızca seçtiğin ucunu çekerek uzatır ya da kısaltır; bağlı köşeler birlikte gider.
+w: Bir odayı ya da kirişi tek yönde uzatıp kısaltmak istiyorsan
+s: S yazıp Enter'a bas.
+s: Uzayacak ucu SAĞDAN SOLA çizdiğin yeşil pencereyle seç, Enter'a bas.
+s: Bir taban noktasına tıkla, yönü gösterip mesafeyi yaz.
+i: Nesnenin tamamını seçersen esnemez, taşınır. Yalnızca uzayacak köşeler pencerenin içinde kalmalı.
+k: esnet, tek yönde, uzat, genişlet, çek, stretch, odayı büyüt
+q: odayı bir tarafa uzatmak istiyorum | sadece bir kenarını genişletmek | dikdörtgeni tek yönde uzatmak | boyunu uzatmak eni aynı kalsın
+r: SCALE, LENGTHEN, EXTEND
+
+# MIRROR | Aynala | MI | Değiştirme
+d: Nesnelerin bir çizgiye göre simetriğini alır.
+w: Simetrik bir plan ya da kesitin yarısını çizdiysen
+s: MI yazıp Enter'a bas, nesneleri seçip Enter'a bas.
+s: Simetri ekseninin iki noktasını göster.
+s: Asıl nesne silinsin mi sorusuna N (kalsın) ya da Y (silinsin) yanıtını ver.
+i: Yazılar ters dönüyorsa MIRRTEXT yazıp değerini 0 yap.
+p: 1
+k: ayna, simetri, simetrik, ters çevir, mirror, yansıt
+q: simetriğini almak istiyorum | aynalamak | ters tarafa kopyalamak | nesnenin aynadaki görüntüsü | dairenin simetriği
+r: COPY, ROTATE
+
+# TRIM | Kırp (fazlalığı kes) | TR | Değiştirme
+d: Bir nesnenin, başka bir nesneyle kesiştiği yere kadar olan fazlalığını siler.
+w: Bir çizginin başka bir çizgiyi aşan fazlalığını kesmek istiyorsan
+s: TR yazıp Enter'a bas.
+s: Silinmesini istediğin parçanın üzerine tıkla; parça en yakın kesişime kadar silinir.
+s: Birden çok parçayı kesmek için boş yerden başlayıp üzerlerinden geçen bir çizgi sürükle.
+s: Enter ile bitir.
+i: Kırparken Shift'i basılı tutarsan aynı komut uzatma (EXTEND) yapar. Hiçbir şeyle kesişmeyen çizgiyi kısaltmak için LENGTHEN ya da BREAK gerekir.
+k: kes, kırp, buda, fazlalık, taşan, artık, trim, kısalt, temizle
+q: bu line ı kesmek istiyorum hangi komutu kullanayım | çizginin fazlasını silmek istiyorum | taşan kısmı kesmek | kesişen çizgiyi kırpmak | çizgiyi kesmek istiyorum | fazlalıkları almak
+r: BREAK, EXTEND, LENGTHEN, FILLET
+
+# EXTEND | Uzat (sınıra kadar) | EX | Değiştirme
+d: Bir çizgiyi, önündeki nesneye değene kadar uzatır.
+w: Çizginin başka bir çizgiye ulaşmasını istiyorsan
+s: EX yazıp Enter'a bas.
+s: Uzayacak çizginin, uzayacak ucuna yakın bir yerine tıkla.
+s: Enter ile bitir.
+i: Komut içinde Shift'i basılı tutarsan kırpma (TRIM) yapar. Çizginin önünde nesne yoksa uzamaz; belli bir uzunluk için LENGTHEN kullan.
+k: uzat, ulaştır, değdir, birleştir uç, extend, kadar uzat, yetişmiyor
+q: çizgiyi diğer çizgiye kadar uzatmak | çizgi duvara değmiyor uzatmak istiyorum | line ı uzatmak istiyorum | çizgiyi uzatmak | bir nesneye kadar uzatmak
+r: TRIM, LENGTHEN, STRETCH, FILLET
+
+# FILLET | Köşe birleştir / yuvarlat | F | Değiştirme
+d: İki çizgiyi köşede birleştirir; yarıçap verirsen köşeyi yuvarlatır.
+w: İki çizginin köşesini tam birleştirmek ya da yuvarlatmak istiyorsan
+s: F yazıp Enter'a bas.
+s: R yazıp yarıçapı gir. Keskin köşe için yarıçapı 0 yap.
+s: Birleşecek iki çizgiye sırayla tıkla.
+i: Yarıçap ne olursa olsun, ikinci çizgiye Shift basılıyken tıklarsan keskin köşe oluşur. Etriye köşesi yuvarlatmak için de uygundur.
+k: yuvarlat, köşe, radius, yarıçap, fillet, köşe birleştir, köşeyi kapat, kavis ver, yuvarlak köşe, köşe yuvarlak
+q: köşeyi yuvarlatmak istiyorum | iki çizginin köşesini birleştirmek | köşeler birleşmiyor | dikdörtgenin köşelerini yuvarlatmak | etriye köşesi | köşesini yuvarlak yapmak
+r: CHAMFER, JOIN, TRIM
+
+# CHAMFER | Pah kır | CHA | Değiştirme
+d: Köşeyi düz bir çizgiyle keser (pah).
+w: Köşenin yuvarlak değil, düz kesik olmasını istiyorsan
+s: CHA yazıp Enter'a bas.
+s: D yazıp iki kenardaki pah mesafelerini gir.
+s: İki kenara sırayla tıkla.
+k: pah, köşe kes, chamfer, köşeyi kır
+q: köşeye pah kırmak istiyorum | köşeyi düz kesmek
+r: FILLET
+
+# OFFSET | Paralel kopya (ötele) | O | Değiştirme
+d: Nesnenin, verdiğin mesafede paralel bir kopyasını oluşturur.
+w: Paralel çizgi, duvar kalınlığı, aks aralığı ya da paspayı gerekiyorsa
+s: O yazıp Enter'a bas.
+s: Mesafeyi yaz (örneğin 20) ve Enter'a bas.
+s: Nesneyi seç, sonra kopyanın oluşacağı tarafa tıkla.
+s: Aynı mesafeyle devam edebilir ya da Enter ile bitirebilirsin.
+i: Aks sistemi kurarken ilk aksı çiz, sonra her açıklığı OFFSET ile ötele.
+k: ötele, paralel, offset, aynı mesafe, duvar kalınlığı, paspayı, aks aralığı
+q: paralel çizgi çizmek istiyorum | çizgiyi 20 cm ötelemek | aynı çizgiden 5 metre yanına | duvar kalınlığı vermek | paspayı çizmek | aks aralıklarını çizmek
+r: COPY, ARRAYRECT, MLINE
+
+# ERASE | Sil | E | Değiştirme
+d: Seçtiğin nesneleri siler.
+w: Nesneyi tamamen kaldırmak istiyorsan
+s: Nesneyi seçip klavyede Delete tuşuna bas.
+s: Ya da E yazıp Enter'a bas, nesneleri seç ve Enter'a bas.
+i: Yanlışlıkla sildiysen Ctrl+Z ya da OOPS komutu geri getirir.
+p: 1
+k: sil, kaldır, yok et, erase, delete
+q: nesneyi silmek istiyorum | bu çizgiyi silmek | seçili nesneyi kaldır | çizimi temizlemek
+r: OVERKILL, TRIM, UNDO
+
+# EXPLODE | Patlat (parçalarına ayır) | X | Değiştirme
+d: Blok, polyline, ölçü ya da taramayı kendisini oluşturan parçalara ayırır.
+w: Birleşik bir nesnenin tek bir parçasını değiştirmek istiyorsan
+s: X yazıp Enter'a bas, nesneyi seçip Enter'a bas.
+i: Ölçüleri patlatma; patlayan ölçü artık çizimle birlikte güncellenmez. Blokları patlatmak yerine BEDIT ile düzenle.
+p: 1
+k: patlat, parçala, ayır, dağıt, çöz, explode, parçalarına, ayrı çizgi, ayrı parça
+q: bloğu patlatmak istiyorum | polyline ı ayrı çizgilere ayırmak | birleşik nesneyi parçalamak | dikdörtgenin bir kenarını silmek istiyorum
+r: BEDIT, JOIN, UNGROUP
+
+# JOIN | Birleştir | J | Değiştirme
+d: Uçları birbirine değen çizgi, yay ve polyline'ları tek nesne yapar.
+w: Ayrı duran parçaları tek nesneye çevirmek istiyorsan
+s: J yazıp Enter'a bas.
+s: Birleşecek parçaları seçip Enter'a bas.
+i: Uçlar birbirine değmiyorsa birleşmez; önce FILLET (yarıçap 0) ile köşeleri kapat ya da PEDIT > Multiple > Join ile tolerans ver.
+p: 1
+k: birleştir, tek nesne, bağla, join, ekle, bütün, tek parça
+q: çizgileri birleştirmek istiyorum | ayrı çizgileri tek nesne yapmak | line ları polyline a çevirmek | parçaları bağlamak | çizgileri tek parça yapmak | parça parça çizgileri bütünleştirmek
+r: PEDIT, FILLET, PLINE
+
+# BREAK | Kopar (arasını sil) | BR | Değiştirme
+d: Bir nesnenin iki nokta arasındaki parçasını siler; kesişen başka çizgi gerekmez.
+w: Çizginin ortasından bir parça çıkarmak ya da boşluk açmak istiyorsan
+s: BR yazıp Enter'a bas, çizgiye tıkla.
+s: F yazıp Enter'a bas, sonra boşluğun ilk ve ikinci noktasını göster.
+i: Boşluk bırakmadan ikiye ayırmak için BREAKATPOINT kullan.
+k: kopar, ara aç, boşluk, ortadan, break, kes arada
+q: çizginin ortasından parça silmek | çizgide boşluk açmak | duvarda kapı boşluğu açmak | çizgiyi ortadan kesmek istiyorum
+r: BREAKATPOINT, TRIM, DIVIDE
+
+# BREAKATPOINT | Noktadan ikiye böl | | Değiştirme
+d: Nesneyi gösterdiğin noktada, boşluk bırakmadan iki parçaya ayırır.
+w: Çizgiyi hiçbir yerini silmeden iki ayrı nesne yapmak istiyorsan
+s: BREAKATPOINT yazıp Enter'a bas (şeritte Home > Modify panelinin altında).
+s: Nesneyi seç, sonra bölüneceği noktaya tıkla.
+k: ikiye böl, noktadan böl, ayır, iki parça, böl
+q: çizgiyi ikiye bölmek istiyorum | bir noktadan ikiye ayırmak | çizgiyi iki parçaya ayırmak | line ı bölmek | ortadan ikiye ayırmak
+r: BREAK, DIVIDE, TRIM
+
+# LENGTHEN | Boyunu değiştir | LEN | Değiştirme
+d: Çizgi ya da yayın boyunu istediğin kadar uzatır, kısaltır ya da tam bir değere getirir.
+w: Çizginin uzunluğunu belli bir ölçüye getirmek istiyorsan
+s: LEN yazıp Enter'a bas.
+s: Tam boy için T yazıp uzunluğu gir; belli miktar eklemek için DE yazıp miktarı gir (kısaltmak için eksi değer).
+s: Çizginin değişecek ucuna tıkla.
+i: Çizgiyi seçip uçtaki mavi tutamaca tıklayarak da yeni uzunluk yazabilirsin.
+k: boy, uzunluk, uzunluğunu değiştir, kısalt, uzat, lengthen, tam uzunluk
+q: çizginin uzunluğunu değiştirmek istiyorum | çizgiyi 50 cm uzatmak | çizgiyi 30 birim kısaltmak | boyunu 400 yapmak | çizginin boyunu ayarlamak
+r: EXTEND, STRETCH, TRIM
+
+# PEDIT | Polyline düzenle | PE | Değiştirme
+d: Polyline'ın kalınlığını, kapalılığını ve köşelerini değiştirir; çizgileri polyline'a çevirir.
+w: Polyline'a kalınlık vermek ya da çok sayıda çizgiyi birden polyline yapmak istiyorsan
+s: PE yazıp Enter'a bas, nesneyi seç.
+s: Çizgi ise polyline'a çevirmek için Y de.
+s: W kalınlık, J birleştirme, C kapatma seçeneğidir.
+i: Birçok nesne için önce M (Multiple) yaz.
+p: 1
+k: polyline düzenle, kalınlık ver, kapat, pedit, genişlik
+q: polyline kalınlığını değiştirmek | çizgiyi polyline yapmak istiyorum | polyline ı kapatmak | seçili polyline a kalınlık vermek | polyline ı kalınlaştırmak
+r: JOIN, PLINE, PROPERTIES
+
+# ARRAYRECT | Satır-sütun dizisi | AR | Değiştirme
+d: Nesneyi satır ve sütunlar halinde eşit aralıklarla çoğaltır.
+w: Kolonları ya da pencereleri eşit aralıklarla dizmek istiyorsan
+s: AR yazıp Enter'a bas, nesneyi seçip Enter'a bas, Rectangular seç.
+s: Şeritte Columns (sütun) ve Rows (satır) sayısını, Between ile aralıkları gir.
+s: Close Array ile bitir.
+i: Dizinin sayısını ve aralığını sonradan üzerine tıklayarak değiştirebilirsin. Parçalara ayırmak için EXPLODE kullan.
+p: 1
+k: dizi, sırala, eşit aralıkla çoğalt, satır, sütun, array, ızgara, aks aralığı
+q: kolonları eşit aralıkla dizmek istiyorum | nesneyi 5 kere yan yana koymak | satır sütun halinde çoğaltmak | eşit aralıklarla kopyalamak | array nasıl yapılır
+r: ARRAYPOLAR, ARRAYPATH, COPY
+
+# ARRAYPOLAR | Dairesel dizi | | Değiştirme
+d: Nesneyi bir merkez etrafında dairesel olarak çoğaltır.
+w: Nesneler bir noktanın çevresine dizilecekse
+s: ARRAYPOLAR yazıp Enter'a bas, nesneyi seçip Enter'a bas.
+s: Merkez noktasına tıkla.
+s: Şeritte Items ile adedi, Fill ile toplam açıyı gir.
+p: 1
+k: dairesel dizi, çevresine, etrafına, merkez etrafında, polar array
+q: daire etrafında çoğaltmak | merkez etrafına dizmek istiyorum | dairesel kopyalamak | sandalyeleri masanın etrafına dizmek
+r: ARRAYRECT, ARRAYPATH, ROTATE
+
+# ARRAYPATH | Yol boyunca dizi | | Değiştirme
+d: Nesneyi bir çizgi ya da eğri boyunca dizer.
+w: Nesneler bir yol, bordür ya da çubuk boyunca dizilecekse
+s: ARRAYPATH yazıp Enter'a bas, nesneyi seçip Enter'a bas.
+s: Yolu (çizgi, polyline, yay) seç.
+s: Şeritte aralığı ya da adedi gir.
+i: Etriye aralığı ya da yol boyunca ağaç yerleşimi için kullanışlıdır.
+p: 1
+k: yol boyunca, eğri boyunca, çizgi boyunca, path array
+q: nesneyi yol boyunca dizmek | eğri boyunca çoğaltmak | etriyeleri kiriş boyunca dizmek
+r: ARRAYRECT, MEASURE, DIVIDE
+
+# ALIGN | Hizala | AL | Değiştirme
+d: Nesneyi tek komutta taşıyıp döndürür, istersen ölçekler.
+w: İki nesneyi birbirine göre hizalamak, birini eğik bir kenara oturtmak ya da bir altlığı çizime çakıştırmak istiyorsan
+s: AL yazıp Enter'a bas, nesneyi seçip Enter'a bas.
+s: Nesne üzerindeki ilk noktayı, sonra gideceği yeri göster.
+s: İkinci nokta çiftini göster ve Enter'a bas.
+s: Ölçeklensin mi sorusuna Y ya da N yanıtını ver.
+i: Dönmesin, yalnızca yeri değişsin istiyorsan ilk nokta çiftinden sonra Enter'a bas.
+p: 1
+k: hizala, çakıştır, oturt, align, denk getir, yasla
+q: nesneyi eğik çizgiye hizalamak | iki çizimi çakıştırmak istiyorum | nesneyi duvara yaslamak | hizalamak istiyorum | iki nesnenin birbirine göre konumunu ayarlamak | iki nesneyi birbirine hizalamak | nesneleri birbirine göre konumlandırmak
+r: ROTATE, MOVE, SCALE, TEXTALIGN
+
+# OVERKILL | Üst üste binenleri sil | | Değiştirme
+d: Aynı yerde üst üste duran kopya çizgileri temizler.
+w: Çizim ağırlaştıysa ya da metrajda uzunluklar iki kat çıkıyorsa
+s: OVERKILL yazıp Enter'a bas.
+s: Tüm çizim için ALL yazıp iki kez Enter'a bas.
+s: Açılan pencerede OK de.
+p: 1
+k: üst üste, çift çizgi sil, mükerrer, kopya temizle, overkill, tekrar eden
+q: üst üste binmiş çizgileri silmek | mükerrer çizgileri temizlemek | çift çizilmiş çizgiler
+r: PURGE, AUDIT, JOIN
+
+# DRAWORDER | Öne / arkaya al | DR | Değiştirme
+d: Üst üste duran nesnelerden hangisinin önde görüneceğini belirler.
+w: Tarama ya da resim, yazı ve çizgilerin üstünü kapatıyorsa
+s: DR yazıp Enter'a bas, nesneyi seçip Enter'a bas.
+s: F (öne) ya da B (arkaya) yaz.
+i: Bütün taramaları arkaya atmanın kısa yolu HATCHTOBACK komutudur.
+p: 1
+k: öne, arkaya, üstte, altta, önünde, arkasında, draworder, sıra
+q: nesneyi öne almak istiyorum | taramayı arkaya göndermek | resim çizginin üstünde kalıyor | yazı taramanın altında kalıyor
+r: HATCHTOBACK, TEXTTOFRONT, WIPEOUT
+
+# MATCHPROP | Özellik kopyala | MA | Özellikler
+d: Bir nesnenin katman, renk, çizgi tipi ve yazı biçimi gibi özelliklerini başka nesnelere aktarır.
+w: Bir nesnenin diğeriyle aynı görünmesini istiyorsan
+s: MA yazıp Enter'a bas.
+s: Önce örnek alınacak nesneye tıkla.
+s: Sonra özelliklerin aktarılacağı nesneleri seç, Enter ile bitir.
+p: 1
+k: özellik kopyala, aynı özellik, aynı yap, biçim boyacısı, fırça, matchprop, benzet, format
+q: özelliklerini kopyalamak | bu çizgi diğeriyle aynı olsun | aynı katmana ve renge almak | biçim boyacısı | bir yazının biçimini diğerine uygulamak
+r: PROPERTIES, LAYMCH
+
+# PROPERTIES | Özellikler paleti | PR | Özellikler
+d: Seçili nesnenin katmanı, rengi, uzunluğu, alanı gibi bütün bilgilerini gösterir ve değiştirmeni sağlar.
+w: Bir nesnenin değerlerini görmek ya da elle değiştirmek istiyorsan
+s: Nesneyi seç ve Ctrl+1'e bas.
+s: Değiştirmek istediğin satıra tıklayıp yeni değeri yaz.
+i: Birden çok nesne seçersen ortak özellikleri tek seferde değiştirirsin.
+p: 1
+k: özellik, bilgi, properties, renk değiştir, değer, palet
+q: nesnenin özelliklerini görmek istiyorum | seçili çizginin rengini değiştirmek | nesnenin bilgilerini öğrenmek | yarıçapını değiştirmek | özellikler paleti
+r: LIST, MATCHPROP, QUICKPROPERTIES
+
+# UNDO | Geri al | U | Değiştirme
+d: Son yaptığın işlemi geri alır.
+w: Yanlış bir şey yaptıysan
+s: Ctrl+Z'ye bas. Her basışta bir adım geri gider.
+s: Fazla geri gittiysen Ctrl+Y ile ileri al.
+k: geri al, vazgeç, undo, bozuldu, yanlışlıkla, eski haline
+q: yaptığımı geri almak istiyorum | yanlışlıkla sildim | bir önceki adıma dönmek | geri alma
+r: REDO, OOPS
+
+# MTEXT | Paragraf yazı | T | Yazı ve ölçü
+d: Bir kutu içine birden çok satırlı yazı yazar.
+w: Açıklama, not ya da uzun yazı eklemek istiyorsan
+s: T yazıp Enter'a bas, yazı kutusunun iki köşesini göster.
+s: Yazıyı yaz; boyutu ve fontu üstteki Text Editor sekmesinden değiştir.
+s: Bitirmek için kutunun dışına tıkla.
+i: Var olan yazıyı düzeltmek için üzerine çift tıkla.
+k: yazı, metin, not, açıklama, yaz, text, mtext, paragraf
+q: yazı yazmak istiyorum | çizime not eklemek | açıklama yazısı nasıl eklenir | metin eklemek
+r: TEXT, TEXTEDIT, STYLE, MLEADER
+
+# TEXT | Tek satır yazı | DT | Yazı ve ölçü
+d: Her satırı ayrı nesne olan basit yazı yazar.
+w: Oda adı, aks harfi gibi kısa yazılar için
+s: DT yazıp Enter'a bas, başlangıç noktasına tıkla.
+s: Yazı yüksekliğini, sonra açıyı gir.
+s: Yazıyı yaz, iki kez Enter ile bitir.
+i: Yazıyı bir çemberin tam ortasına koymak için komutun başında J, sonra MC yaz.
+k: tek satır, kısa yazı, aks harfi, oda adı, etiket, dtext
+q: tek satır yazı yazmak | aks harfi yazmak | oda ismi yazmak
+r: MTEXT, STYLE
+
+# TEXTEDIT | Yazıyı düzenle | ED | Yazı ve ölçü
+d: Var olan bir yazının içeriğini değiştirir.
+w: Yazılmış bir metni düzeltmek istiyorsan
+s: Yazının üzerine çift tıkla.
+s: Ya da ED yazıp Enter'a bas ve yazıyı seç.
+k: yazı düzelt, yazı değiştir, metni düzenle, düzelt
+q: yazıyı değiştirmek istiyorum | yanlış yazdığım yazıyı düzeltmek | metni düzenlemek
+r: MTEXT, FIND, PROPERTIES
+
+# TEXTALIGN | Yazıları hizala | TA | Yazı ve ölçü
+d: Birden çok yazıyı aynı hizaya getirir.
+w: Yazılar alt alta ya da yan yana düzgün dursun istiyorsan
+s: TA yazıp Enter'a bas, hizalanacak yazıları seçip Enter'a bas.
+s: Yeri değişmeyecek yazıya tıkla; ötekiler ona göre hizalanır.
+s: Fareyle hizanın yönünü göster ve tıkla. Tam yatay ya da düşey için F8 açık olsun.
+i: Aralıkları da eşitlemek için yazıları seçmeden önce O (Options) yaz ve Distribute seç.
+k: yazı hizala, yazıları hizala, metin hizala, alt alta yazı, textalign
+q: yazıları hizalamak istiyorum | yazıları alt alta hizalamak | metinleri aynı hizaya getirmek | yazıları düzgün sıralamak
+r: ALIGN, TJUST, MTEXT
+# STYLE | Yazı stili | ST | Yazı ve ölçü
+d: Yazı fontunu, yüksekliğini ve genişliğini belirleyen stilleri yönetir.
+w: Fontu değiştirmek ya da Türkçe karakter sorununu çözmek istiyorsan
+s: ST yazıp Enter'a bas.
+s: Stili seç ya da New ile yeni stil aç.
+s: Font Name listesinden Arial gibi bir TrueType font seç, Apply ve Close de.
+i: ğ, ş, ı harfleri soru işareti çıkıyorsa genellikle font bunları içermiyordur; Arial ya da ISOCPEUR kullan.
+k: font, yazı stili, yazı tipi, style, harf, türkçe karakter
+q: yazı fontunu değiştirmek | yazı stili oluşturmak | yazı tipini değiştirmek istiyorum | yazı biçimi
+r: MTEXT, DIMSTYLE
+
+# DIM | Akıllı ölçü | | Yazı ve ölçü
+d: Üzerine geldiğin nesneye uygun ölçüyü kendisi seçer: çizgide uzunluk, çemberde çap, iki çizgi arasında açı.
+w: Ölçü vermek istiyor ama hangi ölçü komutu gerektiğini bilmiyorsan
+s: DIM yazıp Enter'a bas.
+s: Ölçülecek nesnenin üzerine gel, önizleme doğruysa tıkla.
+s: Ölçü çizgisinin yerine tıkla. Devam edebilir ya da Enter ile bitirebilirsin.
+k: ölçü, ölçülendir, boyut, ölçü ver, dimension, ölçü ekle
+q: ölçü vermek istiyorum | ölçülendirme nasıl yapılır | çizime ölçü eklemek | ölçü yazmak istiyorum | boyut göstermek | uzunluğa ölçü eklemek
+r: DIMLINEAR, DIMCONTINUE, DIMSTYLE
+
+# DIMLINEAR | Yatay / düşey ölçü | DLI | Yazı ve ölçü
+d: İki nokta arasındaki yatay ya da düşey mesafeyi ölçü olarak yazar.
+w: Plan ya da kesitte yatay ve düşey ölçü veriyorsan
+s: DLI yazıp Enter'a bas.
+s: Ölçülecek iki noktaya tıkla.
+s: Ölçü çizgisini uygun bir yere çekip tıkla.
+k: doğrusal ölçü, yatay ölçü, düşey ölçü, dikey ölçü, linear
+q: yatay ölçü vermek | düşey ölçü nasıl verilir | iki nokta arasına ölçü koymak
+r: DIMALIGNED, DIMCONTINUE, DIMBASELINE
+
+# DIMALIGNED | Eğik ölçü | DAL | Yazı ve ölçü
+d: Eğik bir çizginin gerçek uzunluğunu, çizgiye paralel ölçü olarak yazar.
+w: Eğik bir kenarın boyunu göstermek istiyorsan
+s: DAL yazıp Enter'a bas.
+s: Eğik çizginin iki ucuna tıkla.
+s: Ölçü çizgisinin yerine tıkla.
+k: eğik ölçü, çapraz ölçü, paralel ölçü, gerçek uzunluk, aligned
+q: eğik çizgiye ölçü vermek | çapraz ölçü nasıl verilir | eğimli kenarın ölçüsü
+r: DIMLINEAR, DIMANGULAR
+
+# DIMANGULAR | Açı ölçüsü | DAN | Yazı ve ölçü
+d: İki çizgi arasındaki açıyı ölçü olarak yazar.
+w: Açıyı çizimde göstermek istiyorsan
+s: DAN yazıp Enter'a bas.
+s: İki çizgiye sırayla tıkla.
+s: Ölçünün yerine tıkla.
+k: açı ölçüsü, derece göster, angular, açıyı yaz
+q: açı ölçüsü vermek istiyorum | iki çizgi arasındaki açıyı göstermek
+r: DIMALIGNED, MEASUREGEOM
+
+# DIMRADIUS | Yarıçap ölçüsü | DRA | Yazı ve ölçü
+d: Çember ya da yayın yarıçapını ölçü olarak yazar.
+w: Yarıçapı çizimde göstermek istiyorsan
+s: DRA yazıp Enter'a bas, çembere ya da yaya tıkla.
+s: Yazının yerine tıkla.
+k: yarıçap ölçüsü, radius ölçü
+q: yarıçap ölçüsü vermek | dairenin yarıçapını yazmak
+r: DIMDIAMETER, DIMARC
+
+# DIMDIAMETER | Çap ölçüsü | DDI | Yazı ve ölçü
+d: Çember ya da yayın çapını ölçü olarak yazar.
+w: Çapı çizimde göstermek istiyorsan
+s: DDI yazıp Enter'a bas, çembere tıkla.
+s: Yazının yerine tıkla.
+k: çap ölçüsü, diameter ölçü, çapını göster
+q: çap ölçüsü vermek | dairenin çapını göstermek
+r: DIMRADIUS
+
+# DIMCONTINUE | Zincir ölçü | DCO | Yazı ve ölçü
+d: Son ölçünün bittiği yerden aynı hizada yeni ölçüler ekler.
+w: Aks aralıklarını uç uca ölçülendiriyorsan
+s: Önce DLI ile ilk ölçüyü ver.
+s: DCO yazıp Enter'a bas.
+s: Sıradaki noktalara tıklayarak ilerle, iki kez Enter ile bitir.
+k: zincir ölçü, ardışık ölçü, sürekli ölçü, peş peşe ölçü, continue, aks ölçüsü
+q: aks aralıklarını ölçülendirmek | ardışık ölçü vermek | zincirleme ölçü nasıl verilir | yan yana ölçü
+r: DIMLINEAR, DIMBASELINE, QDIM
+
+# DIMBASELINE | Tabandan ölçü | DBA | Yazı ve ölçü
+d: Hepsi aynı başlangıçtan başlayan, üst üste sıralanan ölçüler ekler.
+w: Bütün mesafeleri tek bir noktadan vermek istiyorsan
+s: Önce DLI ile ilk ölçüyü ver.
+s: DBA yazıp Enter'a bas, sıradaki noktalara tıkla.
+k: tabandan ölçü, aynı noktadan ölçü, baseline
+q: aynı noktadan başlayan ölçüler | tabandan ölçülendirme
+r: DIMCONTINUE, DIMSPACE
+
+# QDIM | Toplu ölçü | | Yazı ve ölçü
+d: Seçtiğin bütün nesnelere tek seferde ölçü verir.
+w: Çok sayıda aksı ya da kolonu bir kerede ölçülendirmek istiyorsan
+s: QDIM yazıp Enter'a bas, nesneleri seçip Enter'a bas.
+s: Ölçü çizgisinin yerine tıkla.
+p: 1
+k: toplu ölçü, hızlı ölçü, hepsine ölçü, quick dimension
+q: hepsine birden ölçü vermek | hızlı ölçülendirme | seçili nesnelere toplu ölçü
+r: DIMCONTINUE, DIM
+
+# DIMSTYLE | Ölçü stili | D | Yazı ve ölçü
+d: Ölçülerin yazı yüksekliğini, ok biçimini, birimini ve ondalık basamağını ayarlar.
+w: Ölçü yazısı çok küçük ya da büyükse, ondalıkları veya okları değiştirmek istiyorsan
+s: D yazıp Enter'a bas, stilini seç ve Modify de.
+s: Text sekmesinde yazı yüksekliği, Symbols and Arrows sekmesinde ok biçimi vardır.
+s: Primary Units sekmesinde ondalık basamak (Precision) ve ayraç vardır.
+s: Her şeyi birden büyütmek için Fit sekmesinde "Use overall scale of" değerini artır.
+i: İnşaat çizimlerinde ok yerine genellikle Architectural tick (eğik çizgi) kullanılır.
+k: ölçü stili, ölçü yazısı, ok boyutu, ondalık, ölçü ayarı, dimstyle, virgülden sonra
+q: ölçü yazısı çok küçük görünüyor | ölçü yazısını büyütmek | ölçü oklarını değiştirmek | ölçülerde virgülden sonrasını kaldırmak | ölçü ayarları
+r: STYLE, DIM, SCALELISTEDIT
+
+# DIMORDINATE | Koordinat ölçüsü | DOR | Yazı ve ölçü
+d: Bir noktanın X ya da Y koordinatını ölçü olarak yazar.
+w: Kot ya da koordinat değerini çizime yazmak istiyorsan
+i: Kot metreyle yazılır; cm ile çiziyorsan DOR 3 m için 300 yazar. En kolayı kotu DT ile elle yazmaktır: +3.00, sıfır için %%p0.00. DOR kullanacaksan ayrı bir ölçü stilinde Primary Units > Scale factor değerini 0.01, Precision'ı 0.00 yap ve Zero suppression > Trailing işaretini kaldır.
+s: Sıfır kabul edeceğin yere UCS komutuyla başlangıcı taşı.
+s: DOR yazıp Enter'a bas, noktaya tıkla, yazının yerini göster.
+s: İşin bitince UCS yazıp W (World) ile eski koordinat sistemine dön.
+k: kot, koordinat ölçüsü, seviye, ordinate, yükseklik kotu
+q: kot yazmak istiyorum | kesitte kot nasıl verilir | koordinat ölçüsü vermek
+r: ID, UCS, MLEADER
+
+# MLEADER | Oklu açıklama | MLD | Yazı ve ölçü
+d: Ucunda ok, sonunda yazı olan açıklama çizgisi ekler.
+w: Bir yeri okla gösterip açıklama yazmak istiyorsan (örneğin 4Ø16)
+s: MLD yazıp Enter'a bas.
+s: Önce okun ucuna, sonra yazının yerine tıkla.
+s: Yazıyı yaz ve dışarı tıkla.
+i: Ø işareti için %%c, derece için %%d, artı-eksi için %%p yaz.
+k: ok, oklu, açıklama çizgisi, gösterme çizgisi, leader, mleader, lider
+q: okla gösterip yazı yazmak | açıklama oku eklemek | donatı açıklaması yazmak | ok işareti çizmek | ok çıkarmak | okla not düşmek
+r: MTEXT, MLEADERSTYLE, MLEADERALIGN
+
+# TABLE | Tablo | TB | Yazı ve ölçü
+d: Çizime satır ve sütunlu tablo ekler.
+w: Donatı metrajı ya da mahal listesi gibi bir tablo gerekiyorsa
+s: TB yazıp Enter'a bas, satır ve sütun sayısını gir, OK de.
+s: Tablonun yerine tıkla, hücrelere yazmaya başla.
+i: Excel'deki tabloyu kopyalayıp PASTESPEC ile "AutoCAD Entities" olarak yapıştırırsan düzenlenebilir tablo olur.
+k: tablo, çizelge, satır, liste, table, metraj tablosu
+q: tablo eklemek istiyorum | metraj tablosu yapmak | çizelge oluşturmak
+r: DATALINK, DATAEXTRACTION, PASTESPEC
+
+# LAYER | Katman yöneticisi | LA | Katman
+d: Katmanları oluşturduğun; renk, çizgi tipi ve kalınlıklarını ayarladığın paleti açar.
+w: Aks, duvar, kolon, ölçü gibi öğeleri ayrı katmanlara koymak istiyorsan
+s: LA yazıp Enter'a bas.
+s: New Layer simgesine bas, ad ver (örneğin AKS, KOLON, KIRIS, DONATI, OLCU).
+s: Renk ve çizgi tipini satırdaki sütunlardan seç.
+s: Çizim yapacağın katmana çift tıklayarak onu geçerli yap.
+i: Nesnelerin rengini tek tek değil, katmandan (ByLayer) ver; düzenlemesi çok daha kolay olur.
+k: katman, layer, tabaka, katman oluştur, katman ekle, yeni katman
+q: katman nasıl oluşturulur | yeni layer eklemek | layer nedir | katman rengini değiştirmek | aks katmanı oluşturmak | layer açmak | katman açmak | katman nasıl açılır
+r: LAYMCUR, LAYISO, LAYOFF, LAYMCH
+
+# LAYISO | Yalnız bu katman | | Katman
+d: Seçtiğin nesnenin katmanı dışındaki bütün katmanları kilitleyip soluklaştırır ya da kapatır.
+w: Yalnızca bir katmanla çalışmak istiyorsan
+s: LAYISO yazıp Enter'a bas, katmanda kalmasını istediğin nesneyi seç, Enter'a bas.
+s: Eski haline dönmek için LAYUNISO yaz.
+p: 1
+k: yalnız bu katman, tek katman, diğerlerini kapat, izole
+q: sadece bir katmanı görmek istiyorum | diğer katmanları kapatmak | tek katman açık kalsın
+r: LAYUNISO, LAYOFF, LAYON
+
+# LAYOFF | Katmanı kapat | | Katman
+d: Tıkladığın nesnenin katmanını kapatır; nesneler görünmez olur ama silinmez.
+w: Bir katmanı geçici olarak gizlemek istiyorsan
+s: LAYOFF yazıp Enter'a bas.
+s: Kapatmak istediğin katmandan bir nesneye tıkla.
+s: Hepsini geri açmak için LAYON yaz.
+k: katmanı kapat, katmanı gizle, görünmez yap
+q: katmanı gizlemek istiyorum | layer kapatmak | bu katmanı kapat
+r: LAYON, LAYFRZ, LAYISO
+
+# LAYON | Bütün katmanları aç | | Katman
+d: Kapatılmış bütün katmanları tekrar açar.
+w: Kapattığın katmanlar geri gelsin istiyorsan
+s: LAYON yazıp Enter'a bas.
+s: Hâlâ görünmeyen varsa katman donmuş olabilir; LAYTHW yaz.
+k: katmanları aç, hepsini göster, katman geri getir
+q: kapattığım katmanları açmak | tüm katmanları açmak | layer kayboldu geri getirmek
+r: LAYTHW, LAYOFF
+
+# LAYLCK | Katmanı kilitle | | Katman
+d: Tıkladığın nesnenin katmanını kilitler; görünür ama değiştirilemez.
+w: Aksların ya da altlığın yanlışlıkla oynamasını istemiyorsan
+s: LAYLCK yazıp Enter'a bas, katmandan bir nesneye tıkla.
+s: Kilidi açmak için LAYULK yaz.
+k: katman kilitle, kilit, oynamasın
+q: katmanı kilitlemek istiyorum | akslar oynamasın | layer kilitlemek
+r: LAYULK, LAYISO
+
+# LAYULK | Katman kilidini aç | | Katman
+d: Kilitli bir katmanın kilidini açar.
+w: Bir nesneyi seçemiyor ya da değiştiremiyorsan ve yanında kilit simgesi çıkıyorsa
+s: LAYULK yazıp Enter'a bas.
+s: Kilitli katmandaki nesneye tıkla.
+k: kilidi aç, kilit kaldır, kilitli katman
+q: katmanın kilidini açmak | kilitli katmandaki nesneyi değiştirmek | kilitli katman nasıl açılır
+r: LAYLCK, LAYON
+
+# LAYMCUR | Nesnenin katmanına geç | | Katman
+d: Tıkladığın nesnenin katmanını geçerli katman yapar.
+w: Var olan bir nesneyle aynı katmanda çizmeye devam etmek istiyorsan
+s: LAYMCUR yazıp Enter'a bas, nesneye tıkla.
+k: geçerli katman, bu katmana geç, aynı katmanda çiz
+q: bu nesnenin katmanında çizmek | geçerli katmanı değiştirmek
+r: LAYER, LAYCUR, LAYMCH
+
+# LAYMCH | Katmanını değiştir | | Katman
+d: Seçtiğin nesneleri, göstereceğin başka bir nesnenin katmanına taşır.
+w: Nesneler yanlış katmanda çizildiyse
+s: LAYMCH yazıp Enter'a bas, değişecek nesneleri seçip Enter'a bas.
+s: Doğru katmandaki bir nesneye tıkla.
+i: Nesneyi seçip Home sekmesindeki katman listesinden yeni katmanı seçmek de aynı işi yapar.
+p: 1
+k: katman değiştir, başka katmana al, katmana taşı, yanlış katman
+q: nesnenin katmanını değiştirmek istiyorum | seçili nesneyi başka katmana almak | yanlış katmanda çizdim
+r: LAYCUR, MATCHPROP, PROPERTIES
+
+# LAYDEL | Katmanı sil | | Katman
+d: Bir katmanı üzerindeki BÜTÜN nesnelerle birlikte siler.
+w: Katmanla birlikte içindekilerin de gitmesini istiyorsan
+s: LAYDEL yazıp Enter'a bas.
+s: Silinecek katmandan bir nesneye tıkla, Enter'a bas ve Y ile onayla.
+i: İçi boş katmanları silmek için PURGE daha güvenlidir. 0 katmanı ve geçerli katman silinemez.
+k: katman sil, layer sil
+q: katmanı kaldırmak | katmanı silmek istiyorum | layer silinmiyor | gereksiz katmanı kaldırmak
+r: PURGE, LAYMRG
+
+# BLOCK | Blok oluştur | B | Blok ve referans
+d: Seçtiğin nesneleri ad vererek tek bir bloğa çevirir; aynı çizimde tekrar tekrar kullanırsın.
+w: Kapı, pencere, kolon, antet gibi tekrar eden bir şeklin varsa
+s: B yazıp Enter'a bas, bloğa ad ver.
+s: Pick point ile taban noktasını göster (yerleştirirken tutacağın yer).
+s: Select objects ile nesneleri seç, Enter'a bas, OK de.
+s: Bloğu eklemek için I (INSERT) yaz.
+i: Bloğu 0 katmanında çizersen, eklendiği katmanın rengini alır.
+p: 1
+k: blok, block, tek nesne yap, sembol, tekrar kullan, grupla
+q: blok nasıl oluşturulur | kapı bloğu yapmak | nesneleri tek parça yapmak | tekrar eden şekli blok yapmak
+r: INSERT, BEDIT, WBLOCK, GROUP
+
+# INSERT | Blok ekle | I | Blok ve referans
+d: Hazır blokları çizime ekleyeceğin Blocks paletini açar.
+w: Daha önce yapılmış bir bloğu yerleştirmek istiyorsan
+s: I yazıp Enter'a bas.
+s: Current Drawing sekmesinde bu çizimdeki bloklar, Libraries sekmesinde başka dosyadakiler vardır.
+s: Bloğa tıkla, çizimde yerini göster.
+k: blok ekle, blok yerleştir, insert, blok getir, kütüphane
+q: blok eklemek istiyorum | hazır kapı eklemek | başka çizimden blok almak | bloğu yerleştirmek
+r: BLOCK, WBLOCK, ADCENTER
+
+# BEDIT | Blok düzenleyici | BE | Blok ve referans
+d: Bloğun içini açar; yaptığın değişiklik o bloğun bütün kopyalarına yansır.
+w: Bir bloğun her kopyasını birden değiştirmek istiyorsan
+s: Bloğa çift tıkla ya da BE yazıp bloğu seç.
+s: Değişikliği yap.
+s: Close Block Editor'a bas ve kaydet.
+p: 1
+k: blok düzenle, bloğu değiştir, blok içi, bedit
+q: bloğun içindeki çizgiyi değiştirmek | bloğu düzenlemek istiyorum | bloğun içini değiştirmek | bütün kapıları birden değiştirmek
+r: BLOCK, REFEDIT, ATTSYNC
+
+# WBLOCK | Bloğu dosyaya yaz | W | Blok ve referans
+d: Seçili nesneleri ya da bir bloğu ayrı bir DWG dosyası olarak kaydeder.
+w: Çizimin bir bölümünü ayrı dosya yapmak istiyorsan
+s: W yazıp Enter'a bas.
+s: Kaynağı seç: Block, Entire drawing ya da Objects.
+s: Dosya yerini seçip OK de.
+p: 1
+k: ayrı dosya, dosyaya kaydet, wblock, parçayı kaydet, dışarı kaydet
+q: çizimin bir kısmını ayrı dosya olarak kaydetmek | seçili nesneleri yeni dosyaya kaydetmek
+r: BLOCK, INSERT, COPYBASE
+
+# ATTDEF | Öznitelik tanımla | ATT | Blok ve referans
+d: Bloğa, her eklemede sorulan değişken bir yazı alanı ekler.
+w: Antette tarih, ad gibi her seferinde değişen yazılar varsa
+s: ATT yazıp Enter'a bas.
+s: Tag (etiket), Prompt (sorulacak soru) ve Default (varsayılan) alanlarını doldur, OK de, yerini göster.
+s: Sonra bu yazıyla birlikte çizgileri BLOCK ile blok yap.
+k: öznitelik, attribute, antet, değişken yazı, aks harfi blok
+q: antet nasıl yapılır | blokta değişen yazı eklemek | attribute nedir
+r: BLOCK, EATTEDIT, ATTSYNC
+
+# GROUP | Grupla | G | Özellikler
+d: Nesneleri birlikte seçilecek biçimde gruplar; blok gibi kopyaları birbirine bağlı değildir.
+w: Birkaç nesnenin hep birlikte seçilmesini istiyorsan
+s: G yazıp Enter'a bas, nesneleri seçip Enter'a bas.
+s: Grubu bozmak için UNGROUP yaz.
+i: Grup içinden tek nesne seçmek için Ctrl+Shift+A ile grup seçimini kapat.
+p: 1
+k: grup, grupla, birlikte seç, group
+q: nesneleri gruplamak istiyorum | birlikte hareket etsin | grup yapmak
+r: UNGROUP, BLOCK
+
+# EXTERNALREFERENCES | Dış referanslar | XR | Blok ve referans
+d: Başka DWG, PDF ya da resim dosyalarını çizime altlık olarak bağlayan paleti açar.
+w: Mimari planı altlık alıp üstüne statik çizmek istiyorsan
+s: XR yazıp Enter'a bas.
+s: Sol üstteki Attach düğmesinden DWG, PDF ya da Image seç.
+s: Dosyayı seçip OK de, yerini göster.
+i: Bağlı dosya değişince çizimin de güncellenir. Dosyanın yerini değiştirirsen bağlantı kopar.
+k: xref, dış referans, altlık, bağla, referans, mimari altlık
+q: xref nedir | mimari projeyi altlık olarak almak | başka çizimi altlık yapmak | dış referans eklemek
+r: ATTACH, CLIP, REFEDIT, PDFIMPORT
+
+# ATTACH | Dosya bağla | | Blok ve referans
+d: DWG, PDF, resim ya da nokta bulutunu çizime bağlar.
+w: Çizimin altına PDF ya da resim koymak istiyorsan
+s: ATTACH yazıp Enter'a bas, dosyayı seç.
+s: Açılan pencerede OK de, yerini ve ölçeğini göster.
+s: Gerçek ölçüye getirmek için SCALE komutunun R (Reference) seçeneğini kullan.
+k: resim ekle, pdf ekle, fotoğraf, görüntü, bağla, attach, altlık pdf
+q: autocade resim eklemek istiyorum | pdf i altlık olarak eklemek | fotoğraf eklemek | taranmış planı çizime koymak | altına resim koymak
+r: EXTERNALREFERENCES, PDFIMPORT, SCALE, CLIP
+
+# CLIP | Altlığı kırp | | Blok ve referans
+d: Bağlı bir dosyanın, resmin ya da bloğun yalnızca istediğin bölümünü gösterir.
+w: Altlığın tamamı değil bir kısmı görünsün istiyorsan
+s: CLIP yazıp Enter'a bas, altlığı seç.
+s: N (New boundary), sonra R (Rectangular) seçip iki köşe göster.
+s: Kırpmayı kaldırmak için aynı komutta D (Delete) yaz.
+k: altlık kırp, resmi kırp, pdf kırp, clip, görünen kısmı
+q: resmi kırpmak istiyorum | pdf altlığın bir kısmını göstermek | xref i kırpmak
+r: ATTACH, VPCLIP
+
+# PDFIMPORT | PDF'yi çizime çevir | | Blok ve referans
+d: PDF'deki çizgileri ve yazıları düzenlenebilir AutoCAD nesnelerine çevirir.
+w: Elinde DWG yoksa ama çizimin PDF'si varsa
+s: PDFIMPORT yazıp Enter'a bas, sonra F (File) yazıp dosyayı seç.
+s: Sayfayı ve ölçeği seç, OK de.
+s: Gelen çizimin ölçüsünü kontrol et; yanlışsa SCALE > R (Reference) ile düzelt.
+i: Taranmış (fotoğraf) PDF'lerde çizgi çıkmaz; yalnızca CAD programından alınmış PDF'lerde çalışır.
+k: pdf çevir, pdf dwg, pdf aktar, pdf düzenle, pdfimport
+q: pdf i autocad e çevirmek istiyorum | pdf dosyasını dwg yapmak | pdf i düzenlemek | pdf aktarmak
+r: ATTACH, SCALE, OVERKILL
+
+# DIST | Mesafe ölç | DI | Ölçme
+d: İki nokta arasındaki mesafeyi, yatay ve düşey farkı ve açıyı söyler.
+w: Çizime ölçü eklemeden yalnızca uzunluğu öğrenmek istiyorsan
+s: DI yazıp Enter'a bas.
+s: İki noktaya tıkla; sonuç komut satırında yazar.
+i: Çizginin boyunu öğrenmek için çizgiyi seçip Ctrl+1'e basman da yeter.
+k: mesafe, uzaklık, uzunluk ölç, kaç metre, kaç cm, dist, ne kadar, ölç
+q: iki nokta arası mesafeyi ölçmek | uzunluğu ne kadar öğrenmek | çizginin uzunluğunu öğrenmek istiyorum | mesafe nasıl ölçülür
+r: MEASUREGEOM, AREA, LIST
+
+# AREA | Alan ve çevre | AA | Ölçme
+d: Bir bölgenin alanını ve çevresini hesaplar.
+w: Oda, döşeme ya da parsel alanı gerekiyorsa
+s: AA yazıp Enter'a bas.
+s: Köşelere sırayla tıkla ve Enter'a bas. Kapalı bir polyline varsa O (Object) yazıp ona tıkla.
+s: Birden çok alanı toplamak için başta A (Add) yaz.
+i: cm ile çizdiysen sonuç cm² çıkar; m² için 10.000'e böl. Metre ile çizdiysen doğrudan m²'dir.
+k: alan, metrekare, m2, çevre, area, yüzölçüm, döşeme alanı
+q: alan hesaplamak istiyorum | odanın metrekaresini bulmak | kaç m2 olduğunu öğrenmek | döşeme alanı nasıl bulunur | çevresini ölçmek
+r: BOUNDARY, MEASUREGEOM, HATCH, REGION
+
+# MEASUREGEOM | Ölçme aracı | MEA | Ölçme
+d: Mesafe, yarıçap, açı, alan ve hacim ölçer. Quick modu, imleci gezdirdikçe ölçüleri gösterir.
+w: Fareyi gezdirerek hızlıca ölçüleri görmek istiyorsan
+s: MEA yazıp Enter'a bas; Quick modu açık gelir.
+s: İmleci nesnelerin arasında gezdir, ölçüler ekranda belirir.
+s: Kapalı bir bölgenin içine tıklarsan alanı ve çevresi yazar.
+s: Çıkmak için X ya da Esc.
+k: ölçme aracı, hızlı ölç, açı ölç, yarıçap ölç, hacim, measure
+q: hacim nasıl ölçülür | hızlıca ölçü almak | açıyı ölçmek istiyorum | dairenin yarıçapını öğrenmek | iki çizgi arasındaki açı kaç
+r: DIST, AREA, DIMANGULAR
+
+# LIST | Nesne bilgisi | LI | Ölçme
+d: Seçili nesnenin türünü, katmanını, koordinatlarını, uzunluğunu ve alanını yazı olarak listeler.
+w: Bir nesnenin ne olduğunu öğrenmek istiyorsan
+s: LI yazıp Enter'a bas, nesneyi seçip Enter'a bas.
+p: 1
+k: bilgi listele, list, nesne türü, ne olduğunu
+q: bu nesne nedir öğrenmek istiyorum | nesnenin türünü öğrenmek | nesne bilgilerini listelemek
+r: PROPERTIES, ID, DIST
+
+# ID | Nokta koordinatı | | Ölçme
+d: Tıkladığın noktanın X, Y, Z koordinatını yazar.
+w: Bir noktanın koordinatını öğrenmek istiyorsan
+s: ID yazıp Enter'a bas, noktaya tıkla.
+k: koordinat, konum öğren, x y, nokta koordinat
+q: noktanın koordinatını öğrenmek | koordinat okumak istiyorum
+r: DIMORDINATE, LIST
+
+# QSELECT | Hızlı seçim | | Seçim
+d: Belli bir özelliğe sahip nesneleri (örneğin bütün kırmızı çizgiler) tek seferde seçer.
+w: Çok sayıda benzer nesneyi özelliğine göre seçmek istiyorsan
+s: QSELECT yazıp Enter'a bas.
+s: Object type ile türü, Properties ile özelliği, Value ile değeri seç, OK de.
+k: hızlı seç, filtre, hepsini seç, özelliğe göre seç, qselect
+q: bütün yazıları seçmek istiyorum | aynı renkteki nesneleri seçmek | bir katmandaki her şeyi seçmek | özelliğe göre seçim | kırmızı çizgileri seçmek | bir renkteki bütün çizgileri seçmek
+r: SELECTSIMILAR, FILTER, LAYISO
+
+# SELECTSIMILAR | Benzerlerini seç | | Seçim
+d: Seçtiğin nesneyle aynı tür ve katmandaki bütün nesneleri seçer.
+w: Bir nesnenin bütün benzerlerini bir kerede seçmek istiyorsan
+s: Nesneyi seç, sağ tıkla ve Select Similar'ı seç.
+p: 1
+k: benzer, benzerlerini seç, aynılarını seç
+q: aynı nesnelerin hepsini seçmek | benzerlerini seçmek istiyorum
+r: QSELECT, COUNT
+
+# COUNT | Nesne say | | Ölçme
+d: Bir bloğun ya da nesnenin çizimde kaç tane olduğunu sayar.
+w: Kapı, pencere ya da kolon adedi gerekiyorsa
+s: COUNT yazıp Enter'a bas.
+s: Sayılacak alanı göster ya da tüm model için Enter'a bas, bloğu seç.
+k: say, kaç tane, adet, count, metraj adet
+q: kaç tane kolon var saymak | blokları saymak istiyorum | kapı adedini bulmak
+r: DATAEXTRACTION, SELECTSIMILAR
+
+# ZOOM | Yakınlaştır / uzaklaştır | Z | Görünüm
+d: Görüntüyü yakınlaştırır ya da uzaklaştırır; nesnelerin gerçek boyutu değişmez.
+w: Çizimin bir yerine yaklaşmak ya da tamamını görmek istiyorsan
+s: Fare tekerleğini çevir.
+s: Çizimin tamamını görmek için tekerleğe çift tıkla ya da Z, Enter, E, Enter yaz.
+s: Belli bir alana yaklaşmak için Z yazıp Enter'a bas ve iki köşe göster.
+k: yakınlaş, uzaklaş, yaklaştır, zoom, hepsini gör, ekrana sığdır, görünmüyor çizim
+q: çizimin tamamını görmek istiyorum | yakınlaştırmak | çizim kayboldu bulamıyorum | ekrana sığdırmak | uzaklaştıramıyorum
+r: PAN, REGEN
+
+# PAN | Görüntüyü kaydır | P | Görünüm
+d: Yakınlığı değiştirmeden ekranı kaydırır.
+w: Çizimin başka bir yerine geçmek istiyorsan
+s: Fare tekerleğine basılı tutup sürükle.
+k: ekranı kaydır, sayfayı kaydır, pan, görüntü kaydır, gez
+q: ekranı kaydırmak istiyorum | çizimde gezinmek | sağa sola gitmek
+r: ZOOM
+
+# REGEN | Görüntüyü yenile | RE | Görünüm
+d: Çizimi yeniden hesaplayıp ekrana çizer.
+w: Çemberler köşeli görünüyorsa ya da tekerlek daha fazla yaklaşmıyorsa
+s: RE yazıp Enter'a bas.
+k: yenile, köşeli çember, regen, takıldı, güncelle ekran
+q: daire köşeli görünüyor | ekranı yenilemek | zoom takıldı daha fazla yaklaşmıyor
+r: ZOOM, OVERKILL
+
+# UCS | Koordinat sistemi | | Görünüm
+d: Koordinat sisteminin başlangıcını ve yönünü değiştirir.
+w: Eğik bir yapıda X ve Y'yi yapıya göre çevirmek ya da sıfır noktasını taşımak istiyorsan
+s: UCS yazıp Enter'a bas, yeni başlangıç noktasına ve X yönüne tıkla.
+s: Ekranı bu yöne çevirmek için PLAN yazıp Enter'a iki kez bas.
+s: Eski haline dönmek için UCS, Enter, W, Enter.
+k: koordinat sistemi, ucs, orijin, sıfır noktası, eksen çevir, başlangıç noktası
+q: koordinat başlangıcını değiştirmek | eğik planda çalışmak | orijini taşımak istiyorum | ucs nedir
+r: PLAN, DIMORDINATE, ID
+
+# LAYOUT | Pafta sayfası | | Çıktı
+d: Yazdırılacak pafta sayfalarını (Layout) oluşturur ve yönetir.
+w: Çizimi ölçekli olarak kâğıda yerleştirmek istiyorsan
+s: Sol alttaki + düğmesine basarak yeni Layout aç.
+s: Sayfaya sağ tıklayıp Page Setup Manager ile kâğıt boyutunu seç.
+s: MV yazıp iki köşe göstererek çizimin görüneceği pencereyi (viewport) aç.
+s: Pencerenin içine çift tıkla, alttaki ölçek listesinden ölçeği seç, dışına çift tıklayarak çık.
+k: layout, pafta, sayfa, kağıt, yerleşim
+q: pafta nasıl hazırlanır | layout nedir | çizimi kağıda yerleştirmek | yeni pafta sayfası açmak
+r: MVIEW, PAGESETUP, PLOT
+
+# MVIEW | Pafta penceresi (viewport) | MV | Çıktı
+d: Layout sayfasında, çizimi belli bir ölçekte gösteren pencere açar.
+w: Paftada çizimin göründüğü pencereyi oluşturmak istiyorsan
+s: Layout sekmesine geç, MV yazıp Enter'a bas.
+s: İki köşe göstererek pencereyi çiz.
+s: Pencereyi seç, durum çubuğundaki ölçek listesinden ölçeği ayarla.
+s: Ölçek bozulmasın diye aynı yerdeki kilit simgesine bas.
+k: viewport, pencere, görünüm penceresi, mview, vport, layoutta pencere
+q: viewport açmak istiyorum | paftaya pencere eklemek | layoutta çizim görünmüyor | layoutta pencere açmak | viewport kilitlemek | pafta penceresini kilitlemek
+r: LAYOUT, VPCLIP, PLOT
+
+# PAGESETUP | Sayfa yapısı | | Çıktı
+d: Kâğıt boyutu, yazıcı, ölçek ve kalem ayarlarını kaydeder.
+w: Her çıktıda aynı ayarları kullanmak istiyorsan
+s: PAGESETUP yazıp Enter'a bas, Modify de.
+s: Yazıcı olarak DWG To PDF.pc3, kâğıt olarak ISO full bleed A3 ya da A1 seç.
+s: Siyah-beyaz için kalem tablosunu monochrome.ctb yap.
+k: sayfa ayarı, kağıt boyutu, page setup, a3, a1, a4, monochrome, siyah beyaz
+q: kağıt boyutunu ayarlamak | sayfa yapısı | a3 kağıda ayarlamak | siyah beyaz çıktı almak
+r: PLOT, LAYOUT
+
+# PLOT | Yazdır / PDF al | Ctrl+P | Çıktı
+d: Çizimi yazıcıya ya da PDF dosyasına gönderir.
+w: Çizimi yazdırmak ya da PDF yapmak istiyorsan
+s: Ctrl+P'ye bas.
+s: Printer/plotter olarak DWG To PDF.pc3 seç.
+s: Kâğıt boyutunu seç. Layout'taysan Plot area: Layout ve ölçek 1:1; Model'deysen Window ile alanı göster.
+s: Renkleri siyah yapmak için Plot style: monochrome.ctb seç.
+s: Preview ile kontrol et, OK de.
+k: yazdır, çıktı, pdf al, pdf yap, baskı, plot, print, kaydet pdf
+q: pdf olarak kaydetmek istiyorum | çıktı almak | çizimi yazdırmak | pdf nasıl alınır | dwg yi pdf yapmak
+r: PAGESETUP, LAYOUT, PUBLISH, EXPORTPDF
+
+# PUBLISH | Toplu çıktı | | Çıktı
+d: Birden çok paftayı tek seferde yazdırır ya da tek PDF'de birleştirir.
+w: Bütün paftaları tek PDF yapmak istiyorsan
+s: Önce dosyayı kaydet, sonra PUBLISH yazıp Enter'a bas.
+s: İstemediğin sayfaları listeden çıkar, Publish to olarak PDF seç.
+s: Publish Options içinde Multi-sheet file seç, Publish'e bas.
+k: toplu pdf, bütün paftalar, tek pdf, publish, çoklu çıktı
+q: bütün paftaları tek pdf yapmak | toplu çıktı almak | tüm layoutları yazdırmak
+r: PLOT, PAGESETUP
+
+# NEW | Yeni çizim | Ctrl+N | Dosya
+d: Bir şablondan yeni çizim açar.
+w: Sıfırdan başlıyorsan
+s: Ctrl+N'ye bas.
+s: Metrik çalışmak için acadiso.dwt şablonunu seç.
+s: UN yazıp birimini ayarla.
+i: acad.dwt şablonu inç içindir; Türkiye'de acadiso.dwt kullan.
+k: yeni çizim, yeni dosya, yeni proje, şablon, başlamak
+q: yeni çizim açmak | yeni dosya oluşturmak | hangi şablonu seçmeliyim
+r: UNITS, LAYER, QSAVE
+
+# QSAVE | Kaydet | Ctrl+S | Dosya
+d: Çizimi kaydeder.
+w: Çalışmanı kaybetmek istemiyorsan
+s: Ctrl+S'ye bas.
+s: İlk kayıtta dosya adını ve yerini seç.
+k: kaydet, save, sakla
+q: çizimi kaydetmek istiyorum | dosyayı kaydetmek
+r: SAVEAS, WBLOCK
+
+# SAVEAS | Farklı kaydet | Ctrl+Shift+S | Dosya
+d: Çizimi başka adla, yere ya da eski bir AutoCAD sürümüne uygun kaydeder.
+w: Dosyayı eski sürüm kullanan birine göndereceksen
+s: Ctrl+Shift+S'ye bas.
+s: Files of type listesinden örneğin AutoCAD 2010/LT2010 Drawing seç.
+s: Save de.
+k: farklı kaydet, eski sürüm, sürüm düşür, saveas, başka isim, dxf
+q: eski sürüme kaydetmek istiyorum | dosya arkadaşımda açılmıyor | farklı isimle kaydetmek | dxf olarak kaydetmek
+r: QSAVE, EXPORT
+
+# UNITS | Birim ayarı | UN | Dosya
+d: Uzunluk ve açı biriminin gösterimini, ondalık basamağını ve ekleme birimini ayarlar.
+w: Çizimin cm mi, m mi, mm mi olacağını belirliyorsan
+s: UN yazıp Enter'a bas.
+s: Type: Decimal, Precision: istediğin basamak.
+s: Insertion scale: çizdiğin birim (Centimeters ya da Meters).
+s: OK de.
+i: AutoCAD'de 1 birimin ne olduğuna sen karar verirsin. Bu ayar var olan çizimi büyütüp küçültmez; onun için SCALE gerekir.
+k: birim, cm, metre, milimetre, santimetre, units, ondalık
+q: birimi cm yapmak istiyorum | birim ayarı nasıl yapılır | metre ile mi cm ile mi çizmeliyim | çizim birimini değiştirmek
+r: SCALE, NEW, DIMSTYLE
+
+# PURGE | Gereksizleri temizle | PU | Dosya
+d: Kullanılmayan blok, katman, stil ve çizgi tiplerini siler; dosya küçülür.
+w: Dosya büyükse ya da boş katmanlar silinmiyorsa
+s: PU yazıp Enter'a bas.
+s: Purge Nested Items işaretli olsun, Purge All de.
+k: temizle dosya, gereksiz, dosya boyutu, küçült dosya, purge, kullanılmayan
+q: dosya boyutunu küçültmek | kullanılmayan katmanları silmek | çizim çok ağır | gereksizleri temizlemek
+r: OVERKILL, AUDIT
+
+# AUDIT | Hataları denetle | | Dosya
+d: Açık çizimdeki hataları bulur ve düzeltir.
+w: Çizim garip davranıyor ya da hata veriyorsa
+s: AUDIT yazıp Enter'a bas, düzeltilsin mi sorusuna Y de.
+k: hata düzelt, denetle, onar, audit, bozuk
+q: çizimdeki hataları düzeltmek | autocad hata veriyor
+r: RECOVER, PURGE
+
+# RECOVER | Bozuk dosyayı onar | | Dosya
+d: Açılmayan ya da bozulmuş DWG dosyasını onararak açmaya çalışır.
+w: Dosya açılmıyorsa
+s: RECOVER yazıp Enter'a bas, dosyayı seç.
+s: Açılmazsa aynı klasördeki .bak dosyasının uzantısını .dwg yapıp aç.
+k: bozuk dosya, açılmıyor, kurtar, onar dosya, recover
+q: dosya açılmıyor | bozuk dwg yi kurtarmak | dosyam bozuldu
+r: AUDIT, DRAWINGRECOVERY
+
+# DRAWINGRECOVERY | Kurtarma yöneticisi | DRM | Dosya
+d: AutoCAD beklenmedik biçimde kapandığında kurtarılabilecek dosyaları listeler.
+w: Kaydetmeden program kapandıysa
+s: DRM yazıp Enter'a bas.
+s: Listedeki .sv$ ya da .bak dosyasına çift tıkla ve hemen farklı adla kaydet.
+i: Otomatik kayıt aralığını SAVETIME yazıp dakika girerek ayarlarsın.
+k: kaydetmeden kapandı, kurtar, otomatik kayıt, çöktü, sv$, kayboldu dosya
+q: autocad çöktü dosyam gitti | kaydetmeden kapandı geri getirmek | otomatik kayıt nerede
+r: RECOVER, AUDIT
+
+# OPTIONS | Seçenekler | OP | Dosya
+d: AutoCAD'in genel ayarlarını açar: renkler, imleç, otomatik kayıt, seçim.
+w: Arka plan rengi ya da imleç boyutu gibi genel bir ayarı değiştirmek istiyorsan
+s: OP yazıp Enter'a bas.
+s: Display sekmesinde Colors ile arka plan rengi, Crosshair size ile imleç boyu ayarlanır.
+s: Open and Save sekmesinde otomatik kayıt vardır.
+k: seçenek, ayarlar, arka plan rengi, imleç boyutu, options, tercih
+q: arka plan rengini değiştirmek | imleci büyütmek | ayarlar nerede | siyah ekranı beyaz yapmak
+r: DSETTINGS, UNITS
+
+# DSETTINGS | Çizim yardımcıları ayarı | DS | Çizim yardımcıları
+d: Nesne yakalama (OSNAP), kutupsal izleme, ızgara ve dinamik giriş ayarlarını tek pencerede açar.
+w: Hangi noktalara yakalanacağını seçmek istiyorsan
+s: DS yazıp Enter'a bas.
+s: Object Snap sekmesinde en az Endpoint, Midpoint, Center, Intersection ve Perpendicular'ı işaretle.
+s: OK de; F3'ün açık olduğundan emin ol.
+i: Hepsini birden açma; istemediğin noktalara yakalanırsın.
+k: osnap ayar, nesne yakalama, uç nokta, orta nokta, yakala, snap ayar, kesişim yakala
+q: nesne yakalama ayarları | uç noktaya yakalanmıyor | orta noktayı yakalamak | osnap nasıl açılır
+r: LINE, OPTIONS
+
+# LTSCALE | Çizgi tipi ölçeği | LTS | Özellikler
+d: Kesikli ve noktalı çizgilerin aralığını bütün çizimde büyütür ya da küçültür.
+w: Kesikli çizgi düz çizgi gibi görünüyorsa
+s: LTS yazıp Enter'a bas.
+s: Yeni değeri gir. cm ile çizip 1/50 basacaksan 5, 1/100 basacaksan 10 iyi bir başlangıçtır.
+s: Paftada çizgi düz görünüyorsa Layout sekmesindeyken PSLTSCALE yazıp değerini 0 yap, sonra REGENALL yaz.
+k: kesikli görünmüyor, çizgi tipi ölçeği, ltscale, noktalı, kesik kesik, aks çizgisi düz
+q: kesikli çizgi düz görünüyor | aks çizgisi noktalı görünmüyor | çizgi tipi aralığını ayarlamak
+r: LINETYPE, LAYER
+
+# LINETYPE | Çizgi tipi | LT | Özellikler
+d: Kesikli, noktalı, eksen gibi çizgi tiplerini yükler ve seçer.
+w: Aks çizgisini kesik-noktalı yapmak istiyorsan
+s: LT yazıp Enter'a bas, Load de.
+s: Aks için CENTER, görünmeyen kenar için HIDDEN ya da DASHED seç.
+s: Çizgi tipini LAYER paletinden katmana ata.
+k: çizgi tipi, kesikli, noktalı çizgi, eksen çizgisi, linetype, center, dashed
+q: kesikli çizgi çizmek istiyorum | aks çizgisi tipini değiştirmek | noktalı çizgi nasıl yapılır | aks çizgisini kesikli yapmak
+r: LTSCALE, LAYER, LWEIGHT
+
+# LWEIGHT | Çizgi kalınlığı | LW | Özellikler
+d: Çizgilerin baskıdaki kalınlığını ayarlar.
+w: Kesit çizgisi kalın, ölçü çizgisi ince çıksın istiyorsan
+s: Kalınlığı en doğrusu LAYER paletinde Lineweight sütunundan katmana ver.
+s: Ekranda görmek için LW yazıp Display Lineweight'i işaretle.
+k: çizgi kalınlığı, kalın, ince, lineweight, kalınlaştır
+q: çizgiyi kalın yapmak | çizgi çok kalın | çizgiyi kalınlaştırmak istiyorum | çizgi kalınlığını değiştirmek | çizgi kalınlığı görünmüyor
+r: LAYER, PEDIT, PROPERTIES
+
+# COLOR | Renk | COL | Özellikler
+d: Yeni çizilecek nesnelerin rengini seçer.
+w: Rengi elle seçmek istiyorsan (çoğu zaman ByLayer bırakmak daha doğrudur)
+s: Var olan nesnenin rengi için nesneyi seç ve Home > Properties panelindeki renk listesinden seç.
+s: Yeni nesneler için COL yazıp rengi seç.
+i: Rengi katmandan ver ve burada ByLayer bırak; sonradan bütün aksların rengini tek yerden değiştirirsin.
+k: renk, renk değiştir, color, kırmızı, boya çizgi
+q: rengini değiştirmek istiyorum | çizginin rengini kırmızı yapmak | renk değişmiyor
+r: LAYER, PROPERTIES, SETBYLAYER
+
+# COPYBASE | Taban noktalı kopyala | Ctrl+Shift+C | Pano
+d: Nesneleri, seçtiğin bir taban noktasıyla panoya kopyalar.
+w: Bir çizimden başka bir DWG dosyasına düzgün hizayla kopyalayacaksan
+s: Nesneleri seç, Ctrl+Shift+C'ye bas, taban noktasına tıkla.
+s: Diğer çizime geç, Ctrl+V'ye bas ve yerine tıkla.
+s: Aynı koordinata yapıştırmak için PASTEORIG yaz.
+p: 1
+k: başka çizime kopyala, başka dosyaya, dosyalar arası, copybase
+q: başka çizime kopyalamak istiyorum | bir dosyadan diğerine nesne taşımak | başka dwg ye yapıştırmak | başka dosyaya kopyalamak
+r: COPY, PASTEORIG, PASTEBLOCK, WBLOCK
+
+# ISOLATEOBJECTS | Yalnız seçileni göster | | Görünüm
+d: Seçtiğin nesneler dışındaki her şeyi geçici olarak gizler.
+w: Karışık bir çizimde birkaç nesneyle rahat çalışmak istiyorsan
+s: Nesneleri seç, sağ tıkla, Isolate > Isolate Objects de.
+s: Geri getirmek için sağ tıkla, Isolate > End Object Isolation de.
+p: 1
+k: gizle nesne, sadece seçili, izole nesne, göster yalnız
+q: sadece seçili nesneleri görmek | nesneyi gizlemek istiyorum | diğer nesneleri gizlemek
+r: LAYISO, LAYOFF
+
+# HATCHEDIT | Taramayı düzenle | HE | Değiştirme
+d: Var olan taramanın desenini, ölçeğini ve açısını değiştirir.
+w: Yapılmış bir taramayı değiştirmek istiyorsan
+s: Taramaya tıkla; şeritte Hatch Editor sekmesi açılır.
+s: Deseni, Scale ve Angle değerlerini değiştir.
+p: 1
+k: tarama düzenle, tarama değiştir, tarama ölçeği, desen değiştir, sık
+q: taramayı değiştirmek | tarama çok sık görünüyor | desen ölçeğini değiştirmek
+r: HATCH, DRAWORDER
+
+# FIND | Bul ve değiştir | | Yazı ve ölçü
+d: Çizimdeki yazıları arar, istersen toplu değiştirir.
+w: Aynı yazıyı birçok yerde birden değiştirmek istiyorsan
+s: FIND yazıp Enter'a bas.
+s: Aranan ve yeni yazıyı gir, Replace All de.
+k: bul değiştir, yazı ara, find, toplu değiştir
+q: yazıyı aramak | bütün yazılarda değiştirmek | bul ve değiştir
+r: TEXTEDIT, QSELECT
+
+# EXTRUDE | Yükselt (3B katı) | EXT | 3B
+d: Kapalı bir şekle yükseklik vererek 3B katı oluşturur.
+w: Plandaki kolonu ya da duvarı üç boyutlu yapmak istiyorsan
+s: EXT yazıp Enter'a bas, kapalı şekli seçip Enter'a bas.
+s: Yüksekliği yaz.
+s: Görmek için Shift + fare tekerleğine basılı tutup sürükle.
+i: Şekil kapalı polyline değilse katı değil yüzey oluşur.
+p: 1
+k: 3b yap, 3 boyut, üç boyut, yükseklik ver, extrude, katı
+q: 3 boyutlu yapmak istiyorum | kolona yükseklik vermek | plandan 3d ye geçmek | çizimi üç boyutlu hale getirmek
+r: PRESSPULL, UNION, SUBTRACT, 3DORBIT
+
+# PRESSPULL | Bas-çek | | 3B
+d: Kapalı bir bölgeyi ya da katının yüzünü iterek ya da çekerek hacim verir.
+w: Kapalı bölgeyi sınır çizmeden yükseltmek istiyorsan
+s: PRESSPULL yazıp Enter'a bas.
+s: Bölgenin içine tıkla, yönü göster ve mesafeyi yaz.
+k: bas çek, it, çek, presspull, yüzey çek
+q: yüzeyi çekmek | duvarı yükseltmek
+r: EXTRUDE
+
+# UNION | Katıları birleştir | UNI | 3B
+d: Birden çok 3B katıyı ya da bölgeyi tek parça yapar.
+w: Kolon ve kirişi tek katı haline getirmek istiyorsan
+s: UNI yazıp Enter'a bas, katıları seçip Enter'a bas.
+p: 1
+k: katı birleştir, union
+q: iki katıyı birleştirmek
+r: SUBTRACT, INTERSECT
+
+# SUBTRACT | Katıdan çıkar | SU | 3B
+d: Bir katıdan başka bir katının hacmini çıkarır.
+w: Duvarda kapı ya da döşemede boşluk açmak istiyorsan (3B)
+s: SU yazıp Enter'a bas, kalacak katıyı seçip Enter'a bas.
+s: Çıkarılacak katıyı seçip Enter'a bas.
+k: katıdan çıkar, delik aç, oy, subtract
+q: katıya delik açmak | duvarda 3d boşluk açmak
+r: UNION, SLICE
+
+# SLICE | Katıyı kes | SL | 3B
+d: 3B katıyı bir düzlemle ikiye böler.
+w: Üç boyutlu bir katıyı kesmek istiyorsan
+s: SL yazıp Enter'a bas, katıyı seçip Enter'a bas.
+s: Kesme çizgisinin iki noktasını göster.
+s: Kalacak tarafa tıkla ya da ikisi de kalsın diye B yaz.
+p: 1
+k: katı kes, 3b kes, slice, katıyı böl
+q: 3 boyutlu katıyı kesmek | katıyı ikiye bölmek
+r: SUBTRACT, SECTIONPLANE
+
+# 3DORBIT | 3B döndürerek bak | 3DO | 3B
+d: Modele farklı açılardan bakmanı sağlar; nesneyi döndürmez.
+w: 3B modeli çevirerek görmek istiyorsan
+s: Shift tuşu ile fare tekerleğine birlikte basılı tutup sürükle.
+s: Plana dönmek için ViewCube'da TOP yüzüne tıkla ya da PLAN yazıp iki kez Enter'a bas.
+k: 3b bak, orbit, etrafında dön, plana dön, görünüşü çevir
+q: 3 boyutlu bakmak istiyorum | görünüş döndü plana nasıl dönerim | modeli çevirerek bakmak
+r: ZOOM, EXTRUDE, VSCURRENT

@@ -1,0 +1,209 @@
+; AutoCAD'in sorduğu | Türkçesi
+; KOMUT>istem biçimi yalnızca o komutta geçerlidir ve genel çeviriden önce gelir.
+Select objects | Nesneleri seç, bitince Enter'a bas.
+STRETCH>Select objects | Uzayacak ucu sağdan sola çizdiğin yeşil pencereyle seç, sonra Enter'a bas.
+BLOCK>Select objects | Bloğa girecek nesneleri seç, bitince Enter'a bas.
+SUBTRACT>Select objects | Önce kalacak katıyı seç, Enter'a bas; sonra çıkarılacakları seç.
+Select object | Nesneyi seç.
+LINE>Specify first point | Başlangıç noktasına tıkla.
+LINE>Specify next point | Fareyle yönü göster, uzunluğu yazıp Enter'a bas. Bitirmek için boş Enter.
+PLINE>Specify next point | Sonraki köşeyi göster ya da uzunluğu yaz. Bitirmek için boş Enter.
+XLINE>Specify a point | Yardımcı çizginin geçeceği noktaya tıkla.
+XLINE>Specify through point | Çizginin geçeceği ikinci noktaya tıkla. Bitirmek için Enter.
+RAY>Specify through point | Işının geçeceği noktaya tıkla. Bitirmek için Enter.
+MLINE>Specify start point | Duvarın başlangıcına tıkla. Kalınlık için önce S yaz.
+MLINE>Specify next point | Duvarın sonraki köşesini göster. Bitirmek için boş Enter.
+DIST>Specify first point | Ölçülecek ilk noktaya tıkla.
+DIST>Specify second point | Ölçülecek ikinci noktaya tıkla.
+Specify first point | İlk noktaya tıkla.
+Specify next point | Sonraki noktaya tıkla. Bitirmek için Enter.
+Specify second point | İkinci noktaya tıkla.
+Specify third point | Üçüncü noktaya tıkla.
+Specify start point | Başlangıç noktasına tıkla.
+Specify end point | Bitiş noktasına tıkla.
+Specify a point | Bir noktaya tıkla.
+Specify point | Bir noktaya tıkla.
+Specify center | Merkeze tıkla.
+Specify center point | Merkeze tıkla.
+Specify center point for circle | Çemberin merkezine tıkla.
+Specify radius of circle | Yarıçapı yazıp Enter'a bas. Çap girmek için önce D yaz.
+Specify diameter of circle | Çapı yazıp Enter'a bas.
+Specify first point on circle | Çemberin geçeceği ilk noktaya tıkla.
+Specify second point on circle | Çemberin geçeceği ikinci noktaya tıkla.
+Specify third point on circle | Çemberin geçeceği üçüncü noktaya tıkla.
+Specify first end point of circle's diameter | Çapın bir ucuna tıkla.
+Specify second end point of circle's diameter | Çapın diğer ucuna tıkla.
+Specify point on object for first tangent of circle | Çemberin değeceği ilk nesneye tıkla.
+Specify point on object for second tangent of circle | Çemberin değeceği ikinci nesneye tıkla.
+Specify start point of arc | Yayın başlangıcına tıkla.
+Specify second point of arc | Yayın üzerinden geçeceği bir noktaya tıkla.
+Specify end point of arc | Yayın bitişine tıkla.
+Specify endpoint of arc | Yayın bitişine tıkla.
+Specify center point of arc | Yayın merkezine tıkla.
+Specify radius of arc | Yayın yarıçapını yaz.
+Specify included angle | Yayın kaç derece açılacağını yaz. Kapı için 90.
+Specify length of chord | Yayın iki ucu arasındaki düz mesafeyi yaz.
+Specify tangent direction for the start point of arc | Yayın başlangıçta gideceği yönü göster.
+RECTANG>Specify first corner point | İlk köşeye tıkla.
+RECTANG>Specify other corner point | Karşı köşeye tıkla ya da ölçüyü 25,50 biçiminde yazıp Enter'a bas.
+Specify first corner point | İlk köşeye tıkla.
+Specify other corner point | Karşı köşeye tıkla.
+Specify first corner | İlk köşeye tıkla.
+Specify opposite corner | Karşı köşeye tıkla.
+Specify other corner | Karşı köşeye tıkla.
+Specify second corner | Karşı köşeye tıkla.
+Specify dimensions for rectangles | Eni ve boyu sırayla yaz.
+Specify length for rectangles | Yatay ölçüyü yaz.
+Specify width for rectangles | Düşey ölçüyü yaz.
+Specify fillet radius for rectangles | Köşe yarıçapını yaz.
+Enter number of sides | Kenar sayısını yazıp Enter'a bas.
+Specify center of polygon | Çokgenin merkezine tıkla.
+Specify axis endpoint of ellipse | Elipsin bir ekseninin ucuna tıkla.
+Specify other endpoint of axis | Eksenin diğer ucuna tıkla.
+Specify distance to other axis | Diğer eksenin yarı uzunluğunu yaz.
+Specify center of ellipse | Elipsin merkezine tıkla.
+Specify endpoint of axis | Eksenin ucuna tıkla.
+Specify inside diameter of donut | İç çapı yaz. İçi dolu daire (donatı) için 0.
+Specify outside diameter of donut | Dış çapı yaz. cm ile çiziyorsan Ø16 için 1.6.
+Specify center of donut | Dolu dairenin konacağı yere tıkla. Bitirmek için Enter.
+Pick internal point | Taranacak kapalı alanın içine tıkla. Bitince Enter'a bas.
+Specify internal point | Kapalı alanın içine tıkla.
+Specify start tangent | Eğrinin başlangıç yönünü göster ya da Enter'a bas.
+Enter next point | Eğrinin geçeceği sonraki noktaya tıkla. Bitirmek için Enter.
+MOVE>Specify base point | Nesneyi tutacağın noktaya tıkla (köşesi ya da merkezi).
+COPY>Specify base point | Nesneyi tutacağın noktaya tıkla (köşesi ya da merkezi).
+ROTATE>Specify base point | Dönme merkezine tıkla.
+SCALE>Specify base point | Büyürken yerinde kalacak noktaya tıkla.
+STRETCH>Specify base point | Çekmek için tutacağın noktaya tıkla.
+MIRROR>Specify first point of mirror line | Simetri ekseninin ilk noktasına tıkla.
+Specify base point | Taban noktasına tıkla.
+MOVE>Specify second point | Yeni yere tıkla ya da yönü gösterip mesafeyi yaz.
+COPY>Specify second point | Kopyanın yerine tıkla ya da yönü gösterip mesafeyi yaz. Bitirmek için Enter.
+STRETCH>Specify second point | Ne kadar çekileceğini göster ya da yönü gösterip mesafeyi yaz.
+Specify first point of mirror line | Simetri ekseninin ilk noktasına tıkla.
+Specify second point of mirror line | Simetri ekseninin ikinci noktasına tıkla.
+Erase source objects | Asıl nesne silinsin mi? N kalsın, Y silinsin.
+Specify rotation angle | Açıyı yazıp Enter'a bas. 90 saat yönünün tersine, -90 saat yönüne döndürür.
+Specify the reference angle | Şimdiki açıyı yaz ya da iki noktayla göster.
+Specify the new angle | Olması gereken açıyı yaz ya da göster.
+Specify scale factor | Çarpanı yaz: 2 iki katı, 0.5 yarısı. Belli bir ölçüye getirmek için R yaz.
+Specify reference length | Şimdiki uzunluğu yaz ya da iki ucuna tıkla.
+Specify new length | Olması gereken uzunluğu yaz.
+Select object to trim | Silinecek parçanın üzerine tıkla. Bitince Enter'a bas.
+Select object to extend | Uzayacak çizginin ucuna yakın bir yere tıkla. Bitince Enter'a bas.
+Select cutting edges | Sınır olacak nesneleri seç, Enter'a bas. Hepsi sınır olsun diye doğrudan Enter.
+Select boundary edges | Uzayacağı sınırı seç, Enter'a bas. Hepsi sınır olsun diye doğrudan Enter.
+FILLET>Select first object | Birleşecek ilk çizgiye tıkla. Yarıçap için önce R yaz.
+FILLET>Select second object | İkinci çizgiye tıkla. Shift basılıyken tıklarsan köşe keskin olur.
+Specify fillet radius | Yarıçapı yaz. Keskin köşe için 0.
+Select first object | İlk nesneye tıkla.
+Select second object | İkinci nesneye tıkla.
+Select 2D polyline | Bütün köşelerine uygulanacak polyline'a tıkla.
+Select first line | İlk çizgiye tıkla.
+Select second line | İkinci çizgiye tıkla.
+Specify first chamfer distance | İlk kenardaki pah mesafesini yaz.
+Specify second chamfer distance | İkinci kenardaki pah mesafesini yaz.
+Specify offset distance | Öteleme mesafesini yazıp Enter'a bas.
+Select object to offset | Ötelenecek nesneye tıkla. Bitirmek için Enter.
+Specify point on side to offset | Kopya hangi tarafta oluşsun? O tarafa tıkla.
+OFFSET>Specify through point | Kopyanın geçeceği noktaya tıkla.
+Specify through point | Geçeceği noktaya tıkla.
+Enter layer option for offset objects | Kopya hangi katmanda olsun? C geçerli katman, S asıl nesnenin katmanı.
+Select source object or multiple objects to join at once | Birleşecek parçaları seç, Enter'a bas.
+Select objects to join | Birleşecek diğer parçaları seç, Enter'a bas.
+Specify second break point | Silinecek parçanın bitişine tıkla. Başını yeniden göstermek için önce F yaz.
+Specify first break point | Silinecek parçanın başına tıkla.
+Specify break point | Bölüneceği noktaya tıkla.
+Select an object to measure | Ölçülecek çizgiye tıkla ya da aşağıdaki seçeneklerden birini yaz.
+Select object to measure | Ölçülecek nesneye tıkla.
+LENGTHEN>Select an object to change | Değişecek ucuna yakın bir yere tıkla.
+Specify total length | Yeni toplam uzunluğu yaz.
+Enter delta length | Eklenecek uzunluğu yaz. Kısaltmak için eksi değer.
+Enter percentage length | Yüzde kaç olacağını yaz; 150 bir buçuk katı.
+Select object to divide | Bölünecek nesneye tıkla.
+Enter the number of segments | Kaç eşit parçaya bölüneceğini yaz.
+Specify length of segment | Noktalar arasındaki mesafeyi yaz.
+Select polyline | Polyline'a ya da polyline yapılacak çizgiye tıkla.
+Specify new width for all segments | Yeni kalınlığı yaz.
+Specify starting width | Başlangıç kalınlığını yaz.
+Specify ending width | Bitiş kalınlığını yaz.
+Specify first source point | Taşınacak nesnenin ilk noktasına tıkla.
+Specify first destination point | Bu noktanın gideceği yere tıkla.
+Specify second source point | Nesnenin ikinci noktasına tıkla.
+Specify second destination point | İkinci noktanın gideceği yere tıkla.
+Specify third source point | İki nokta yeterliyse Enter'a bas.
+Scale objects based on alignment points | Nesne noktalara uyacak biçimde büyüsün mü? Y evet, N hayır.
+Select source object | Özellikleri örnek alınacak nesneye tıkla.
+Select destination object(s) | Aynı özellikleri alacak nesnelere tıkla. Bitirmek için Enter.
+Enter array type | Dizi türünü seç: R satır-sütun, PA yol boyunca, PO dairesel.
+Specify center point of array | Dizinin merkezine tıkla.
+Select path curve | Nesnelerin dizileceği çizgiye ya da eğriye tıkla.
+Enter the number of operations to undo | Kaç adım geri alınacağını yazıp Enter'a bas. Tek adım için boş Enter yeter.
+Enter number of items in array | Toplam kaç tane olacağını yaz.
+Specify the angle to fill (+=ccw, -=cw) | Toplam kaç dereceye dağılacağını yaz; tam tur 360.
+Specify first corner of text | Oklu açıklamanın yazı köşesine tıkla.
+MTEXT>Specify first corner | Yazı kutusunun ilk köşesine tıkla.
+MTEXT>Specify opposite corner | Yazı kutusunun karşı köşesine tıkla.
+Specify start point of text | Yazının başlayacağı noktaya tıkla. Ortalamak için J, sonra MC yaz.
+Specify middle point of text | Yazının tam ortasına gelecek noktaya tıkla.
+Specify height | Yazı yüksekliğini yaz.
+Specify paper height | Kâğıttaki yazı yüksekliğini yaz.
+Specify rotation angle of text | Yazının açısını yaz. Düz yazı için 0.
+Enter text | Yazıyı yaz, Enter'a bas. Bitirmek için boş satırda bir kez daha Enter.
+Select an annotation object | Düzenlenecek yazıya tıkla.
+Specify leader arrowhead location | Okun ucuna, yani gösterilecek yere tıkla.
+Specify leader landing location | Yazının duracağı yere tıkla.
+Specify first extension line origin | Ölçünün başlayacağı noktaya tıkla. Çizgiyi seçerek ölçmek için Enter.
+Specify second extension line origin | Ölçünün biteceği noktaya tıkla.
+DIMCONTINUE>Specify second extension line origin | Zincirde sıradaki noktaya tıkla. Bitirmek için iki kez Enter.
+DIMBASELINE>Specify second extension line origin | Sıradaki noktaya tıkla. Bitirmek için iki kez Enter.
+Specify dimension line location | Ölçü çizgisinin duracağı yere tıkla.
+Select continued dimension | Devam edilecek ölçüye tıkla.
+Select base dimension | Başlangıç alınacak ölçüye tıkla.
+Select arc, circle, line | Yaya, çembere ya da açının ilk çizgisine tıkla.
+Select arc or circle | Yaya ya da çembere tıkla.
+Specify dimension arc line location | Açı ölçüsünün duracağı yere tıkla.
+Select geometry to dimension | Ölçülendirilecek nesneleri seç, Enter'a bas.
+Select objects or specify first extension line origin | Ölçülecek nesnenin üzerine gel ya da ilk noktaya tıkla.
+Specify feature location | Kotu ya da koordinatı yazılacak noktaya tıkla.
+Specify leader endpoint | Yazının duracağı yere tıkla.
+Specify insertion point | Yerleşeceği noktaya tıkla.
+Specify insertion base point | Yerleştirirken tutulacak noktaya tıkla.
+Enter block name | Blok adını yaz.
+Select block reference | Bloğa tıkla.
+Select hatch object | Taramaya tıkla.
+Select an object on the layer to be turned off | Kapatılacak katmandaki bir nesneye tıkla.
+Select an object on the layer to be frozen | Dondurulacak katmandaki bir nesneye tıkla.
+Select an object on the layer to be locked | Kilitlenecek katmandaki bir nesneye tıkla.
+Select an object on the layer to be unlocked | Kilidi açılacak katmandaki bir nesneye tıkla.
+Select objects on the layer(s) to be isolated | Açık kalacak katmandan bir nesne seç, Enter'a bas.
+Select objects to be changed | Katmanı değişecek nesneleri seç, Enter'a bas.
+Select object on destination layer | Hedef katmandaki bir nesneye tıkla.
+Select object whose layer will become current | Geçerli olacak katmandaki bir nesneye tıkla.
+Specify first corner of window | Yaklaşılacak bölgenin ilk köşesine tıkla.
+Specify corner of window, enter a scale factor (nX or nXP) | İki köşe göster ya da bir seçenek yaz. Hepsini görmek için E.
+Specify corner of viewport | Pafta penceresinin ilk köşesine tıkla.
+Press pick button and drag | Basılı tutup sürükle. Bitirmek için Esc.
+Press ESC or ENTER to exit, or right-click to display shortcut menu | Fareyi sürükle. Bitirmek için Esc ya da Enter.
+Specify origin of UCS | Yeni sıfır noktasına tıkla.
+Specify point on X-axis | X ekseninin yönünü göster ya da kabul etmek için Enter.
+Specify point on the XY plane | Y yönünü göster ya da kabul etmek için Enter.
+Enter new linetype scale factor | Yeni çizgi tipi ölçeğini yaz.
+Enter new value for | Yeni değeri yazıp Enter'a bas. Değişmesin diye doğrudan Enter.
+Specify height of extrusion | Yüksekliği yazıp Enter'a bas.
+Select objects to extrude | Yükseltilecek kapalı şekli seç, Enter'a bas.
+Select object or bounded area | Yükseltilecek kapalı alanın içine tıkla.
+Specify extrusion height | Yüksekliği yaz.
+Select objects to slice | Kesilecek katıyı seç, Enter'a bas.
+Specify a point on desired side | Kalacak tarafa tıkla. İkisi de kalsın diye B yaz.
+Specify point for coordinates | Koordinatını öğrenmek istediğin noktaya tıkla.
+Specify location for coordinates | Koordinatını öğrenmek istediğin noktaya tıkla.
+Enter an option | Aşağıdaki seçeneklerden birinin büyük harfini yaz.
+Enter justification | Yazının hizasını seç. Tam orta için MC.
+Specify stretch point | Tutamaç: yeni yere tıkla ya da mesafeyi yaz. Boşluk tuşu taşı, döndür, ölçekle arasında geçer.
+Specify move point | Tutamaç: taşınacağı yere tıkla. Boşluk tuşu döndürmeye geçer.
+Object is not a polyline | Bu bir polyline değil. Polyline'a çevrilsin mi? Y evet.
+Object selected is not a polyline | Bu bir polyline değil. Polyline'a çevrilsin mi? Y evet.
+Do you want to turn it into one | Polyline'a çevrilsin mi? Y evet, N hayır.
+Repair any errors encountered in the drawing | Bulunan hatalar düzeltilsin mi? Y evet.
+Fix any errors detected | Bulunan hatalar düzeltilsin mi? Y evet.

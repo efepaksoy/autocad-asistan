@@ -1,0 +1,207 @@
+; Statik proje kartları. Biçim konular.txt ile aynıdır.
+; Genel bilgidir; numaralama ve gösterim projeden projeye değişebilir. Ders notu ve yönetmelik esastır.
+
+# Statik proje nedir, hangi paftalar olur? | Statik proje
+d: Binayı ayakta tutan elemanların (temel, kolon, perde, kiriş, döşeme) yerini, ölçüsünü ve donatısını gösteren projedir. Mimari proje mekânı, statik proje taşıyıcıyı anlatır.
+s: Temel planı: temellerin yeri, ölçüsü ve donatısı.
+s: Kolon aplikasyon planı: kolon ve perdelerin akslara göre tam yeri.
+s: Kat kalıp planları: her kattaki kolon, kiriş ve döşemelerin yeri ve boyutu.
+s: Döşeme donatı planı: döşemelerin içindeki demirler.
+s: Kiriş ve kolon detayları: tek tek elemanların donatısı ve kesitleri.
+s: Genel notlar: beton ve çelik sınıfı, paspayı, zemin bilgileri.
+k: statik proje, statik, taşıyıcı sistem, betonarme proje, paftalar neler
+q: statik proje nedir | statik proje ne anlatır | statik projede hangi paftalar olur | betonarme proje nedir | statik proje ile mimari proje farkı
+
+# Statik projeyi hangi sırayla okumalıyım? | Statik proje
+d: Genelden ayrıntıya git: önce notlar ve akslar, sonra kalıp planı, en son donatı detayları.
+s: Genel notlarda beton ve çelik sınıfına, paspayına bak.
+s: Kalıp planında aksları bul: bir yönde harf, diğer yönde rakam vardır.
+s: Kolonları (S) ve perdeleri (P) bul; hangi aks kesişiminde olduklarını not et.
+s: Kolonları birbirine bağlayan kirişleri (K) izle.
+s: Kirişlerin çevrelediği döşemeleri (D) ve kalınlıklarını oku.
+s: Merak ettiğin elemanın adını detay paftasında ara; donatısı oradadır.
+i: Başkasının projesinde anlamadığın bir yazıyı seç; soru çubuğunun üstünde "ne demek?" düğmesi çıkar.
+k: proje okuma, sıra, statik oku, projeyi anlamak
+q: statik proje nasıl okunur | statik projeyi nasıl okurum | projeyi okumaya nereden başlamalıyım | statik projeyi anlamak istiyorum
+
+# Yük binada nasıl aktarılır? | Statik proje
+d: Döşeme yükü kirişlere, kirişler kolonlara, kolonlar temele, temel de zemine aktarır. Projedeki her eleman bu zincirin bir halkasıdır.
+s: Döşeme: üzerindeki insan, eşya ve kendi ağırlığını taşır.
+s: Kiriş: döşemeden gelen yükü iki ucundaki kolonlara götürür.
+s: Kolon: üst katlardan gelen bütün yükü aşağı indirir; bu yüzden alt katlarda daha büyüktür.
+s: Temel: yükü geniş bir alana yayarak zemine verir.
+s: Perde: deprem gibi yatay kuvvetlere karşı binayı dik tutar.
+k: yük aktarımı, yük, taşıma, döşeme kiriş kolon temel
+q: yük nasıl aktarılır | döşeme yükü nereye gider | kolon kiriş döşeme ne işe yarar | taşıyıcı elemanlar nelerdir
+
+# Aks nedir, neden kullanılır? | Statik proje
+d: Akslar, binanın iskeletini hizalayan hayali çizgilerdir. Bütün kolon, kiriş ve temellerin yeri bu çizgilere göre verilir; şantiyede ilk çizilen de budur.
+s: Bir yöndekiler harfle (A, B, C), dik yöndekiler rakamla (1, 2, 3) adlandırılır.
+s: Bir yeri tarif etmek için kesişim söylenir: "B-2 kolonu" gibi.
+s: İki aks arasındaki mesafeye açıklık (aks aralığı) denir.
+s: Çizimde kesik-noktalı ince çizgi ve ucunda balon ile gösterilir.
+k: aks nedir, aks ne işe yarar, açıklık, aks harfi
+q: aks nedir | akslar neden kullanılır | aks aralığı ne demek
+r: LINE, OFFSET, LAYER
+
+# Kolon gösterimi: S101 30/60 | Statik proje
+d: S kolonu (sütun) gösterir. 101'in ilk rakamı çoğunlukla katı, son ikisi kolon numarasını, 30/60 da kesit ölçüsünü (cm) verir.
+s: Kalıp planında içi dolu ya da taralı dikdörtgen olarak görünür.
+s: Aynı kolon üst katta S201, S301 diye devam eder; altta kalan kısım temele kadar iner.
+s: Kesit ölçüsünün hangi yönde uzun olduğuna plandan bak.
+i: Seçtiğin kolon yazısını okumak için soru çubuğuna "S101 30/60 10Ø16" yazabilirsin; donatı oranını da hesaplarım.
+k: s101, kolon ismi, kolon numarası, kolon gösterimi, kolon yazısı
+q: s101 ne demek | kolon isimleri nasıl okunur | kolon numarası ne anlama gelir
+
+# Kiriş gösterimi: K101 25/50 | Statik proje
+d: K kirişi gösterir. 25/50, genişliği 25 cm ve yüksekliği 50 cm demektir. Yükseklik döşeme kalınlığını da içerir.
+s: Kalıp planında iki kolon arasında paralel iki çizgi olarak görünür.
+s: Döşeme altında kaldığı için görünmeyen kenarı kesik çizgi olabilir.
+s: 15 cm döşemeyle birlikte 25/50 kirişin döşeme altından sarkan kısmı 35 cm'dir.
+k: k101, kiriş ismi, kiriş gösterimi, kiriş yazısı, sarkan
+q: k101 ne demek | kiriş ölçüsü nasıl okunur | 25/50 ne demek | kiriş yüksekliği döşemeyi içerir mi
+
+# Döşeme gösterimi: D101 d=15 | Statik proje
+d: D döşemeyi, d=15 ise kalınlığının 15 cm olduğunu gösterir.
+s: Kirişlerin çevrelediği her alan ayrı bir döşemedir ve ayrı numara alır.
+s: Yükünü kısa kenar yönünde taşıyana tek doğrultuda, iki yönde taşıyana çift doğrultuda çalışan döşeme denir.
+s: Uzun kenarın kısa kenara oranı 2'den büyükse tek doğrultuda, küçükse çift doğrultuda çalışır.
+s: Bir kenarı boşta olan (balkon) döşemeye konsol denir.
+k: d101, döşeme ismi, döşeme kalınlığı, tek doğrultu, çift doğrultu, konsol, plak
+q: d101 ne demek | döşeme kalınlığı nasıl yazılır | tek doğrultuda çalışan döşeme nedir | konsol döşeme
+
+# Perde nedir, planda nasıl görünür? | Statik proje
+d: Perde, uzun kenarı kalınlığının en az altı katı olan düşey taşıyıcıdır. Depremde binanın yatay ötelenmesini azaltır.
+s: Planda uzun, ince, dolu bir dikdörtgen olarak görünür ve P ile adlandırılır.
+s: Çoğunlukla asansör ve merdiven çevresinde ya da dış akslarda olur.
+s: İki ucunda donatısı sıklaştırılmış uç bölgeleri vardır.
+k: perde, perde duvar, shear wall, p101
+q: perde nedir | perde ile kolon farkı | perde duvar planda nasıl görünür
+
+# Kalıp planı nedir, nasıl okunur? | Statik proje
+d: Bir katın döşemesine alttan yukarı bakıldığında görülen kolon, kiriş ve döşemeleri gösterir. Kalıpçı bu paftaya göre kalıp yapar.
+s: Aksları ve aralarındaki ölçüleri oku.
+s: Dolu ya da taralı dikdörtgenler kolon ve perdedir.
+s: Kolonlar arasındaki paralel çizgiler kiriştir; üstünde adı ve ölçüsü yazar.
+s: Boş alanların ortasındaki yazı döşemenin adı ve kalınlığıdır.
+s: Çapraz çizgili dikdörtgen boşluktur (merdiven, asansör, baca).
+i: Dersler sekmesindeki "Statik 1: Kalıp planı" dersinde bunu kendin çiziyorsun.
+k: kalıp planı, kat planı statik, kalıp, boşluk çapraz
+q: kalıp planı nedir | kalıp planı nasıl okunur | çapraz çizgili kutu ne demek | kalıp planı nasıl çizilir
+
+# Kolon aplikasyon planı nedir? | Statik proje
+d: Kolon ve perdelerin aksa göre tam yerini gösterir. Kolon her zaman aksın tam ortasında değildir; kaçıklığı buradan okunur.
+s: Her kolon için aksın iki yanındaki mesafeye bak: 10 ve 20 yazıyorsa 30'luk kolon aksa göre kaçıktır.
+s: Şantiyede kolonların yeri zemine bu plana göre işaretlenir.
+k: aplikasyon, aplikasyon planı, kolon yeri, kaçıklık
+q: aplikasyon planı nedir | kolonun aksa göre yeri | kolon aplikasyon planı nasıl okunur
+
+# Temel türleri ve temel planı | Statik proje
+d: Temel planı, kolonların altındaki temellerin yerini ve ölçüsünü gösterir.
+s: Tekil temel: her kolonun altında ayrı bir pabuç.
+s: Sürekli temel: bir sıradaki kolonları birleştiren uzun şerit.
+s: Radye temel: bütün binanın altındaki tek kalın plak; zayıf zeminde ve yüksek yapıda kullanılır.
+s: Bağ kirişi: tekil temelleri birbirine bağlar.
+s: Temelin altındaki ince, donatısız beton katmanına grobeton denir.
+k: temel, tekil temel, radye, sürekli temel, grobeton, temel planı, bağ kirişi
+q: temel planı nasıl okunur | radye temel nedir | tekil temel nedir | grobeton nedir | temel çeşitleri
+
+# Donatı yazısı nasıl okunur: 4Ø16 | Statik proje
+d: İlk sayı adet, Ø'den sonraki sayı çap (mm). 4Ø16, 16 mm çaplı 4 çubuk demektir.
+s: 4Ø16: 4 adet, 16 mm çaplı çubuk.
+s: Ø10/15: 10 mm çaplı çubuk, 15 cm arayla.
+s: Ø8/20/10: 8 mm çaplı etriye; ortada 20 cm, uçlarda 10 cm arayla.
+s: L=450: çubuğun toplam boyu 450 cm.
+i: Soru çubuğuna donatıyı aynen yaz, örneğin "8Ø16"; anlamını, alanını ve ağırlığını söylerim.
+k: donatı oku, donatı yazısı, çap işareti anlamı, 4ø16, fi 16, donatı ne demek
+q: donatı yazısı nasıl okunur | 4ø16 ne demek | ø8/20/10 ne demek | fi 16 ne demek
+
+# Donatı çeşitleri: boyuna, etriye, çiroz, pilye | Statik proje
+d: Betonun çekmeye karşı zayıflığını donatı karşılar. Her donatının ayrı bir görevi vardır.
+s: Boyuna donatı: eleman boyunca uzanır, eğilme ve basınç kuvvetini taşır.
+s: Etriye: boyuna donatıyı çember gibi sarar, kesmeyi taşır ve betonu bir arada tutar.
+s: Çiroz: karşılıklı iki boyuna donatıyı birbirine bağlayan kancalı küçük çubuk.
+s: Pilye: açıklıkta altta, mesnette üstte olacak biçimde kırılmış çubuk; daha çok eski projelerde görülür.
+s: Montaj donatısı: kirişin üstünde etriyeyi yerinde tutan çubuk.
+s: Gövde donatısı: yüksek kirişlerin yan yüzlerindeki çubuk.
+k: etriye nedir, çiroz, pilye, montaj donatısı, boyuna donatı, gövde donatısı
+q: etriye ne işe yarar | çiroz nedir | pilye nedir | boyuna donatı nedir | montaj demiri nedir
+
+# Kirişte donatı neden bazen altta bazen üstte? | Statik proje
+d: Donatı, betonun çekildiği tarafa konur. Açıklığın ortasında kiriş aşağı sarkar ve altı çekilir; kolona yakın yerde üstü çekilir.
+s: Açıklık ortası: ana donatı altta.
+s: Kolon yüzü (mesnet): ana donatı üstte. İlave donatılar buraya konur.
+s: Konsolda (balkon) ana donatı baştan sona üsttedir.
+k: mesnet, açıklık, alt donatı, üst donatı, ilave donatı, moment, çekme
+q: donatı neden altta | mesnet donatısı neden üstte | açıklık ve mesnet nedir | balkonda demir neden üstte
+
+# Kiriş açılımı (boy kesiti) nasıl okunur? | Statik proje
+d: Kirişi yandan gösterir; altında içindeki her çubuk ayrı ayrı çizilip boyu ve adedi yazılır.
+s: Üstteki görünüşte kolonları, açıklıkları ve etriye aralıklarını oku.
+s: Uçlardaki sık etriye bölgesinin uzunluğuna bak.
+s: Alttaki açılımda her çubuğun adedi, çapı, boyu (L=) ve kanca ölçüleri yazar.
+s: A-A gibi kesit işaretlerinin olduğu yerin kesitini yandaki küçük çizimden oku.
+k: kiriş açılımı, boy kesit, kiriş detayı, donatı açılımı, demir açılımı
+q: kiriş açılımı nasıl okunur | kiriş detayı nedir | donatı açılımı ne demek
+
+# Paspayı nedir? | Statik proje
+d: Donatı ile betonun dış yüzü arasındaki beton kalınlığıdır. Donatıyı paslanmadan ve yangından korur, betonla kaynaşmasını sağlar.
+s: Çizimde kesit kenarından içeri doğru OFFSET ile verilir.
+s: Toprağa değen temelde, bina içindeki kiriş ve kolondan daha büyüktür.
+s: Kullanılacak değeri projenin genel notlarından al.
+k: paspayı, pas payı, beton örtüsü, net beton örtüsü
+q: paspayı nedir | paspayı ne kadar olur | neden paspayı bırakılır
+r: OFFSET
+
+# Bindirme ve filiz nedir? | Statik proje
+d: Çubuklar yetmediğinde ikisi yan yana üst üste getirilir; bu boya bindirme denir. Alt kattan yukarı uzatılan kolon donatısına filiz denir.
+s: Bindirme boyunda kuvvet bir çubuktan diğerine beton üzerinden geçer; kısa olursa çubuk sıyrılır.
+s: Kolon filizi, döşeme betonundan sonra üst kattaki kolon donatısına eklenmek için bırakılır.
+s: Boyu projede yazar; çap büyüdükçe uzar.
+k: bindirme, filiz, kenetlenme, ek boyu
+q: bindirme boyu nedir | filiz ne demek | kenetlenme nedir | kolon filizi nedir
+
+# Beton ve çelik sınıfı: C30/37, B420C | Statik proje
+d: C30/37 betonun, B420C donatı çeliğinin dayanımını gösterir. Genel notlarda ve antette yazar.
+s: C30/37: 28 günlük basınç dayanımı silindir numunede 30 MPa, küp numunede 37 MPa.
+s: B420C: akma dayanımı 420 MPa; C harfi süneklik sınıfıdır.
+s: Eski projelerde BS25, S420 gibi yazımlar görebilirsin.
+k: beton sınıfı, c30, c25, b420c, s420, çelik sınıfı, malzeme
+q: c30/37 ne demek | b420c ne demek | beton sınıfı nedir | s420 nedir
+
+# Kot nedir: ±0.00, +3.00 | Statik proje
+d: Kot, bir yüzeyin seçilen sıfır noktasına göre yüksekliğidir ve metreyle yazılır. +3.00, sıfırdan 3 m yukarıda demektir.
+s: ±0.00 çoğunlukla zemin kat döşemesinin üstüdür.
+s: Eksi değerler aşağısıdır; -1.50 temel üstü olabilir.
+s: Statik projedeki kot kaba betonun üstüdür; mimarideki kaplama üstü olabilir. Aradaki fark kaplama kalınlığıdır.
+k: kot nedir, sıfır kotu, seviye, yükseklik işareti
+q: kot nedir | +3.00 ne demek | sıfır kotu neresi | statik kot ile mimari kot farkı
+r: DIMORDINATE
+
+# Kesit işareti A-A ne demek? | Statik proje
+d: Çizimin o çizgiden kesilip ok yönünde bakıldığını anlatır. Aynı harfle adlandırılmış kesit çizimini ara.
+s: Oklar hangi yöne bakıldığını gösterir.
+s: Kesilen beton taralı ya da kalın çizgili olur; arkada görünenler ince çizilir.
+s: Kesit çoğunlukla daha büyük ölçektedir (1/20 gibi); ölçeğini altından oku.
+k: kesit işareti, a-a, kesit çizgisi, ok yönü, görünüş
+q: a-a kesiti ne demek | kesit işareti nedir | kesit nasıl okunur
+
+# Statik projede hangi katmanları açmalıyım? | Statik proje
+d: Her eleman türü kendi katmanında olsun; böylece kalıp planından donatıyı tek tıkla gizleyebilirsin.
+s: AKS: kırmızı, CENTER çizgi tipi, ince.
+s: KOLON ve PERDE: kalın çizgi.
+s: KIRIS: orta kalınlık.
+s: DOSEME, TEMEL, DONATI: ayrı renklerde.
+s: OLCU, YAZI, TARAMA: ince.
+i: Ofisin ya da hocanın katman listesi varsa onu kullan.
+k: statik katman, katman listesi, katman standardı
+q: statik projede katmanlar nasıl olmalı | betonarme çizimde hangi katmanlar | kalıp planı katmanları
+r: LAYER, LAYISO
+
+# Hangi pafta hangi ölçekte çizilir? | Statik proje
+d: Planlar çoğunlukla 1/50, detay ve kesitler 1/20 ya da 1/25 basılır. Ölçeği antetten ve çizimin altından oku.
+s: Model alanında hepsini gerçek ölçüsünde (1:1) çiz.
+s: Ölçeği Layout'taki pencereye ver: cm ile çizimde 1/50 için 0.2xp, 1/20 için 0.5xp.
+k: plan ölçeği, detay ölçeği, 1/20, 1/25, pafta ölçeği statik
+q: kalıp planı kaç ölçek çizilir | kalıp planı hangi ölçekte | detay ölçeği nedir | statik proje ölçekleri
+r: LAYOUT, MVIEW

@@ -1,0 +1,315 @@
+; # Ad | kısayol | bölüm
+; d: açıklama   y: nerede   m: ipucu metninde aranacak ifadeler (| ile ayrılır)   v: aç/kapa düğmesinin ayarı
+; k: anahtar kökler   q: örnek sorular
+
+# Uygulama menüsü (kırmızı A) | | Ana ekran
+d: Yeni, Aç, Kaydet, Yazdır ve dosyayı onarma gibi dosya işlerini barındırır. Üstteki arama kutusuna komut adı da yazabilirsin.
+y: Sol üst köşe
+m: Application Menu|application button
+k: uygulama menüsü, a harfi, sol üst, kırmızı a
+q: dosya menüsü nerede | uygulama menüsü nedir
+
+# Hızlı erişim çubuğu | | Ana ekran
+d: Yeni, Aç, Kaydet, Yazdır, Geri al ve İleri al gibi sık kullanılan düğmeler. Sağındaki okla düğme ekleyip çıkarabilirsin; "Show Menu Bar" buradan klasik menüyü açar.
+y: Pencerenin en üstünde, solda
+m: Customize Quick Access Toolbar
+k: hızlı erişim, quick access, üst çubuk, klasik menü, menü çubuğu
+q: klasik menüyü açmak | hızlı erişim çubuğu nedir | üst menü nerede
+
+# Şerit (Ribbon) | | Ana ekran
+d: Komutların sekmeler halinde dizildiği geniş menü. Sekmelerin altındaki bölümlere panel denir; panel adının yanındaki küçük ok gizli komutları açar.
+y: Çizim alanının üstünde
+m: Minimize to Tabs|Minimize to Panel|Minimize Ribbon
+k: şerit, ribbon, üst menü, sekme, panel
+q: ribbon nedir | şerit menü nedir | sekmeler ne işe yarar
+
+# Home sekmesi | | Ana ekran
+d: Günlük işlerin hemen hepsi burada: Draw (çizim), Modify (değiştirme), Annotation (yazı-ölçü), Layers (katman), Block, Properties (özellikler).
+y: Şeritteki ilk sekme
+k: home sekmesi, ana sekme
+q: home sekmesinde ne var
+
+# Insert sekmesi | | Ana ekran
+d: Blok ekleme, PDF ve resim bağlama, dış referans ve Excel bağlantısı buradadır.
+y: Şeritteki ikinci sekme
+k: insert sekmesi
+q: insert sekmesi ne işe yarar
+
+# Annotate sekmesi | | Ana ekran
+d: Yazı, ölçü, tablo, oklu açıklama ve eksen çizgilerinin tamamı buradadır. Home sekmesindekilerden daha fazla ölçü aracı içerir.
+y: Şeritteki üçüncü sekme
+k: annotate sekmesi
+q: annotate sekmesi ne işe yarar
+
+# Dosya sekmeleri | Ctrl+Tab | Ana ekran
+d: Açık çizimler arasında geçiş yaptığın sekmeler. Adın yanındaki yıldız, kaydedilmemiş değişiklik olduğunu gösterir. + düğmesi yeni çizim açar.
+y: Şeridin hemen altında
+m: New Drawing|File Tabs
+k: dosya sekmesi, açık çizimler, start sekmesi
+q: açık çizimler arasında geçmek | dosya adındaki yıldız ne demek
+
+# Çizim alanı | | Ana ekran
+d: Çizdiğin sonsuz büyüklükteki alan. Tekerleği çevirerek yakınlaşır, tekerleğe basılı tutup sürükleyerek gezersin.
+y: Ekranın ortası
+k: çizim alanı, model alanı, model space
+q: model alanı nedir | çizim alanı ne kadar büyük
+
+# Komut satırı | Ctrl+9 | Ana ekran
+d: AutoCAD'in seninle konuştuğu yer. Komutu buraya yazarsın; sırada ne istediğini de burada söyler. Köşeli parantez içindekiler seçeneklerdir: büyük harfini yazman yeter.
+y: Çizim alanının altında
+m: command line|Recent Commands
+k: komut satırı, command line, alttaki çubuk, komut yazılan yer
+q: komut satırı nedir | komutu nereye yazacağım | köşeli parantez ne demek
+
+# İmleç ve seçim kutusu | | Ana ekran
+d: Artı işareti nokta göstermek, ortasındaki küçük kare nesne seçmek içindir. Komut nesne istediğinde yalnızca kare kalır.
+y: Çizim alanında farenin ucunda
+k: imleç, artı işareti, küçük kare, cursor, crosshair
+q: imleçteki kare nedir | imleç neden kareye dönüştü
+
+# Tutamaçlar (mavi kareler) | | Ana ekran
+d: Nesneyi seçince çıkan mavi noktalar. Üstüne tıklayıp çekerek nesneyi komut yazmadan uzatır, taşır ya da döndürürsün. Boşluk tuşu bu işler arasında geçiş yapar.
+y: Seçili nesnenin üzerinde
+k: mavi kare, mavi nokta, tutamaç, grip
+q: mavi kareler nedir | nesneyi seçince çıkan noktalar
+
+# ViewCube | | Ana ekran
+d: Bakış yönünü değiştiren küp. Düz planda çalışırken TOP yazısı görünmelidir; görünüş yanlışlıkla döndüyse TOP'a tıkla.
+y: Çizim alanının sağ üstü
+m: ViewCube|View Cube
+k: küp, viewcube, top, sağ üstteki
+q: sağ üstteki küp nedir | görünüş döndü düzeltmek
+
+# Gezinme çubuğu | | Ana ekran
+d: Kaydırma, yakınlaştırma ve 3B döndürme düğmelerini içeren dikey çubuk. Fare tekerleği aynı işi daha hızlı yapar.
+y: Çizim alanının sağ kenarı
+m: Navigation Bar|Full Navigation Wheel|SteeringWheels
+k: gezinme çubuğu, navigation bar, sağdaki çubuk
+q: sağdaki dikey çubuk nedir
+
+# UCS simgesi | | Ana ekran
+d: X ve Y eksenlerinin yönünü gösterir. Düz planda X sağa, Y yukarı bakmalıdır.
+y: Çizim alanının sol altı
+m: UCS Icon
+k: x y simgesi, eksen simgesi, sol alttaki ok
+q: sol alttaki x y ne demek
+
+# Model ve Layout sekmeleri | | Ana ekran
+d: Model'de gerçek ölçüyle (1:1) çizersin. Layout, kâğıdın kendisidir: çizimi buraya ölçekli yerleştirip yazdırırsın. + ile yeni pafta açılır.
+y: Çizim alanının sol altı
+m: New Layout|Layout1|Layout2
+k: model layout, model sekmesi, layout sekmesi, model ile layout farkı
+q: model ile layout arasındaki fark nedir | layout sekmesi ne işe yarar
+
+# Çizim paletleri | Ctrl+1 | Ana ekran
+d: Özellikler, katmanlar ve bloklar gibi yanda açılan pencereler. Başlığından tutup ekranın kenarına yapıştırabilir ya da kapatabilirsin.
+y: Ekranın sağ ve sol kenarları
+k: palet, yan pencere, palette
+q: palet nedir | paleti kenara sabitlemek
+
+# Koordinatlar | Ctrl+I | Durum çubuğu
+d: İmlecin X, Y, Z konumunu gösterir. Kapalıysa sağ alttaki üç çizgili menüden Coordinates'i işaretle.
+y: Durum çubuğunun solu
+m: Drawing coordinates|drawing co-ordinates
+k: koordinat göstergesi, x y z sayı
+q: alttaki sayılar nedir
+
+# MODEL / PAPER düğmesi | | Durum çubuğu
+d: Model alanında mı pafta sayfasında mı olduğunu gösterir. Layout'tayken pencerenin içine girip çıkmak için de kullanılır.
+y: Durum çubuğu
+m: Model or Paper space|Model space|Paper space
+k: model paper düğmesi
+q: alttaki model yazısı nedir
+
+# Izgara (Grid) | F7 | Durum çubuğu
+d: Arka plandaki kareli çizgileri açar ya da kapatır. Yalnızca görüntüdür, basılmaz.
+y: Durum çubuğu
+m: GRIDMODE|Display drawing grid|Grid Display
+v: GRIDMODE
+k: ızgara, grid, kareli, arka plandaki çizgiler
+q: arkadaki kareleri kapatmak istiyorum | ızgara nasıl kapatılır | grid kapatmak
+
+# Izgaraya yapış (Snap) | F9 | Durum çubuğu
+d: İmleci yalnızca belirli aralıklarla hareket ettirir. İmleç zıplayarak gidiyorsa bu açık kalmıştır; F9 ile kapat.
+y: Durum çubuğu
+m: SNAPMODE|Snap to drawing grid|Snap to polar|Snap mode
+v: SNAPMODE
+k: imleç zıplıyor, atlayarak, snap, takılarak
+q: imleç zıplayarak gidiyor | fare atlıyor | imleç düzgün hareket etmiyor
+
+# Kısıt çıkar (Infer Constraints) | Ctrl+Shift+I | Durum çubuğu
+d: Çizerken paralellik, diklik gibi geometrik kısıtları kendiliğinden ekler. Yeni başlayanlar için kapalı kalması daha rahattır.
+y: Durum çubuğu
+m: Infer Constraints|CONSTRAINTINFER
+v: CONSTRAINTINFER
+
+# Dinamik giriş | F12 | Durum çubuğu
+d: Komut ve uzunluk kutularını imlecin yanında gösterir; ölçüyü oraya yazarsın. Kapalıysa her şey komut satırından yürür.
+y: Durum çubuğu
+m: Dynamic Input|DYNMODE
+k: dinamik giriş, imlecin yanında yazı, dynamic input, uzunluk kutusu
+q: imlecin yanındaki kutu çıkmıyor | uzunluk yazma kutusu kayboldu
+
+# Dik mod (Ortho) | F8 | Durum çubuğu
+d: İmleci yalnızca yatay ve düşey hareket ettirir. Duvar, aks ve kolon çizerken aç; eğik çizgi çizemiyorsan kapat.
+y: Durum çubuğu
+m: ORTHOMODE|Restrict cursor orthogonally|Ortho Mode
+v: ORTHOMODE
+k: ortho, dik çiz, düz çiz, yatay düşey, eğik çizemiyorum, sadece yatay, yamuk, dümdüz
+q: sadece yatay ve dikey çizmek istiyorum | çizgi hep düz gidiyor eğik çizemiyorum | düz çizgi çizemiyorum hep kayıyor | f8 ne işe yarar | düz çizgi çizemiyorum | çizgi yamuk oluyor | çizgi dümdüz gitmiyor
+
+# Açı izleme (Polar) | F10 | Durum çubuğu
+d: 45° ya da 90° gibi seçtiğin açılara gelince yeşil kılavuz çizgisi gösterir. Açıları yanındaki oktan seçersin. Ortho ile aynı anda çalışmaz.
+y: Durum çubuğu
+m: Restrict cursor to specified angles|Polar Tracking|POLARMODE
+k: polar, açılı çiz, 45 derece çizgi, yeşil çizgi, belirli açı
+q: 45 derece çizgi çizmek istiyorum | açılı çizgi nasıl çizilir | belirli bir açıyla çizmek
+
+# İzometrik çizim | F5 | Durum çubuğu
+d: İki boyutta 30° eğik izometrik görünüş çizmek için imleci ve ızgarayı eğer. F5 ile sol, üst ve sağ düzlem arasında geçersin.
+y: Durum çubuğu
+m: Isometric Drafting|ISODRAFT
+k: izometrik, isodraft, izometri, 30 derece görünüş
+q: izometrik çizim yapmak istiyorum | imleç eğri duruyor | izometrik görünüş çizmek
+
+# Yakalama izi (Object Snap Tracking) | F11 | Durum çubuğu
+d: Bir noktanın üzerinde kısa süre beklersen, onunla hizalı kılavuz çizgi çıkarır. Yardımcı çizgi çizmeden iki noktanın hizasını bulursun.
+y: Durum çubuğu
+m: Show snapping reference lines|Object Snap Tracking|AUTOSNAP
+k: hizasını bul, otrack, tracking, hiza izi
+q: iki noktanın hizasını bulmak | kılavuz izi nasıl çıkar
+
+# Nesne yakalama (Object Snap) | F3 | Durum çubuğu
+d: İmleci uç, orta, merkez ve kesişim noktalarına tam olarak yapıştırır. Doğru çizimin temelidir, hep açık tut. Hangi noktaların yakalanacağını yanındaki oktan seçersin.
+y: Durum çubuğu
+m: Snap cursor to 2D reference points|Object Snap - OSNAP|OSNAP (F3)|Object Snap (F3)
+k: nesne yakalama, osnap, uç noktaya yapış, tam noktaya, yakalamıyor, yeşil kare
+q: uç noktaya tam yapışmıyor | noktayı yakalamıyor | osnap nedir | çizgiler tam birleşmiyor | f3 ne işe yarar
+
+# Çizgi kalınlığını göster | | Durum çubuğu
+d: Çizgi kalınlıklarını ekranda gösterir ya da gizler. Kapalı olması baskıyı etkilemez.
+y: Durum çubuğu
+m: Show/Hide Lineweight|LWDISPLAY
+v: LWDISPLAY
+k: kalınlık görünmüyor, lwdisplay, kalınlığı göster
+q: çizgi kalınlığı ekranda görünmüyor | kalınlıkları göstermek
+
+# Saydamlık | | Durum çubuğu
+d: Nesnelere verdiğin saydamlığı ekranda gösterir. Baskıda da çıkması için Plot penceresinde "Plot transparency" işaretli olmalı.
+y: Durum çubuğu
+m: Transparency -|TRANSPARENCYDISPLAY
+v: TRANSPARENCYDISPLAY
+k: saydam, şeffaf, transparency
+q: nesneyi saydam yapmak | şeffaf tarama
+
+# Seçim döngüsü | Ctrl+W | Durum çubuğu
+d: Üst üste duran nesnelere tıkladığında hangisini istediğini soran bir liste açar.
+y: Durum çubuğu
+m: Selection Cycling|SELECTIONCYCLING
+k: üst üste nesne seç, alttaki nesneyi seç, seçim döngüsü
+q: alttaki nesneyi seçemiyorum | üst üste duran nesnelerden birini seçmek
+
+# 3B nesne yakalama | F4 | Durum çubuğu
+d: Üç boyutlu katıların köşe ve yüz merkezlerine yapışır. İki boyutlu çizimde kapalı tut.
+y: Durum çubuğu
+m: Snap cursor to 3D reference points|3D Object Snap|3DOSNAP
+
+# Dinamik UCS | F6 | Durum çubuğu
+d: 3B katının bir yüzüne gelince koordinat sistemini o yüze kendiliğinden oturtur. İki boyutta gerekmez.
+y: Durum çubuğu
+m: Snap UCS to active solids plane|UCSDETECT|Dynamic UCS
+
+# Seçim filtresi | | Durum çubuğu
+d: 3B modelde yalnızca köşe, kenar ya da yüz seçmeni sağlar. Nesneleri seçemiyorsan burada bir filtre açık kalmış olabilir.
+y: Durum çubuğu
+m: Filters object selection|Selection Filtering|SUBOBJSELECTIONMODE
+
+# 3B taşıma okları (Gizmo) | | Durum çubuğu
+d: 3B nesne seçince çıkan renkli eksen oklarını açıp kapatır.
+y: Durum çubuğu
+m: Show gizmos|DEFAULTGIZMO
+
+# Açıklama görünürlüğü | | Durum çubuğu
+d: Açıklama ölçekli (annotative) yazı ve ölçülerin hepsini mi, yalnızca geçerli ölçektekileri mi göstereceğini seçer.
+y: Durum çubuğu
+m: Annotation Visibility|ANNOALLVISIBLE|Show annotation objects
+v: ANNOALLVISIBLE
+
+# Ölçek değişince otomatik ekle | | Durum çubuğu
+d: Açıklama ölçeğini değiştirdiğinde annotative nesnelere yeni ölçeği kendiliğinden ekler. Kapalı tutman daha güvenlidir.
+y: Durum çubuğu
+m: Add scales to annotative|ANNOAUTOSCALE|Automatically add scales
+
+# Açıklama ölçeği | | Durum çubuğu
+d: Annotative yazı ve ölçülerin hangi pafta ölçeğine göre boyutlanacağını seçer. Layout'ta pencere seçiliyken pencerenin ölçeğini de buradan ayarlarsın.
+y: Durum çubuğu
+m: Annotation scale of the current view|Annotation Scale|Scale of the selected viewport|Viewport Scale
+k: açıklama ölçeği, annotation scale, annotative
+q: annotative nedir | açıklama ölçeği nedir
+
+# Çalışma alanı (dişli) | | Durum çubuğu
+d: Arayüz düzenini değiştirir. İki boyutlu iş için Drafting & Annotation, 3B için 3D Modeling seç. Şerit karıştıysa buradan yeniden seçmek düzeltir.
+y: Durum çubuğundaki dişli simgesi
+m: Workspace Switching|WSCURRENT
+k: çalışma alanı, workspace, dişli, arayüz bozuldu, drafting annotation
+q: arayüz bozuldu eski haline getirmek | menüler değişti | çalışma alanını değiştirmek
+
+# Açıklama izleme | | Durum çubuğu
+d: Nesneden kopmuş ölçülerin yanına sarı ünlem koyar. Ünleme tıklayarak ölçüyü yeniden bağlayabilirsin.
+y: Durum çubuğu
+m: Annotation Monitor|ANNOMONITOR
+k: sarı ünlem, ünlem işareti, annotation monitor
+q: ölçünün yanındaki sarı ünlem ne demek
+
+# Çizim birimi | | Durum çubuğu
+d: Uzunlukların ekranda hangi biçimde yazılacağını seçer. Metrik çalışırken Decimal olmalı.
+y: Durum çubuğu
+m: Drawing Units|Current drawing units
+k: birim göstergesi
+
+# Hızlı özellikler | Ctrl+Shift+P | Durum çubuğu
+d: Nesne seçince yanında küçük bir bilgi penceresi açar. Sürekli çıkıp rahatsız ediyorsa buradan kapat.
+y: Durum çubuğu
+m: Quick Properties|QPMODE
+k: seçince çıkan pencere, küçük pencere, quick properties
+q: nesneyi seçince pencere çıkıyor kapatmak | hızlı özellikleri kapatmak
+
+# Arayüz kilidi | | Durum çubuğu
+d: Araç çubuğu ve paletlerin yerini kilitler; yanlışlıkla sürüklenmez.
+y: Durum çubuğu
+m: Lock User Interface|LOCKUI
+v: LOCKUI
+
+# Nesne gizleme | | Durum çubuğu
+d: Seçtiğin nesneleri geçici olarak gizler ya da yalnız onları gösterir. Simge maviyse çizimde gizlenmiş nesne vardır.
+y: Durum çubuğu
+m: Isolate Objects|isolate or hide|Unisolate Objects
+k: mavi simge gizli nesne
+
+# Grafik performansı | | Durum çubuğu
+d: Ekran kartı hızlandırmasını açıp kapatır. Ekranda bozulma ya da titreme varsa kapatmayı dene.
+y: Durum çubuğu
+m: Graphics Performance|Hardware Acceleration
+k: ekran kartı, donanım hızlandırma, titriyor, ekran bozuk, grafik performans
+q: ekran titriyor | görüntü bozuk çıkıyor | autocad kasıyor ekran kartı
+
+# Temiz ekran | Ctrl+0 | Durum çubuğu
+d: Şeridi ve paletleri gizleyip çizim alanını büyütür. Menüler birden kaybolduysa Ctrl+0'a bas.
+y: Durum çubuğu, sağ alt
+m: Clean Screen|CLEANSCREEN
+k: tam ekran, menüler kayboldu, temiz ekran, clean screen
+q: bütün menüler kayboldu | tam ekran yapmak | menüler gitti geri getirmek
+
+# Durum çubuğu menüsü (üç çizgi) | | Durum çubuğu
+d: Durum çubuğunda hangi düğmelerin görüneceğini seçer. Aradığın düğme yoksa buradan işaretle.
+y: Ekranın sağ alt köşesi
+m: Customization
+k: durum çubuğu, üç çizgi, alttaki düğmeler, status bar
+q: alttaki düğmeler kayboldu | durum çubuğuna düğme eklemek
+
+# Arama ve yardım | F1 | Ana ekran
+d: AutoCAD'in kendi yardım sayfalarını açar. Bir komut çalışırken F1'e basarsan doğrudan o komutun sayfası gelir.
+y: Pencerenin sağ üstü
+m: Access to Help|Autodesk Help
+k: yardım, help, f1
+q: autocad yardımı nerede | f1 ne işe yarar

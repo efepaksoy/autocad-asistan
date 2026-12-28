@@ -1,0 +1,353 @@
+; KOMUT | Türkçe adı | kısayol | grup | açıklama
+RAY | Işın | | Çizim | Bir noktadan başlayıp tek yöne sonsuza giden yardımcı çizgi çizer.
+GRADIENT | Renk geçişli dolgu | GD | Çizim | Kapalı alanı iki renk arasında yumuşak geçişle doldurur; daha çok sunum çizimlerinde kullanılır.
+3DPOLY | 3B polyline | 3P | Çizim | Her köşesi farklı yükseklikte olabilen birleşik çizgi çizer.
+HELIX | Sarmal | | Çizim | Yay ya da döner merdiven gibi sarmal bir eğri çizer.
+PTYPE | Nokta biçimi | | Ölçme | Noktaların ekranda hangi işaretle ve ne büyüklükte görüneceğini seçer. Noktalar görünmüyorsa buradan değiştir.
+SETBYLAYER | Katmana uydur | | Değiştirme | Nesneye elle verilmiş renk, çizgi tipi ve kalınlığı kaldırır; hepsini katmanından alır.
+CHSPACE | Model / Layout arasında taşı | | Değiştirme | Nesneleri Model alanından paftaya ya da paftadan Model alanına, ölçeğini koruyarak geçirir.
+BLEND | Eğriyle bağla | | Değiştirme | İki açık çizginin uçları arasına yumuşak bir eğri çizer.
+SPLINEDIT | Eğriyi düzenle | SPE | Değiştirme | Spline eğrisinin noktalarını ve biçimini değiştirir.
+ARRAYEDIT | Diziyi düzenle | | Değiştirme | Oluşturulmuş bir dizinin satır, sütun ve aralık değerlerini sonradan değiştirir.
+ARRAY | Dizi | AR | Değiştirme | Nesneyi satır-sütun, dairesel ya da bir yol boyunca eşit aralıklarla çoğaltır.
+REVERSE | Yönünü ters çevir | | Değiştirme | Çizginin başlangıç ve bitişini yer değiştirir; yazılı çizgi tipleri ters duruyorsa işe yarar.
+NCOPY | Blok içinden kopyala | | Değiştirme | Blok ya da dış referansı patlatmadan içindeki bir nesneyi kopyalar.
+TEXTTOFRONT | Yazı ve ölçüleri öne al | | Değiştirme | Bütün yazı, ölçü ve ok açıklamalarını diğer nesnelerin önüne getirir.
+HATCHTOBACK | Taramaları arkaya at | HB | Değiştirme | Çizimdeki bütün taramaları tek seferde diğer nesnelerin arkasına gönderir.
+OOPS | Son sileni geri getir | | Değiştirme | En son silinen nesneleri, sonraki işlemlerini bozmadan geri getirir.
+REDO | İleri al | Ctrl+Y | Değiştirme | Geri aldığın işlemi yeniden uygular.
+DIMARC | Yay uzunluğu ölçüsü | DAR | Yazı ve ölçü | Yayın üzerindeki uzunluğu ölçü olarak yazar.
+DIMJOGGED | Kırık yarıçap ölçüsü | DJO | Yazı ve ölçü | Merkezi çizimin dışında kalan büyük yaylarda, çizgisi kırılmış yarıçap ölçüsü verir.
+MLEADEREDIT | Oku ekle / çıkar | MLE | Yazı ve ölçü | Var olan bir oklu açıklamaya yeni ok ekler ya da oku kaldırır.
+MLEADERALIGN | Açıklamaları hizala | MLA | Yazı ve ölçü | Oklu açıklama yazılarını aynı hizaya dizer.
+MLEADERCOLLECT | Açıklamaları topla | MLC | Yazı ve ölçü | Bloklu ok açıklamalarını tek okta yan yana toplar.
+MLEADERSTYLE | Ok açıklaması stili | MLS | Yazı ve ölçü | Oklu açıklamaların ok biçimi, yazı yüksekliği ve çizgi ayarlarını yönetir.
+TABLESTYLE | Tablo stili | TS | Yazı ve ölçü | Tabloların yazı, çizgi ve renk düzenini belirler.
+LAYUNISO | Yalnız katmandan çık | | Katman | LAYISO ile kapatılan ya da kilitlenen katmanları eski haline getirir.
+LAYFRZ | Katmanı dondur | | Katman | Tıkladığın nesnenin katmanını dondurur: görünmez, basılmaz ve büyük çizimlerde hız kazandırır.
+LAYTHW | Donmuş katmanları çöz | | Katman | Dondurulmuş bütün katmanları tekrar görünür yapar.
+LAYERP | Önceki katman durumu | | Katman | Katmanlarda yaptığın son değişikliği geri alır; çizime dokunmaz.
+LAYCUR | Geçerli katmana al | | Katman | Seçtiğin nesneleri şu an çizim yaptığın katmana taşır.
+COPYTOLAYER | Başka katmana kopyala | | Katman | Seçtiğin nesnelerin bir kopyasını başka bir katmanda oluşturur.
+LAYWALK | Katmanlarda gez | | Katman | Listeden seçtiğin katmanı tek başına gösterir; hangi katmanda ne olduğunu görmek için kullanılır.
+LAYVPI | Yalnız bu pencerede göster | | Katman | Seçtiğin katmanı, içinde bulunduğun pafta penceresi dışındaki bütün pencerelerde dondurur.
+LAYMRG | Katmanları birleştir | | Katman | Bir katmandaki her şeyi başka bir katmana taşıyıp boşalan katmanı siler.
+LAYERSTATE | Katman durumları | LAS | Katman | Katmanların açık, kapalı, renk gibi ayarlarını adla kaydedip sonra geri çağırır.
+LAYTRANS | Katman çevirici | | Katman | Çizimdeki katmanları başka bir çizimin ya da standardın katman adlarına dönüştürür.
+BDETECT | Benzerleri bul, bloğa çevir | | Blok ve referans | Çizimde tekrar eden şekilleri kendisi bulup bloğa çevirmeyi önerir.
+BSEARCH | Seç, ara, bloğa çevir | | Blok ve referans | Seçtiğin şeklin çizimdeki bütün eşlerini bulup bloğa çevirir.
+EATTEDIT | Blok yazısını düzenle | | Blok ve referans | Tek bir blok üzerindeki değişken yazıların (öznitelik) içeriğini değiştirir. Bloğa çift tıklamak da aynı pencereyi açar.
+-ATTEDIT | Blok yazılarını toplu düzenle | | Blok ve referans | Birçok bloktaki değişken yazıları birlikte değiştirir.
+BREPLACE | Bloğu değiştir | | Blok ve referans | Seçili blokları, yerlerini koruyarak başka bir blokla değiştirir.
+BATTMAN | Blok öznitelik yöneticisi | | Blok ve referans | Bloktaki değişken yazıların sırasını, sorusunu ve biçimini düzenler.
+ATTSYNC | Öznitelikleri eşitle | | Blok ve referans | Blok tanımında yaptığın öznitelik değişikliklerini var olan kopyalara uygular.
+BASE | Dosya taban noktası | | Blok ve referans | Bu çizim başka bir çizime eklendiğinde hangi noktadan tutulacağını belirler.
+UNGROUP | Grubu çöz | | Özellikler | Seçtiğin grubu dağıtır; nesneler silinmez.
+GROUPEDIT | Grubu düzenle | | Özellikler | Gruba nesne ekler ya da gruptan nesne çıkarır.
+CLASSICGROUP | Grup yöneticisi | | Özellikler | Çizimdeki bütün grupları listeleyen ve düzenleyen pencereyi açar.
+AI_SELALL | Hepsini seç | Ctrl+A | Seçim | Donmuş ve kilitli katmanlar dışındaki bütün nesneleri seçer.
+PASTECLIP | Yapıştır | Ctrl+V | Pano | Panodaki nesneleri çizime yapıştırır.
+PASTEBLOCK | Blok olarak yapıştır | Ctrl+Shift+V | Pano | Panodaki nesneleri tek bir blok halinde yapıştırır.
+PASTEASHYPERLINK | Bağlantı olarak yapıştır | | Pano | Panodaki adresi seçtiğin nesneye bağlantı olarak ekler.
+PASTEORIG | Aynı koordinata yapıştır | | Pano | Başka bir çizimden kopyalanan nesneleri birebir aynı koordinatlara yapıştırır.
+PASTESPEC | Özel yapıştır | PA | Pano | Yapıştırma biçimini seçtirir. Excel tablosunu "AutoCAD Entities" seçerek düzenlenebilir tablo yapabilirsin.
+CUTCLIP | Kes (panoya) | Ctrl+X | Pano | Nesneleri bulunduğu yerden kaldırıp panoya alır. Çizginin fazlalığını kesmek için bu değil, TRIM kullanılır.
+CUTBASE | Taban noktalı kes | | Pano | Nesneleri seçtiğin taban noktasıyla panoya keser.
+COPYCLIP | Panoya kopyala | Ctrl+C | Pano | Nesneleri panoya kopyalar; başka çizime ya da Word gibi bir programa yapıştırabilirsin.
+ADJUST | Altlık görünümünü ayarla | | Blok ve referans | Bağlı resim, PDF ya da DWF altlığının parlaklığını, kontrastını ve solukluğunu değiştirir.
+ULAYERS | Altlık katmanları | | Blok ve referans | Bağlı PDF, DWF ya da DGN altlığının içindeki katmanları açıp kapatır.
+REFEDIT | Referansı yerinde düzenle | | Blok ve referans | Bağlı çizimi ya da bloğu, bulunduğun çizimden çıkmadan düzenler.
+REFCLOSE | Referans düzenlemeyi bitir | | Blok ve referans | Yerinde düzenlemeyi kaydederek ya da vazgeçerek kapatır.
+REFSET | Düzenleme kümesi | | Blok ve referans | Yerinde düzenleme sırasında referansa nesne ekler ya da çıkarır.
+XOPEN | Referansı aç | | Blok ve referans | Seçtiğin dış referansın kendi dosyasını ayrı pencerede açar.
+XCLIP | Dış referansı kırp | XC | Blok ve referans | Dış referansın ya da bloğun yalnızca bir bölümünü gösterir.
+IMAGECLIP | Resmi kırp | ICL | Blok ve referans | Eklenmiş resmin yalnızca istediğin bölümünü gösterir.
+PDFCLIP | PDF altlığını kırp | | Blok ve referans | PDF altlığının yalnızca istediğin bölümünü gösterir.
+DGNIMPORT | DGN aktar | | Blok ve referans | MicroStation (DGN) dosyasını AutoCAD nesnelerine çevirir.
+IMPORT | Başka biçimden aktar | IMP | Blok ve referans | Diğer programlardan gelen dosyaları (3D modeller dahil) çizime aktarır.
+PDFSHXTEXT | PDF yazılarını tanı | | Blok ve referans | PDF'den aktarılmış, çizgi haline gelmiş yazıları tekrar gerçek yazıya çevirir.
+TXT2MTXT | Yazıları birleştir | | Yazı ve ölçü | Seçtiğin tek satırlık yazıları tek bir paragraf yazısına dönüştürür.
+FIELD | Otomatik güncellenen alan | | Yazı ve ölçü | Yazıya tarih, dosya adı ya da bir nesnenin alanı gibi kendiliğinden güncellenen bilgi ekler.
+UPDATEFIELD | Alanları güncelle | | Yazı ve ölçü | Yazılardaki otomatik alanların değerini yeniler.
+INSERTOBJ | Başka program nesnesi ekle | IO | Blok ve referans | Excel ya da Word gibi bir programdaki içeriği çizime gömer.
+HYPERLINK | Bağlantı ekle | Ctrl+K | Blok ve referans | Nesneye web adresi ya da dosya bağlantısı verir.
+DATALINK | Excel bağlantısı | DL | Yazı ve ölçü | Çizimdeki tabloyu bir Excel dosyasına bağlar; Excel değişince tablo güncellenir.
+DATALINKUPDATE | Excel bağlantısını güncelle | DLU | Yazı ve ölçü | Bağlı tablo ile Excel dosyası arasındaki değişiklikleri aktarır.
+DATAEXTRACTION | Veri çıkar | DX | Ölçme | Blok, uzunluk ve alan gibi bilgileri toplayıp tabloya ya da Excel'e yazar; metraj için çok kullanışlıdır.
+GEOGRAPHICLOCATION | Coğrafi konum | GEO | Görünüm | Çizimi gerçek dünya koordinatına oturtur ve altına harita getirebilir.
+SPELL | Yazım denetimi | SP | Yazı ve ölçü | Çizimdeki yazılarda yazım hatası arar.
+JUSTIFYTEXT | Yazı dayanağını değiştir | | Yazı ve ölçü | Yazının yerini değiştirmeden hizalama noktasını (sol, orta, sağ) değiştirir.
+SCALETEXT | Yazıları büyüt / küçült | | Yazı ve ölçü | Birçok yazının yüksekliğini, yerlerini bozmadan aynı anda değiştirir.
+DIMBREAK | Ölçü çizgisini kır | | Yazı ve ölçü | Ölçü çizgisinin başka nesneleri kestiği yerde küçük boşluk açar.
+DIMSPACE | Ölçü aralarını eşitle | | Yazı ve ölçü | Alt alta duran paralel ölçülerin arasını eşit yapar. Değeri 0 girersen aynı hizaya getirir.
+DIMJOGLINE | Ölçüye kırılma ekle | DJL | Yazı ve ölçü | Kısaltılarak çizilmiş uzun parçaların ölçü çizgisine zikzak ekler.
+DIMINSPECT | Kontrol ölçüsü | | Yazı ve ölçü | Ölçüye, imalatta ne sıklıkla kontrol edileceği bilgisini ekler; inşaatta nadiren kullanılır.
+-DIMSTYLE | Ölçüyü stile uydur | | Yazı ve ölçü | Seçtiğin ölçülere geçerli ölçü stilini uygular.
+DIMREASSOCIATE | Ölçüyü nesneye bağla | DRE | Yazı ve ölçü | Kopmuş ölçüyü nesneye yeniden bağlar; nesne değişince ölçü de değişir.
+TOLERANCE | Geometrik tolerans | TOL | Yazı ve ölçü | Makine çizimlerindeki tolerans çerçevesini ekler; inşaatta pek gerekmez.
+DIMEDIT | Ölçü çizgilerini eğ | DED | Yazı ve ölçü | Ölçünün yazısını ya da uzatma çizgilerinin eğimini değiştirir.
+DIMTEDIT | Ölçü yazısını kaydır | | Yazı ve ölçü | Ölçü yazısının yerini ve açısını değiştirir.
+DIMOVERRIDE | Tek ölçüyü farklı ayarla | DOV | Yazı ve ölçü | Seçili ölçünün bir ayarını, stili bozmadan değiştirir.
+CENTERMARK | Merkez işareti | CM | Yazı ve ölçü | Çember ya da yayın merkezine, onunla birlikte hareket eden artı işareti koyar.
+CENTERLINE | Eksen çizgisi | CL | Yazı ve ölçü | İki paralel ya da kesişen çizginin tam ortasına eksen çizgisi çizer.
+OBJECTSCALE | Nesnenin ölçekleri | | Yazı ve ölçü | Açıklama ölçekli (annotative) yazı ve ölçülerin hangi pafta ölçeklerinde görüneceğini ayarlar.
+SCALELISTEDIT | Ölçek listesi | | Çıktı | Ölçek listesine yeni ölçek ekler ya da gereksizleri siler. cm ile çizenler için 1/50 gibi ölçekler buradan tanımlanır.
+ANNORESET | Açıklama yerlerini eşitle | | Yazı ve ölçü | Annotative yazının farklı ölçeklerdeki konumlarını aynı yere getirir.
+CONSTRAINTSETTINGS | Kısıt ayarları | | Parametrik | Geometrik ve ölçüsel kısıtların nasıl görüneceğini ayarlar.
+AUTOCONSTRAIN | Otomatik kısıtla | | Parametrik | Seçtiğin çizime uygun kısıtları (diklik, paralellik gibi) kendisi ekler.
+GEOMCONSTRAINT | Geometrik kısıt | GCON | Parametrik | Nesneler arasına paralel, dik, eşit gibi kural koyar; çizim değişse de kural bozulmaz.
+CONSTRAINTBAR | Kısıt simgeleri | CBAR | Parametrik | Nesnelerin üzerindeki kısıt simgelerini gösterir ya da gizler.
+DIMCONSTRAINT | Ölçüsel kısıt | DCON | Parametrik | Nesnenin boyutunu bir ölçü değerine bağlar; değeri değiştirince şekil değişir.
+DCDISPLAY | Ölçüsel kısıtları göster | | Parametrik | Ölçüsel kısıtları ekranda gösterir ya da gizler.
+DELCONSTRAINT | Kısıtları sil | DELCON | Parametrik | Seçtiğin nesnelerdeki bütün kısıtları kaldırır; nesneler kalır.
+BOX | Kutu | | 3B | Üç boyutlu dikdörtgen prizma çizer: iki köşe, sonra yükseklik.
+CYLINDER | Silindir | CYL | 3B | Merkez, yarıçap ve yükseklik vererek silindir çizer; yuvarlak kolon için uygundur.
+CONE | Koni | | 3B | Taban yarıçapı ve yükseklik vererek koni çizer.
+SPHERE | Küre | | 3B | Merkez ve yarıçap vererek küre çizer.
+PYRAMID | Piramit | PYR | 3B | Tabanı ve yüksekliği vererek piramit çizer.
+WEDGE | Kama | WE | 3B | Eğik yüzlü kama (rampa) çizer.
+TORUS | Simit | TOR | 3B | Halka biçiminde katı çizer.
+POLYSOLID | Duvar katısı | PSOLID | 3B | Polyline çizer gibi, kalınlığı ve yüksekliği olan üç boyutlu duvar çizer.
+REVOLVE | Döndürerek katı yap | REV | 3B | Kapalı bir şekli bir eksen etrafında döndürerek katı oluşturur.
+LOFT | Kesitler arası katı | | 3B | Farklı kesitler arasında yumuşak geçişli katı ya da yüzey oluşturur.
+SWEEP | Yol boyunca katı | | 3B | Bir kesiti bir yol boyunca sürükleyerek katı yapar; boru ve donatı çubuğu için uygundur.
+MESH | Ağ (mesh) şekli | | 3B | Kutu, silindir gibi şekilleri düzenlenebilir ağ yüzey olarak çizer.
+EDGE | Kenar görünürlüğü | | 3B | 3B yüzeylerin kenarlarını görünür ya da görünmez yapar.
+EDGESURF | Dört kenar arası ağ | | 3B | Birbirine değen dört kenar arasında ağ yüzey oluşturur.
+RULESURF | İki eğri arası ağ | | 3B | İki çizgi ya da eğri arasında ağ yüzey oluşturur.
+TABSURF | Uzatılmış ağ | | 3B | Bir eğriyi verdiğin doğrultuda uzatarak ağ yüzey oluşturur.
+REVSURF | Dönel ağ | | 3B | Bir profili eksen etrafında döndürerek ağ yüzey oluşturur.
+OFFSETEDGE | Yüz kenarını ötele | | 3B | 3B katının düz bir yüzündeki kenarların paralel kopyasını çıkarır.
+FILLETEDGE | Katı kenarını yuvarlat | | 3B | 3B katının kenarlarını yarıçap vererek yuvarlatır.
+CHAMFEREDGE | Katı kenarına pah | | 3B | 3B katının kenarlarını düz pahla keser.
+INTERFERE | Çakışma denetimi | INF | 3B | 3B katıların iç içe girdiği yerleri bulur; kolon-tesisat çakışması için kullanılır.
+SOLIDEDIT | Katı düzenleme | | 3B | 3B katının yüz, kenar ve gövdesini değiştirir.
+INTERSECT | Ortak hacim | IN | 3B | Üst üste binen katıların yalnızca ortak bölümünü bırakır.
+XEDGES | Kenarları çıkar | | 3B | 3B katının kenarlarından çizgiler oluşturur.
+IMPRINT | Yüzeye iz bırak | | 3B | 2B çizgiyi katının yüzüne işler; sonra o bölge PRESSPULL ile çekilebilir.
+CONVTOSOLID | Katıya çevir | | 3B | Kalınlıklı polyline ya da ağ yüzeyi 3B katıya çevirir.
+CONVTOSURFACE | Yüzeye çevir | | 3B | Katı, ağ ya da 2B nesneyi 3B yüzeye çevirir.
+SURFBLEND | Yüzeyleri yumuşak bağla | | 3B yüzey | İki yüzey arasına sürekli bir geçiş yüzeyi oluşturur.
+SURFPATCH | Yüzey yaması | | 3B yüzey | Açık kalan kapalı kenarı yeni bir yüzeyle kapatır.
+SURFNETWORK | Eğri ağından yüzey | | 3B yüzey | İki yöndeki eğrilerin arasını yüzeyle doldurur.
+SURFOFFSET | Yüzeyi ötele | | 3B yüzey | Yüzeyin verilen mesafede paralel kopyasını oluşturur.
+SURFEXTEND | Yüzeyi uzat | | 3B yüzey | Yüzeyi kenarından verilen mesafe kadar uzatır.
+SURFFILLET | Yüzeyleri yuvarlat | | 3B yüzey | İki yüzey arasına yuvarlatılmış geçiş ekler.
+SURFTRIM | Yüzeyi kırp | | 3B yüzey | Yüzeyin, başka bir geometriyle kesişen parçasını siler.
+SURFUNTRIM | Yüzey kırpmasını geri al | | 3B yüzey | Kırpılmış yüzey parçasını geri getirir.
+SURFSCULPT | Yüzeylerden katı | | 3B yüzey | Kapalı bir hacmi çevreleyen yüzeylerden 3B katı oluşturur.
+SURFEXTRACTCURVE | Yüzeyden eğri çıkar | | 3B yüzey | Yüzey ya da katı üzerinden doğrultu eğrileri çıkarır.
+PLANESURF | Düz yüzey | | 3B yüzey | Düz bir yüzey oluşturur.
+THICKEN | Yüzeye kalınlık ver | | 3B yüzey | Yüzeyi, kalınlık vererek 3B katıya çevirir.
+PROJECTGEOMETRY | Yüzeye izdüşür | | 3B yüzey | Çizgi ve eğrileri 3B katı ya da yüzeyin üzerine yansıtır.
+CONVTONURBS | NURBS yüzeye çevir | | 3B yüzey | Yüzeyi, denetim noktalarından biçimlendirilebilen türe çevirir.
+3DEDITBAR | Yüzey düzenleme çubuğu | | 3B yüzey | Yüzeyi ve spline'ları noktalarından biçimlendirir.
+CVSHOW | Denetim noktalarını göster | | 3B yüzey | NURBS yüzeyin ya da eğrinin denetim noktalarını gösterir.
+CVHIDE | Denetim noktalarını gizle | | 3B yüzey | Denetim noktalarını gizler.
+CVREBUILD | Yüzeyi yeniden kur | | 3B yüzey | Yüzeyin ya da eğrinin denetim noktası sayısını yeniden belirler.
+CVADD | Denetim noktası ekle | | 3B yüzey | Yüzeye ya da eğriye denetim noktası ekler.
+CVREMOVE | Denetim noktası sil | | 3B yüzey | Yüzeyden ya da eğriden denetim noktası çıkarır.
+SKETCH | Serbest el çizim | | Çizim | Fareyi gezdirdikçe serbest el çizgisi çizer.
+ANALYSISOPTIONS | Yüzey analizi ayarları | | 3B yüzey | Zebra, eğrilik ve eğim analizlerinin görünümünü ayarlar.
+ANALYSISZEBRA | Zebra analizi | | 3B yüzey | Yüzeye çizgiler yansıtarak yüzeylerin düzgün birleşip birleşmediğini gösterir.
+ANALYSISCURVATURE | Eğrilik analizi | | 3B yüzey | Yüzeyin eğriliğini renklerle gösterir.
+ANALYSISDRAFT | Eğim analizi | | 3B yüzey | Yüzeyin kalıptan çıkma açısını renklerle gösterir.
+MESHOPTIONS | Ağ çevirme ayarları | | 3B ağ | Nesneler ağa çevrilirken kullanılacak ayarları belirler.
+MESHPRIMITIVEOPTIONS | Ağ şekli ayarları | | 3B ağ | Yeni çizilecek ağ kutu, silindir gibi şekillerin bölüntü sayısını ayarlar.
+MESHSMOOTH | Ağa çevir | | 3B ağ | 3B katı ya da yüzeyi yumuşatılabilen ağ nesnesine çevirir.
+MESHSMOOTHMORE | Daha yumuşak | | 3B ağ | Ağın yumuşaklığını bir kademe artırır.
+MESHSMOOTHLESS | Daha az yumuşak | | 3B ağ | Ağın yumuşaklığını bir kademe azaltır.
+MESHREFINE | Ağı sıklaştır | | 3B ağ | Ağın yüz sayısını artırır.
+MESHCREASE | Kenarı keskinleştir | | 3B ağ | Ağın seçtiğin kenarlarını yumuşatmadan korur.
+MESHUNCREASE | Keskinliği kaldır | | 3B ağ | Kenardaki keskinliği kaldırıp tekrar yumuşatır.
+MESHEXTRUDE | Ağ yüzünü çek | | 3B ağ | Ağın bir yüzünü dışarı ya da içeri uzatır.
+MESHSPLIT | Ağ yüzünü böl | | 3B ağ | Ağın bir yüzünü ikiye böler.
+MESHMERGE | Ağ yüzlerini birleştir | | 3B ağ | Yan yana duran ağ yüzlerini tek yüz yapar.
+MESHCAP | Ağdaki deliği kapat | | 3B ağ | Ağın açık kenarını yeni bir yüzle kapatır.
+MESHCOLLAPSE | Ağ noktalarını topla | | 3B ağ | Seçilen yüz ya da kenarın köşelerini tek noktada birleştirir.
+MESHSPIN | Ortak kenarı çevir | | 3B ağ | İki üçgen yüzün ortak kenarının yönünü değiştirir.
+SECTIONPLANE | Kesit düzlemi | SPLANE | 3B | 3B modelden kesit almak için kesme düzlemi koyar.
+SECTIONPLANESETTINGS | Kesit düzlemi ayarları | | 3B | Kesit düzleminin çizgi ve tarama görünümünü ayarlar.
+SECTIONPLANEJOG | Kesite kırılma ekle | | 3B | Kesit çizgisine dirsek ekler; kesitin başka bir yerden geçmesini sağlar.
+SECTIONPLANETOBLOCK | Kesitten 2B çizim çıkar | | 3B | Kesit düzleminden iki boyutlu kesit ya da görünüş bloğu üretir.
+LIVESECTION | Canlı kesit | | 3B | Seçili kesit düzleminde kesiği anlık gösterir ya da kapatır.
+FLATSHOT | 2B görünüş çıkar | FSHOT | 3B | 3B modelin o anki görünüşünden düz 2B çizim üretir.
+MIRROR3D | 3B aynala | | 3B | Nesnelerin bir düzleme göre simetriğini alır.
+3DMOVE | 3B taşı | 3M | 3B | Nesneleri eksen oklarını kullanarak taşır.
+3DROTATE | 3B döndür | 3R | 3B | Nesneleri seçtiğin eksen etrafında döndürür.
+3DSCALE | 3B ölçekle | 3S | 3B | 3B yüzey ve ağları eksen boyunca ölçekler.
+3DALIGN | 3B hizala | 3AL | 3B | 3B nesneyi üç nokta göstererek başka bir nesneye oturtur.
+3DARRAY | 3B dizi | 3A | 3B | Nesneyi satır, sütun ve kat (yükseklik) yönünde çoğaltır.
+SOLVIEW | Görünüş penceresi kur | | 3B | 3B katıdan üst, yan ve kesit görünüşleri için pafta pencereleri hazırlar.
+SOLDRAW | Görünüşü çiz | | 3B | SOLVIEW ile hazırlanan pencerelere görünüş ve kesit çizgilerini üretir.
+SOLPROF | Profil çıkar | | 3B | 3B katının görünen kenarlarından 2B profil oluşturur.
+UCSMAN | Koordinat sistemi yöneticisi | UC | Görünüm | Kayıtlı koordinat sistemlerini listeler ve ayarlar.
+UCSICON | UCS simgesi | | Görünüm | Sol alttaki X-Y simgesinin görünümünü ve yerini ayarlar.
+PLAN | Plana dön | | Görünüm | Ekranı koordinat sistemine tam üstten bakacak biçimde çevirir.
+NEWVIEW | Görünüşü kaydet | | Görünüm | Ekrandaki bölgeyi adla kaydeder; sonra tek tıkla aynı yere dönersin.
+VIEW | Kayıtlı görünüşler | V | Görünüm | Kaydedilmiş görünüşleri listeler ve açar.
+VISUALSTYLES | Görsel stiller | VSM | Görünüm | 3B modelin tel kafes, gerçekçi gibi görünüm ayarlarını düzenler.
+VSCURRENT | Görsel stil seç | VS | Görünüm | 3B modelin tel kafes, gizli çizgi, gölgeli gibi hangi biçimde görüneceğini seçer.
+HIDE | Arkadaki çizgileri gizle | HI | Görünüm | 3B modelde arkada kalan çizgileri geçici olarak gizler.
+VPORTS | Ekranı böl | | Görünüm | Model alanını birden çok pencereye böler ya da paftaya pencere ekler.
+VPCLIP | Pafta penceresini kırp | | Çıktı | Pafta penceresinin biçimini değiştirir; dikdörtgen olmak zorunda değildir.
+CAMERA | Kamera | | Görselleştirme | 3B modele bakış noktası (kamera) koyar.
+LIGHTLIST | Işık listesi | | Görselleştirme | Modeldeki bütün ışıkları listeler.
+POINTLIGHT | Nokta ışık | | Görselleştirme | Ampul gibi her yöne yayılan ışık ekler.
+SPOTLIGHT | Spot ışık | | Görselleştirme | Belli bir yöne koni biçiminde ışık verir.
+DISTANTLIGHT | Uzak ışık | | Görselleştirme | Güneş gibi paralel ışınlı ışık ekler.
+WEBLIGHT | Gerçek armatür ışığı | | Görselleştirme | Üretici verisine göre ışık dağılımı olan ışık ekler.
+SUNPROPERTIES | Güneş ayarları | | Görselleştirme | Güneşin tarih, saat ve parlaklık ayarlarını açar.
+MATEDITOROPEN | Malzeme düzenleyici | | Görselleştirme | Beton, ahşap gibi malzemelerin rengini ve dokusunu düzenler.
+MATERIALMAP | Doku yerleşimi | | Görselleştirme | Malzeme dokusunun yüzeye nasıl oturacağını ayarlar.
+MATERIALATTACH | Malzemeyi katmana ver | | Görselleştirme | Her katmana bir malzeme atar.
+ANIPATH | Yol animasyonu | | Görselleştirme | Kamerayı bir yol boyunca gezdirerek video oluşturur.
+3DWALK | Modelde yürü | 3DW | Görselleştirme | 3B modelin içinde yürüyormuş gibi gezmeni sağlar.
+3DFLY | Modelde uç | | Görselleştirme | 3B modelin içinde serbestçe gezmeni sağlar.
+WALKFLYSETTINGS | Yürüme ayarları | | Görselleştirme | Yürüme ve uçma hızını ayarlar.
+RPREF | Render ayarları | RPR | Görselleştirme | Gerçekçi görüntü almanın kalite ve boyut ayarlarını açar.
+RENDER | Gerçekçi görüntü al | RR | Görselleştirme | 3B modelden ışıklı ve malzemeli görüntü üretir.
+RENDERONLINE | Bulutta görüntü al | | Görselleştirme | Görüntüyü Autodesk sunucularında üretir; Autodesk hesabı gerekir.
+SHOWRENDERGALLERY | Görüntü galerisi | | Görselleştirme | Bulutta üretilmiş görüntülerini açar.
+RENDEREXPOSURE | Ortam ve pozlama | | Görselleştirme | Görüntünün arka planını ve parlaklığını ayarlar.
+RENDERWINDOW | Render penceresi | RW | Görselleştirme | Son üretilen görüntüyü gösterir.
+TEXTSCR | Yazı penceresi | F2 | Görünüm | Komut satırının geçmişini büyük pencerede gösterir.
+SYSWINDOWS | Pencereleri diz | | Görünüm | Açık çizim pencerelerini yan yana ya da üst üste dizer.
+VIEWBACK | Önceki görünüş | | Görünüm | Bir önceki yakınlık ve konuma döner.
+VIEWFORWARD | Sonraki görünüş | | Görünüm | Geri gittiğin görünüşten tekrar ileri gider.
+3DFORBIT | Serbest döndürerek bak | | 3B | Modele her yönden serbestçe bakmanı sağlar.
+3DCORBIT | Sürekli dönen görünüş | | 3B | Model, fareyi bıraktığın yönde kendi kendine dönmeye devam eder.
+NAVSWHEEL | Gezinme çarkı | | Görünüm | Yakınlaştırma, kaydırma ve geri sarma araçlarını imlecin yanında bir çarkta toplar.
+COMPARE | Çizimleri karşılaştır | | Dosya | İki DWG dosyasının farklarını renklerle gösterir.
+CUI | Arayüzü özelleştir | | Dosya | Şerit, menü ve kısayolları düzenleyen pencereyi açar. Yeni başlayanın dokunması gerekmez.
+CUSTOMIZE | Araç paletlerini özelleştir | | Dosya | Araç paletlerini düzenler.
+CUIIMPORT | Özelleştirme içe aktar | | Dosya | Başka bir dosyadaki arayüz ayarlarını getirir.
+CUIEXPORT | Özelleştirme dışa aktar | | Dosya | Arayüz ayarlarını dosyaya aktarır.
+AI_EDITCUSTFILE | Kısayol dosyasını düzenle | | Dosya | Komut kısaltmalarının (L, TR gibi) yazılı olduğu acad.pgp gibi dosyaları Not Defteri'nde açar.
+APPLOAD | Eklenti yükle | AP | Dosya | LISP ya da başka eklenti dosyalarını yükler.
+SCRIPT | Betik çalıştır | SCR | Dosya | Bir dosyaya yazılmış komutları sırayla çalıştırır.
+VBAIDE | VBA düzenleyici | | Dosya | VBA makrolarının yazıldığı pencereyi açar.
+VLISP | LISP düzenleyici | | Dosya | AutoLISP programlarının yazıldığı düzenleyiciyi açar.
+VBARUN | VBA makrosu çalıştır | | Dosya | Yüklü bir VBA makrosunu çalıştırır.
+VBALOAD | VBA projesi yükle | | Dosya | VBA proje dosyasını yükler.
+VBAMAN | VBA yöneticisi | | Dosya | Yüklü VBA projelerini listeler.
+CHECKSTANDARDS | Standart denetimi | CHK | Dosya | Çizimin ofis standardına (katman, yazı, ölçü stili) uyup uymadığını denetler.
+STANDARDS | Standart dosyası bağla | STA | Dosya | Çizimi, kuralların yazılı olduğu bir standart dosyasıyla ilişkilendirir.
+PERFANALYZER | Performans analizi | | Dosya | AutoCAD yavaşladığında nedenini araştırmak için kayıt alır.
+PREVIEW | Baskı önizleme | PRE | Çıktı | Çizimin kâğıtta nasıl görüneceğini gösterir.
+VIEWPLOTDETAILS | Baskı raporu | | Çıktı | Tamamlanan baskı ve yayın işlerinin ayrıntılarını gösterir.
+PLOTTERMANAGER | Yazıcı yöneticisi | | Çıktı | Yazıcı ve PDF çıktı ayar dosyalarının klasörünü açar.
+EXPORTPDF | PDF olarak dışa aktar | EPDF | Çıktı | Çizimi ya da paftaları doğrudan PDF dosyası yapar.
+EXPORTSETTINGS | Dışa aktarma ayarları | | Çıktı | PDF ve DWF çıktısının kalite ve katman ayarlarını açar.
+3DDWF | 3B DWF aktar | | Çıktı | 3B modeli DWF dosyası olarak kaydeder.
+EXPORT | Dışa aktar | EXP | Çıktı | Çizimi başka dosya biçimlerinde kaydeder.
+SHARE | Çizimi paylaş | | Ortak çalışma | Çizimin bir kopyasını bağlantıyla paylaşır; Autodesk hesabı gerekir.
+MARKUPIMPORT | İşaretlemeleri aktar | | Ortak çalışma | Kâğıt ya da PDF üzerine yazılmış düzeltmeleri çizimin üstüne getirir.
+CHECKOUT | Düzenlemeye al | | Ortak çalışma | Paylaşılan çizimin bir bölümünü düzenlemek için ayırır.
+QUICKPROPERTIES | Hızlı özellikler | Ctrl+Shift+P | Özellikler | Nesneyi seçince yanında küçük bir özellik penceresi açar.
+QUICKCALC | Hesap makinesi | QC | Ölçme | Çizimden değer de alabilen hesap makinesini açar.
+ADCENTER | Tasarım merkezi | Ctrl+2 | Blok ve referans | Başka çizimlerin blok, katman ve stillerini sürükleyip almanı sağlar.
+TOOLPALETTES | Araç paletleri | Ctrl+3 | Blok ve referans | Hazır blok, tarama ve komutların bulunduğu paletleri açar.
+FILTER | Seçim filtresi | FI | Seçim | Karmaşık koşullarla nesne seçmek için filtre oluşturur.
+DIMDISASSOCIATE | Ölçü bağını kopar | DDA | Yazı ve ölçü | Ölçünün nesneyle bağını koparır; artık birlikte değişmez.
+MASSPROP | Kesit özellikleri | | Ölçme | Bölge ya da katının alanını, ağırlık merkezini ve atalet momentlerini hesaplar.
+LIMITS | Çizim sınırları | | Dosya | Izgaranın ve ZOOM All'un kapsayacağı alanı belirler.
+RENAME | Yeniden adlandır | REN | Dosya | Katman, blok, stil gibi adlandırılmış öğelerin adını değiştirir.
+RIBBON | Şeridi aç | | Görünüm | Kaybolan şerit menüyü geri getirir.
+BPARAMETER | Dinamik blok parametresi | PARAM | Dinamik blok | Bloğa uzayabilen, dönebilen ya da görünürlüğü değişen bir özellik ekler. Bir eylemle (action) birlikte kullanılır.
+BACTIONTOOL | Dinamik blok eylemi | AC | Dinamik blok | Parametre değiştiğinde bloğun ne yapacağını (taşı, esnet, döndür) belirler.
+BCPARAMETER | Blok kısıt parametresi | CPARAM | Dinamik blok | Bloğun boyutunu, ekledikten sonra değiştirilebilen bir ölçü değerine bağlar.
+BTABLE | Blok tablosu | | Dinamik blok | Bloğun hazır boyut seçeneklerini tablo halinde tanımlar.
+BSAVE | Bloğu kaydet | BS | Dinamik blok | Blok düzenleyicideki değişiklikleri kaydeder.
+BSAVEAS | Bloğu farklı kaydet | | Dinamik blok | Açık bloğun başka adla kopyasını oluşturur.
+BTESTBLOCK | Bloğu dene | | Dinamik blok | Dinamik bloğu kaydetmeden önce ayrı pencerede denemeni sağlar.
+BESETTINGS | Blok düzenleyici ayarları | | Dinamik blok | Blok düzenleyicinin görünüm ayarlarını açar.
+BCONSTRUCTION | Yardımcı geometri | | Dinamik blok | Blok içindeki çizgiyi, çizimde görünmeyen yardımcı çizgi yapar.
+BACTIONBAR | Eylem simgeleri | | Dinamik blok | Blok düzenleyicide eylem simgelerini gösterir ya da gizler.
+EDITTABLECELL | Hücreleri birleştir | | Yazı ve ölçü | Tablodaki hücreleri birleştirir ya da böler.
++VPORTS | Pencere düzenleri | | Çıktı | Hazır pencere düzenlerini listeler; birini seçip ekle.
+-VPORTS | Pafta penceresi | | Çıktı | Paftaya pencere ekler ya da var olan pencereyi kilitler.
+ASSISTANTOPEN | Autodesk Assistant | | Görünüm | AutoCAD'in kendi yardımcı panelini açar.
+ARRAYCLOSE | Dizi düzenlemeyi bitir | | Değiştirme | Dizinin kaynak nesnesini düzenlemeyi bitirir; değişikliği kaydeder ya da vazgeçer.
+BCLOSE | Blok düzenleyiciyi kapat | BC | Dinamik blok | Blok düzenleyiciden çıkar; değişiklikleri kaydedip kaydetmeyeceğini sorar.
+DGNCLIP | DGN altlığını kırp | | Blok ve referans | DGN altlığının yalnızca istediğin bölümünü gösterir.
+DWFCLIP | DWF altlığını kırp | | Blok ve referans | DWF altlığının yalnızca istediğin bölümünü gösterir.
+SECTIONSPINNERS | Kesit kaydırma adımı | | 3B | Kesit düzlemini kaydırırken her tıklamada ne kadar ilerleyeceğini belirler.
+GEOREORIENTMARKER | Konum işaretini taşı | | Görünüm | Coğrafi konum işaretinin yerini ve kuzey yönünü değiştirir.
+GEOREMOVE | Coğrafi konumu kaldır | | Görünüm | Çizimden coğrafi konum bilgisini siler.
+GEOMARKLATLONG | Enlem-boylamla işaretle | | Görünüm | Enlem ve boylam girerek haritada konum işaretler.
+GEOMARKME | Bulunduğum yeri işaretle | | Görünüm | Cihazın bulunduğu yeri çizimde işaretler.
+GEOMARKPOINT | Noktayı işaretle | | Görünüm | Tıkladığın noktaya konum işareti ve not koyar.
+GEOMAPIMAGEUPDATE | Harita görüntüsünü yenile | | Görünüm | Çizime alınmış harita görüntüsünü günceller.
+3DSWIVEL | Bakışı çevir | | 3B | Olduğun yerde durup başını çevirir gibi bakış yönünü değiştirir.
+POINTCLOUDCOLORMAP | Nokta bulutu renkleri | | Nokta bulutu | Taranmış nokta bulutunun yükseklik gibi değerlere göre renklenmesini ayarlar.
+POINTCLOUDCROPSTATE | Kırpma durumunu kaydet | | Nokta bulutu | Nokta bulutunun kırpılmış halini adla kaydeder.
+PCEXTRACTSECTION | Kesit çizgisi çıkar | | Nokta bulutu | Nokta bulutunun kesitinden çizgi üretir.
+PCEXTRACTEDGE | Kenar çıkar | | Nokta bulutu | Nokta bulutunda iki düzlemin kesiştiği kenarı çizgi olarak çıkarır.
+PCEXTRACTCORNER | Köşe çıkar | | Nokta bulutu | Nokta bulutunda üç düzlemin kesiştiği köşeye nokta koyar.
+PCEXTRACTCENTERLINE | Eksen çıkar | | Nokta bulutu | Nokta bulutundaki silindirin eksen çizgisini çıkarır.
+APPMANAGER | Uygulama yöneticisi | | Dosya | Autodesk App Store'dan yüklenmiş eklentileri listeler ve günceller.
+NAVSMOTION | ShowMotion | | Görünüm | Kaydedilmiş görünüşleri sunum gibi arka arkaya oynatır. Teknik çizimde pek gerekmez.
+XLIST | Blok içindekinin bilgisi | | Express Tools | Blok ya da dış referans içindeki bir nesnenin katman, renk gibi bilgilerini gösterir.
+BTRIM | Blok sınırına göre kırp | | Express Tools | Çizgileri, blok ya da dış referans içindeki bir çizgiye kadar kırpar.
+BEXTEND | Blok sınırına kadar uzat | | Express Tools | Çizgileri, blok ya da dış referans içindeki bir çizgiye kadar uzatır.
+BURST | Yazısını koruyarak patlat | | Express Tools | Bloğu patlatır ama içindeki değişken yazıları olduğu gibi yazıya çevirir. EXPLODE bu yazıları bozar.
+SHP2BLK | Şekli bloğa çevir | | Express Tools | Eski SHX şekil nesnelerini bloğa dönüştürür.
+ATTOUT | Blok yazılarını dışa aktar | | Express Tools | Bloklardaki değişken yazıları metin dosyasına yazar.
+ATTIN | Blok yazılarını içe aktar | | Express Tools | ATTOUT ile alınıp düzenlenen yazıları bloklara geri yükler.
+BLOCKTOXREF | Bloğu dış referansa çevir | | Express Tools | Bir bloğun bütün kopyalarını dış dosya bağlantısına dönüştürür.
+BLOCKREPLACE | Bloğu başka blokla değiştir | | Express Tools | Bir bloğun bütün kopyalarının yerine başka bir blok koyar.
+RTEXT | Dosyadan gelen yazı | | Express Tools | İçeriği dış bir metin dosyasından gelen yazı ekler.
+TEXTFIT | Yazıyı aralığa sığdır | | Express Tools | Yazıyı iki nokta arasına sığacak kadar daraltır ya da genişletir.
+TEXTMASK | Yazının arkasını kapat | | Express Tools | Yazının arkasındaki çizgi ve taramayı gizleyen bir maske koyar.
+TEXTUNMASK | Yazı maskesini kaldır | | Express Tools | TEXTMASK ile konan maskeyi siler.
+TXTEXP | Yazıyı çizgiye çevir | | Express Tools | Yazıyı polyline'lara dönüştürür. Artık yazı olarak düzenlenemez.
+ARCTEXT | Yay boyunca yazı | | Express Tools | Bir yayın eğrisini izleyen yazı oluşturur.
+TJUST | Yazı hizasını değiştir | | Express Tools | Yazının yerini bozmadan dayanak noktasını değiştirir.
+TORIENT | Yazıları okunur yöne çevir | | Express Tools | Ters duran yazıları okunacak yöne döndürür.
+TCIRCLE | Yazıyı çerçevele | | Express Tools | Yazıların çevresine çember, oval ya da dikdörtgen çizer. Aks harflerini balona almak için kullanışlıdır.
+TCOUNT | Yazılara sıra numarası ver | | Express Tools | Seçtiğin yazılara artan numara ekler; kolon ve kirişleri S101, S102 diye numaralarken zaman kazandırır.
+TCASE | Büyük-küçük harf çevir | | Express Tools | Yazıları büyük harfe ya da küçük harfe çevirir. Türkçe i harfini yanlış çevirebilir, sonucu kontrol et.
+ALIGNSPACE | Pafta ile modeli hizala | | Express Tools | Pencere içindeki görüntüyü, paftadaki ya da başka penceredeki noktalarla hizalar.
+VPSYNC | Pencereleri eşitle | | Express Tools | Pafta pencerelerini seçtiğin pencereyle aynı ölçek ve konuma getirir.
+VPSCALE | Pencere ölçeğini öğren | | Express Tools | Seçtiğin pafta penceresinin ölçeğini yazar.
+LAYOUTMERGE | Paftaları birleştir | | Express Tools | Birden çok Layout'taki nesneleri tek Layout'ta toplar.
+QLATTACH | Oku yazıya bağla | | Express Tools | Eski tip ok çizgisini yazıya bağlar.
+QLDETACHSET | Oku yazıdan ayır | | Express Tools | Ok çizgisinin yazıyla bağını koparır.
+QLATTACHSET | Okları topluca bağla | | Express Tools | Seçilen ok çizgilerini en yakın yazılara bağlar.
+DIMEX | Ölçü stilini dosyaya kaydet | | Express Tools | Ölçü stilini dosyaya yazar; başka çizimde DIMIM ile kullanırsın.
+DIMIM | Ölçü stilini dosyadan al | | Express Tools | DIMEX ile kaydedilmiş ölçü stilini çizime getirir.
+DIMREASSOC | Ölçünün gerçek değerini geri getir | | Express Tools | Elle değiştirilmiş ölçü yazısını, ölçülen gerçek değere döndürür.
+GETSEL | Türe göre seç | | Express Tools | Belirli katman ve türdeki nesneleri seçer.
+FS | Dokunanları seç | | Express Tools | Seçtiğin nesneye değen bütün nesneleri seçer.
+MSTRETCH | Birden çok yerden esnet | | Express Tools | Birkaç pencere birden çizerek farklı uçları aynı anda esnetir.
+MOCORO | Taşı, kopyala, döndür | | Express Tools | Taşıma, kopyalama, döndürme ve ölçeklemeyi tek komutta yapar.
+CLIPIT | Eğriyle kırp | | Express Tools | Dış referans, resim ya da bloğu çember veya yay sınırıyla kırpar.
+CDORDER | Renge göre sırala | | Express Tools | Nesnelerin öne-arkaya sırasını renklerine göre düzenler.
+FLATTEN | Düzleme indir | | Express Tools | Z değeri farklı nesneleri sıfır kotuna indirir. Çizgiler birleşmiyor ya da tarama olmuyorsa nedeni bu olabilir.
+COPYM | Çoklu kopyala | | Express Tools | Kopyalarken eşit bölme, aralıkla dizme gibi seçenekler sunar.
+EXOFFSET | Gelişmiş ötele | | Express Tools | OFFSET'in önizlemeli ve köşe seçenekli hali.
+BREAKLINE | Kırılma çizgisi | | Express Tools | Kesilerek gösterilen uzun elemanlara zikzak kırılma çizgisi çizer. Kolon filizi ve kiriş kesitinde kullanılır.
+SUPERHATCH | Resim ya da blokla tara | | Express Tools | Kapalı alanı bir resim ya da blokla doldurur.
+MOVEBAK | Yedeklerin yerini değiştir | | Express Tools | .bak yedek dosyalarının kaydedileceği klasörü seçer.
+PLT2DWG | PLT dosyasını çizime al | | Express Tools | Çizici (HP-GL) dosyasını çizime aktarır.
+IMAGEEDIT | Resmi düzenleyicide aç | | Express Tools | Çizimdeki resmi bilgisayardaki resim programında açar.
+REDIR | Dosya yollarını değiştir | | Express Tools | Dış referans, resim ve font dosyalarının yollarını topluca değiştirir.
+PROPULATE | Çizim bilgilerini doldur | | Express Tools | Çizim dosyasının yazar, proje gibi özelliklerini topluca doldurur.
+SAVEALL | Açık çizimlerin hepsini kaydet | | Express Tools | Açık olan bütün çizimleri kaydeder.
+CLOSEALL | Hepsini kapat | | Express Tools | Açık bütün çizimleri kapatır; kaydedilmemişleri sorar.
+QQUIT | Hızlı çık | | Express Tools | Bütün çizimleri kapatıp AutoCAD'den çıkar.
+REVERT | Son kayda dön | | Express Tools | Çizimi kapatıp en son kaydedilmiş halini açar. Kaydetmediğin değişiklikler gider.
+SHOWURLS | Bağlantıları göster | | Express Tools | Nesnelere eklenmiş web bağlantılarını listeler.
+CHURLS | Bağlantıları değiştir | | Express Tools | Nesnelerdeki web bağlantılarını düzenler.
+REPURLS | Bağlantı bul ve değiştir | | Express Tools | Web bağlantılarını topluca bulup değiştirir.
+ALIASEDIT | Kısayol düzenleyici | | Express Tools | Komut kısaltmalarını (L, TR gibi) pencereden düzenler.
+SYSVDLG | Sistem değişkenleri | | Express Tools | Bütün sistem ayarlarını açıklamalarıyla listeler ve değiştirir.
+MKLTYPE | Çizgi tipi üret | | Express Tools | Çizdiğin örnekten yeni bir çizgi tipi oluşturur.
+MKSHAPE | Şekil üret | | Express Tools | Seçtiğin çizimden SHX şekli oluşturur.
+RTUCS | Fareyle koordinat sistemi çevir | | Express Tools | Koordinat sistemini fareyle anlık döndürür.
+XDATA | Gizli veri ekle | | Express Tools | Nesneye programların okuyacağı ek veri ekler.
+XDLIST | Gizli veriyi göster | | Express Tools | Nesneye eklenmiş ek verileri listeler.
+EXPLAN | Seçili nesnelerle plana dön | | Express Tools | Seçtiğin nesneleri ortalayarak üstten görünüşe döner.
+EDITTIME | Çalışma süresi | | Express Tools | Çizim üzerinde ne kadar süre çalıştığını sayar.
+TFRAMES | Çerçeveleri göster / gizle | | Express Tools | Resim ve maske (wipeout) çerçevelerini açıp kapatır.

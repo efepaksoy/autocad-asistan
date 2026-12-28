@@ -1,0 +1,1222 @@
+ID_Line|LINE|Line|Home|Draw
+ID_Pline|PLINE|Polyline|Home|Draw
+ID_CircleRad|CIRCLE|Circle, Center, Radius|Home|Draw
+ID_CircleDia|CIRCLE|Circle, Center, Diameter|Home|Draw
+ID_Circle2pt|CIRCLE|Circle, 2 Points|Home|Draw
+ID_Circle3pt|CIRCLE|Circle, 3 Points|Home|Draw
+ID_CircleTTR|CIRCLE|Circle, Tan, Tan, Radius|Home|Draw
+ID_CircleTTT|CIRCLE|Circle, Tan, Tan, Tan|Home|Draw
+ID_Arc3point|ARC|Arc, 3 Points|Home|Draw
+ID_ArcStCeEn|ARC|Arc, Start, Center, End|Home|Draw
+ID_ArcStCeAn|ARC|Arc, Start, Center, Angle|Home|Draw
+ID_ArcStCeLe|ARC|Arc, Start, Center, Length|Home|Draw
+ID_ArcStEnAg|ARC|Arc, Start, End, Angle|Home|Draw
+ID_ArcStEnDi|ARC|Arc, Start, End, Direction|Home|Draw
+ID_ArcStEnRa|ARC|Arc, Start, End, Radius|Home|Draw
+ID_ArcCeStEn|ARC|Arc, Center, Start, End|Home|Draw
+ID_ArcCeStAn|ARC|Arc, Center, Start, Angle|Home|Draw
+ID_ArcCeStLe|ARC|Arc, Center, Start, Length|Home|Draw
+ID_ArcContin|ARC|Arc, Continue|Home|Draw
+ID_Rectang|RECTANG|Rectangle|Home|Draw
+ID_Polygon|POLYGON|Polygon|Home|Draw
+ID_EllipseCe|ELLIPSE|Ellipse, Center|Home|Draw
+ID_EllipseAx|ELLIPSE|Ellipse, Axis, End|Home|Draw
+ID_EllipseAr|ELLIPSE|Ellipse, Arc|Home|Draw
+ID_Bhatch|HATCH|Hatch...|Home|Draw
+ID_Gradient|GRADIENT|Gradient...|Home|Draw
+ID_Boundary|BOUNDARY|Boundary...|Home|Draw
+ID_SURF_SPLINE_KNOT|SPLINE|Spline Knot|Home|Draw
+ID_SURF_SPLINECV|SPLINE|Spline|Home|Draw
+ID_Xline|XLINE|Construction Line|Home|Draw
+ID_Ray|RAY|Ray|Home|Draw
+ID_PointMult|POINT|Point, Multiple Point|Home|Draw
+ID_Divide|DIVIDE|Divide|Home|Draw
+ID_Measure|MEASURE|Measure|Home|Draw
+ID_Region|REGION|Region|Home|Draw
+ID_Wipeout|WIPEOUT|Wipeout|Home|Draw
+ID_3dpoly|3DPOLY|3D Polyline|Home|Draw
+ID_Helix|HELIX|Helix|Home|Draw
+ID_Donut|DONUT|Donut|Home|Draw
+ID_Revcloud_Rectangle|REVCLOUD|Rectangular Revision Cloud|Home|Draw
+ID_Revcloud_Polygon|REVCLOUD|Polygonal Revision Cloud|Home|Draw
+ID_Revcloud|REVCLOUD|Freehand Revision Cloud|Home|Draw
+ID_Move|MOVE|Move|Home|Modify
+ID_Copy|COPY|Copy|Home|Modify
+ID_Stretch|STRETCH|Stretch|Home|Modify
+ID_Rotate|ROTATE|Rotate|Home|Modify
+ID_Mirror|MIRROR|Mirror|Home|Modify
+ID_Scale|SCALE|Scale|Home|Modify
+ID_Trim|TRIM|Trim|Home|Modify
+ID_Extend|EXTEND|Extend|Home|Modify
+ID_Fillet|FILLET|Fillet|Home|Modify
+ID_Chamfer|CHAMFER|Chamfer|Home|Modify
+ID_BLEND_CURVES|BLEND|Blend Curves|Home|Modify
+ID_RectangularArray|ARRAYRECT|Rectangular Array|Home|Modify
+ID_PathArray|ARRAYPATH|Path Array|Home|Modify
+ID_PolarArray|ARRAYPOLAR|Polar Array|Home|Modify
+ID_Erase|ERASE|Erase|Home|Modify
+ID_Explode|EXPLODE|Explode|Home|Modify
+ID_Offset|OFFSET|Offset|Home|Modify
+MM_1731|SETBYLAYER|Change to ByLayer|Home|Modify
+ID_CHSPAC|CHSPACE|Change Space|Home|Modify
+ID_Lengthen|LENGTHEN|Lengthen|Home|Modify
+ID_Pedit|PEDIT|Polyline Edit|Home|Modify
+ID_Splinedit|SPLINEDIT|Spline Edit|Home|Modify
+ID_Hatchedit|HATCHEDIT|Hatch Edit|Home|Modify
+ID_EditArray|ARRAYEDIT|Edit Array|Home|Modify
+ID_Align|ALIGN|Align|Home|Modify
+ID_Break|BREAK|Break|Home|Modify
+ID_BreakSele|BREAKATPOINT|Break at Point|Home|Modify
+ID_Join|JOIN|Join|Home|Modify
+ID_Reverse|REVERSE|Reverse|Home|Modify
+ID_ACETNCOPY|NCOPY|Copy Nested Objects|Home|Modify
+ID_OVERKILL|OVERKILL|Delete Duplicate Objects|Home|Modify
+ID_DrawordeF|DRAWORDER|Draw Order, Bring to Front|Home|Modify
+ID_DrawordeB|DRAWORDER|Draw Order, Send to Back|Home|Modify
+ID_DrawordeA|DRAWORDER|Draw Order, Bring Above Objects|Home|Modify
+ID_DrawordeU|DRAWORDER|Draw Order, Send Under Objects|Home|Modify
+ID_TextOnly|TEXTTOFRONT|Draw Order, Text Objects Only|Home|Modify
+ID_DimsOnly|TEXTTOFRONT|Draw Order, Dimension Objects Only|Home|Modify
+ID_LeaderOnly|TEXTTOFRONT|Draw Order, Leaders Only|Home|Modify
+ID_TxtAllAnno|TEXTTOFRONT|Draw Order, All Annotation Objects|Home|Modify
+ID_HatchToBack|HATCHTOBACK|Draw Order, Hatch to Back|Home|Modify
+ID_Mtext|MTEXT|Multiline Text...|Home|Annotation
+ID_Text|TEXT|Single Line Text|Home|Annotation
+ID_Dimension|DIM|Dimension|Home|Annotation
+ID_Dimlinear|DIMLINEAR|Dimension, Linear|Home|Annotation
+ID_Dimaligne|DIMALIGNED|Dimension, Aligned|Home|Annotation
+ID_Dimangula|DIMANGULAR|Dimension, Angular|Home|Annotation
+ID_Dimarclen|DIMARC|Dimension, Arc Length|Home|Annotation
+ID_Dimradius|DIMRADIUS|Dimension, Radius|Home|Annotation
+ID_Dimdiamet|DIMDIAMETER|Dimension, Diameter|Home|Annotation
+ID_Dimordina|DIMORDINATE|Dimension, Ordinate|Home|Annotation
+ID_Dimjogged|DIMJOGGED|Dimension, Jogged|Home|Annotation
+ID_Mleader|MLEADER|Multileader|Home|Annotation
+ID_Mleader_Add|MLEADEREDIT|Add Leader|Home|Annotation
+ID_Mleader_Remove|MLEADEREDIT|Remove Leader|Home|Annotation
+ID_Mleader_Align|MLEADERALIGN|Multileader Align|Home|Annotation
+ID_Mleader_Collect|MLEADERCOLLECT|Multileader Collect|Home|Annotation
+ID_Table|TABLE|Table...|Home|Annotation
+ID_Style|STYLE|Text Style...|Home|Annotation
+ID_Ddim|DIMSTYLE|Dimension, Dimension Style...|Home|Annotation
+ID_Mleader_Style|MLEADERSTYLE|Multileader Style Manager|Home|Annotation
+ID_TblStyle|TABLESTYLE|Table Style...|Home|Annotation
+ID_LAYOFF|LAYOFF|Layer, Layer Off|Home|Layers
+ID_LAYISO|LAYISO|Layer, Layer Isolate|Home|Layers
+ID_LAYFRZ|LAYFRZ|Layer, Layer Freeze|Home|Layers
+ID_LAYLCK|LAYLCK|Layer, Layer Lock|Home|Layers
+ID_Laymcur|LAYMCUR|Layer, Make Object's Layer Current|Home|Layers
+ID_LAYON|LAYON|Layer, Turn All Layers On|Home|Layers
+MM_LAYUNISO|LAYUNISO|Layer, Layer Unisolate|Home|Layers
+ID_LAYTHW|LAYTHW|Layer, Thaw All Layers|Home|Layers
+ID_LAYULK|LAYULK|Layer, Layer Unlock|Home|Layers
+ID_LAYMCH|LAYMCH|Layer, Layer Match|Home|Layers
+ID_LayerP|LAYERP|Layer, Layer Previous|Home|Layers
+ID_LAYCUR|LAYCUR|Layer, Change to Current Layer|Home|Layers
+ID_COPYTO|COPYTOLAYER|Layer, Copy Objects to New Layer|Home|Layers
+ID_LAYWLK|LAYWALK|Layer, Layer Walk...|Home|Layers
+ID_LAYVPI|LAYVPI|Layer, VP Freeze in All Viewports except Current|Home|Layers
+ID_LAYMRG|LAYMRG|Layer, Layer Merge|Home|Layers
+ID_LAYDEL|LAYDEL|Layer, Layer Delete|Home|Layers
+ID_DETECT|BDETECT|Detect and Convert|Home|Block
+ID_BCONVERT|BSEARCH|Search and Convert|Home|Block
+ID_Bmake|BLOCK|Block, Make...|Home|Block
+ID_Bedit|BEDIT|Block Editor|Home|Block
+ID_EAttEdit|EATTEDIT|Attribute, Single...|Home|Block
+ID_AtteditGlo|-ATTEDIT|Attribute, Global|Home|Block
+ID_BReplace|BREPLACE|Replace|Home|Block
+ID_Attdef|ATTDEF|Block, Define Attributes...|Home|Block
+ID_BattMan|BATTMAN|Attribute, Block Attribute Manager...|Home|Block
+ID_AttSync|ATTSYNC|Synchronize Attributes|Home|Block
+ID_Base|BASE|Block, Base|Home|Block
+ID_Modify|PROPERTIES|Properties|Home|Properties
+ID_Matchprop|MATCHPROP|Match Properties|Home|Properties
+ID_List|LIST|List|Home|Properties
+ID_GROUP|GROUP|Group|Home|Groups
+ID_Ungroup|UNGROUP|Ungroup|Home|Groups
+ID_GroupEdit|GROUPEDIT|Group Edit|Home|Groups
+ID_ClassicGroup|CLASSICGROUP|Group Manager|Home|Groups
+ID_QuickMeasure|MEASUREGEOM|Quick Measure|Home|Utilities
+ID_Dist|MEASUREGEOM|Measure Distance|Home|Utilities
+ID_Radius|MEASUREGEOM|Measure Radius|Home|Utilities
+ID_Angle|MEASUREGEOM|Measure Angle|Home|Utilities
+ID_Area|MEASUREGEOM|Measure Area|Home|Utilities
+ID_Volume|MEASUREGEOM|Measure Volume|Home|Utilities
+ID_Qselect|QSELECT|Quick Select...|Home|Utilities
+ID_SelAll|AI_SELALL|Select All|Home|Utilities
+ID_Id|ID|ID Point|Home|Utilities
+ID_Ddptype|PTYPE|Point Style...|Home|Utilities
+ID_Pasteclip|PASTECLIP|Paste|Home|Clipboard
+ID_Pastebloc|PASTEBLOCK|Paste as Block|Home|Clipboard
+ID_Pastehlnk|PASTEASHYPERLINK|Paste as Hyperlink|Home|Clipboard
+ID_Pasteorig|PASTEORIG|Paste to Original Coordinates|Home|Clipboard
+ID_Pastesp|PASTESPEC|Paste Special...|Home|Clipboard
+ID_Cutclip|CUTCLIP|Cut|Home|Clipboard
+ID_Cutbaseclip|CUTBASE|Cut with Base Point|Home|Clipboard
+ID_Copyclip|COPYCLIP|Copy Clip|Home|Clipboard
+ID_Copybase|COPYBASE|Copy with Base Point|Home|Clipboard
+ID_ExtReferences|EXTERNALREFERENCES|External References|Insert|Reference
+ID_ATTACH|ATTACH|Attach|Insert|Reference
+ID_CLIP|CLIP|Clip|Insert|Reference
+ID_ADJUST|ADJUST|Adjust|Insert|Reference
+ID_ULAYERS|ULAYERS|Ulayers|Insert|Reference
+ID_RefEditor|REFEDIT|Xref and Block, Edit Reference In-Place|Insert|Reference
+ID_WBLOCK|WBLOCK|Write Block|Insert|Block Definition
+ID_INSERT_PDFIMPORT2|PDFIMPORT|Import PDF file|Insert|Import
+ID_INSERT_DGNIMPORT|DGNIMPORT|Import DGN file|Insert|Import
+ID_INSERT_OTHERIMPORT|IMPORT|Import other file formats|Insert|Import
+ID_INSERT_PDFSHXTEXT|PDFSHXTEXT|PDF SHX Recognition|Insert|Import
+ID_INSERT_PDFSHXTEXT_SETTINGS|PDFSHXTEXT|PDF SHX Recog Settings|Insert|Import
+ID_INSERT_TXT2MTXT|TXT2MTXT|Convert Text to Mtext|Insert|Import
+ID_Field|FIELD|Field...|Insert|Data
+ID_UpdField|UPDATEFIELD|Update Fields|Insert|Data
+ID_Insertobj|INSERTOBJ|OLE Object...|Insert|Data
+ID_Hyperlink|HYPERLINK|Hyperlink...|Insert|Data
+ID_DataLinkMgr|DATALINK|Data Link Manager|Insert|Linking & Extraction
+ID_UpdateDataLinksAll|DATALINKUPDATE|Update Data Links|Insert|Linking & Extraction
+ID_WriteDataLinks|DATALINKUPDATE|Update Data Links|Insert|Linking & Extraction
+ID_EAttExt|DATAEXTRACTION|Data Extraction...|Insert|Linking & Extraction
+ID_GeoLocation_Map|GEOGRAPHICLOCATION|Geographic Location from Esri Maps|Insert|Location
+ID_GeoLocation_Bing_Map|GEOGRAPHICLOCATION|Geographic Location from Bing Maps|Insert|Location
+ID_GeoLocation_File|GEOGRAPHICLOCATION|Geographic Location from File|Insert|Location
+ID_Spell|SPELL|Spell Check|Annotate|Text
+ID_TextAlign|TEXTALIGN|Text Align|Annotate|Text
+ID_Justifyte|JUSTIFYTEXT|Text, Justify|Annotate|Text
+ID_Scaletext|SCALETEXT|Text, Scale|Annotate|Text
+ID_Dimbreak|DIMBREAK|Dimension, Dimbreak|Annotate|Dimensions
+ID_Dimspace|DIMSPACE|Dimension, Dimspace|Annotate|Dimensions
+ID_Dimjoglin|DIMJOGLINE|Dimension, Dimjogline|Annotate|Dimensions
+ID_Diminspection|DIMINSPECT|Dimension, Diminspect|Annotate|Dimensions
+ID_DimstyleA|-DIMSTYLE|Dimension, Update|Annotate|Dimensions
+ID_Dimreasso|DIMREASSOCIATE|Dimension, Reassociate Dimensions|Annotate|Dimensions
+ID_QDim|QDIM|Dimension, Quick Dimension|Annotate|Dimensions
+ID_Dimcontin|DIMCONTINUE|Dimension, Continue|Annotate|Dimensions
+ID_Dimbaseli|DIMBASELINE|Dimension, Baseline|Annotate|Dimensions
+ID_Tolerance|TOLERANCE|Dimension, Tolerance...|Annotate|Dimensions
+ID_Dimedito|DIMEDIT|Dimension, Oblique|Annotate|Dimensions
+ID_DimteditA|DIMTEDIT|Dimension, Align Text, Angle|Annotate|Dimensions
+ID_DimteditL|DIMTEDIT|Dimension, Align Text, Left|Annotate|Dimensions
+ID_DimteditC|DIMTEDIT|Dimension, Align Text, Center|Annotate|Dimensions
+ID_DimteditR|DIMTEDIT|Dimension, Align Text, Right|Annotate|Dimensions
+ID_Dimoverri|DIMOVERRIDE|Dimension, Override|Annotate|Dimensions
+ID_Centermark|CENTERMARK|Center Mark|Annotate|Centerlines
+ID_Centerline|CENTERLINE|Centerline|Annotate|Centerlines
+MM_1900|OBJECTSCALE|Add Current Scale|Annotate|Annotation Scaling
+MM_1901|OBJECTSCALE|Delete Current Scale|Annotate|Annotation Scaling
+ID_ScaleList|SCALELISTEDIT|Scale List...|Annotate|Annotation Scaling
+MM_1735|OBJECTSCALE|Add/Delete Scales...|Annotate|Annotation Scaling
+MM_1736|ANNORESET|Synchronize Multiple-scale Positions|Annotate|Annotation Scaling
+ID_ConstraintSettingsGeometricTab|CONSTRAINTSETTINGS|Constraint Settings, Geometric|Parametric|Geometric
+MM_AutoConstrain|AUTOCONSTRAIN|AutoConstrain|Parametric|Geometric
+MM_GeomConstraint_Coincident|GEOMCONSTRAINT|Geometric Constraint, Coincident|Parametric|Geometric
+MM_GeomConstraint_Colinear|GEOMCONSTRAINT|Geometric Constraint, Collinear|Parametric|Geometric
+MM_GeomConstraint_Concentric|GEOMCONSTRAINT|Geometric Constraint, Concentric|Parametric|Geometric
+MM_GeomConstraint_Fix|GEOMCONSTRAINT|Geometric Constraint, Fix|Parametric|Geometric
+MM_GeomConstraint_Parallel|GEOMCONSTRAINT|Geometric Constraint, Parallel|Parametric|Geometric
+MM_GeomConstraint_Perpendicular|GEOMCONSTRAINT|Geometric Constraint, Perpendicular|Parametric|Geometric
+MM_GeomConstraint_Horizontal|GEOMCONSTRAINT|Geometric Constraint, Horizontal|Parametric|Geometric
+MM_GeomConstraint_Vertical|GEOMCONSTRAINT|Geometric Constraint, Vertical|Parametric|Geometric
+MM_GeomConstraint_Tangent|GEOMCONSTRAINT|Geometric Constraint, Tangent|Parametric|Geometric
+MM_Geomconstraint_smooth|GEOMCONSTRAINT|Geometric Constraint, Smooth|Parametric|Geometric
+MM_GeomConstraint_Symmetric|GEOMCONSTRAINT|Geometric Constraint, Symmetric|Parametric|Geometric
+MM_GeomConstraint_Equal|GEOMCONSTRAINT|Geometric Constraint, Equal|Parametric|Geometric
+MM_SelectObject|CONSTRAINTBAR|Show Geometric Constraints|Parametric|Geometric
+MM_Show_All|CONSTRAINTBAR|Show All Geometric Constraints|Parametric|Geometric
+MM_Hide_All|CONSTRAINTBAR|Hide All Geometric Constraints|Parametric|Geometric
+ID_ConstraintSettingsDimensionalTab|CONSTRAINTSETTINGS|Constraint Settings, Dimensional|Parametric|Dimensional
+MMU_0031||Dimensional Constraint, Linear|Parametric|Dimensional
+MM_DimConstraint_Horizontal|DIMCONSTRAINT|Dimensional Constraint, Horizontal|Parametric|Dimensional
+MM_DimConstraint_Vertical|DIMCONSTRAINT|Dimensional Constraint, Vertical|Parametric|Dimensional
+MM_DimConstraint_Aligned|DIMCONSTRAINT|Dimensional Constraint, Aligned|Parametric|Dimensional
+MM_DimConstraint_Radius|DIMCONSTRAINT|Dimensional Constraint, Radius|Parametric|Dimensional
+MM_DimConstraint_Diameter|DIMCONSTRAINT|Dimensional Constraint, Diameter|Parametric|Dimensional
+MM_DimConstraint_Angular|DIMCONSTRAINT|Dimensional Constraint, Angular|Parametric|Dimensional
+ID_DimensionalConstraintConvert|DIMCONSTRAINT|Dimensional Constraint, Convert|Parametric|Dimensional
+MM_Show_Dyn_Constr|DCDISPLAY|Show Dynamic Constraints|Parametric|Dimensional
+MM_Show_All_Dyn_Constr|DCDISPLAY|Show All Dynamic Constraints|Parametric|Dimensional
+MM_Hide_All_Dyn_Constr|DCDISPLAY|Hide All Dynamic Constraints|Parametric|Dimensional
+MM_Del_Constraint|DELCONSTRAINT|Delete Constraints|Parametric|Manage
+ID_Box|BOX|Box|3D Tools|Modeling
+ID_Cylinder|CYLINDER|Cylinder|3D Tools|Modeling
+ID_Cone|CONE|Cone|3D Tools|Modeling
+ID_Sphere|SPHERE|Sphere|3D Tools|Modeling
+ID_Pyramid|PYRAMID|Pyramid|3D Tools|Modeling
+ID_Wedge|WEDGE|Wedge|3D Tools|Modeling
+ID_Torus|TORUS|Torus|3D Tools|Modeling
+ID_Polysolid|POLYSOLID|Polysolid|3D Tools|Modeling
+ID_Extrude2|EXTRUDE|Extrude|3D Tools|Modeling
+ID_Revolve2|REVOLVE|Revolve|3D Tools|Modeling
+ID_Loft2|LOFT|Loft|3D Tools|Modeling
+ID_Sweep2|SWEEP|Sweep|3D Tools|Modeling
+ID_MESH_PRIMITIVE_BOX|MESH|Mesh Box|3D Tools|Modeling
+ID_MESH_PRIMITIVE_CYLINDER|MESH|Mesh Cylinder|3D Tools|Modeling
+ID_MESH_PRIMITIVE_CONE|MESH|Mesh Cone|3D Tools|Modeling
+ID_MESH_PRIMITIVE_PYRAMID|MESH|Mesh Pyramid|3D Tools|Modeling
+ID_MESH_PRIMITIVE_SPHERE|MESH|Mesh Sphere|3D Tools|Modeling
+ID_MESH_PRIMITIVE_TORUS|MESH|Mesh Torus|3D Tools|Modeling
+ID_MESH_PRIMITIVE_WEDGE|MESH|Mesh Wedge|3D Tools|Modeling
+ID_Edge|EDGE|Modeling, Meshes, Edge|3D Tools|Modeling
+ID_Edgesurf|EDGESURF|Modeling, Meshes, Edge Surface|3D Tools|Modeling
+ID_Rulesurf|RULESURF|Modeling, Meshes, Ruled Surface|3D Tools|Modeling
+ID_Tabsurf|TABSURF|Modeling, Meshes, Tabulated Surface|3D Tools|Modeling
+ID_Presspull|PRESSPULL|Presspull|3D Tools|Solid Editing
+ID_OffsetEdge|OFFSETEDGE|Offset Edge|3D Tools|Solid Editing
+ID_FILLET_EDGE|FILLETEDGE|Fillet Edge|3D Tools|Solid Editing
+ID_CHAMFER_EDGE|CHAMFEREDGE|Chamfer Edge|3D Tools|Solid Editing
+ID_Slice|SLICE|Slice|3D Tools|Solid Editing
+ID_Interfere|INTERFERE|Interference Checking|3D Tools|Solid Editing
+ID_Shell|SOLIDEDIT|Shell|3D Tools|Solid Editing
+ID_Separate|SOLIDEDIT|Separate|3D Tools|Solid Editing
+ID_BodyCln|SOLIDEDIT|Clean|3D Tools|Solid Editing
+ID_BodyChk|SOLIDEDIT|Check|3D Tools|Solid Editing
+ID_Union|UNION|Union|3D Tools|Solid Editing
+ID_Subtract|SUBTRACT|Subtract|3D Tools|Solid Editing
+ID_Intersect|INTERSECT|Intersect|3D Tools|Solid Editing
+ID_ExtractEdges|XEDGES|Extract Edges|3D Tools|Solid Editing
+ID_Imprint|IMPRINT|Imprint|3D Tools|Solid Editing
+ID_EdgeCopy|SOLIDEDIT|Copy edges|3D Tools|Solid Editing
+ID_EdgeColor|SOLIDEDIT|Color edges|3D Tools|Solid Editing
+ID_FaceExtru|SOLIDEDIT|Extrude faces|3D Tools|Solid Editing
+ID_FaceTaper|SOLIDEDIT|Taper faces|3D Tools|Solid Editing
+ID_FaceMove|SOLIDEDIT|Move faces|3D Tools|Solid Editing
+ID_FaceCopy|SOLIDEDIT|Copy faces|3D Tools|Solid Editing
+ID_FaceOffse|SOLIDEDIT|Offset faces|3D Tools|Solid Editing
+ID_FaceRotat|SOLIDEDIT|Rotate faces|3D Tools|Solid Editing
+ID_FaceDel|SOLIDEDIT|Delete faces|3D Tools|Solid Editing
+ID_FaceColor|SOLIDEDIT|Color faces|3D Tools|Solid Editing
+ID_SURF_BLEND|SURFBLEND|Surface Blend|3D Tools|Surfaces
+ID_SURF_PATCH|SURFPATCH|Surface Patch|3D Tools|Surfaces
+ID_SURF_NETWORK|SURFNETWORK|Surface Network|3D Tools|Surfaces
+ID_SURF_OFFSET|SURFOFFSET|Surface Offset|3D Tools|Surfaces
+ID_SURF_EXTEND|SURFEXTEND|Surface Extend|3D Tools|Surfaces
+ID_SURF_FILLET|SURFFILLET|Surface Fillet|3D Tools|Surfaces
+ID_SURF_TRIM|SURFTRIM|Surface Trim|3D Tools|Surfaces
+ID_SURF_UNTRIM|SURFUNTRIM|Surface Untrim|3D Tools|Surfaces
+ID_Planesurf|PLANESURF|Planar Surface|3D Tools|Surfaces
+ID_Thicken|THICKEN|Thicken|3D Tools|Surfaces
+ID_SURF_SCULPT|SURFSCULPT|Surface Sculpt|3D Tools|Surfaces
+ID_SURF_PROJECTGEOMETRY_UCS|PROJECTGEOMETRY|Surface Projection UCS|3D Tools|Surfaces
+ID_SURF_PROJECTGEOMETR_VIEW|PROJECTGEOMETRY|Surface Projection View|3D Tools|Surfaces
+ID_SURF_PROJECTGEOMETR_VECTOR|PROJECTGEOMETRY|Surface Projection Vector|3D Tools|Surfaces
+ID_SURF_ANALYSIS_OPTIONS|ANALYSISOPTIONS|Analysis Options|3D Tools|Surfaces
+ID_SURF_ZEBRA|ANALYSISZEBRA|Analysis Zebra|3D Tools|Surfaces
+ID_SURF_CURVATURE|ANALYSISCURVATURE|Analysis Curvature|3D Tools|Surfaces
+ID_SURF_DRAFT|ANALYSISDRAFT|Analysis Draft|3D Tools|Surfaces
+ID_MESH_TESSELATION_OPTIONS|MESHOPTIONS|Mesh Tessellation Options|3D Tools|Mesh
+ID_MESH_SMOOTH|MESHSMOOTH|Smooth Object|3D Tools|Mesh
+ID_MESH_SMOOTH_MORE|MESHSMOOTHMORE|Smooth More|3D Tools|Mesh
+ID_MESH_SMOOTH_LESS|MESHSMOOTHLESS|Smooth Less|3D Tools|Mesh
+ID_MESH_SMOOTH_REFINE|MESHREFINE|Mesh Refine|3D Tools|Mesh
+ID_MESH_EXTRUDE_FACE|MESHEXTRUDE|Extrude Face|3D Tools|Mesh
+ID_MESH_MERGE_FACES|MESHMERGE|Merge Face|3D Tools|Mesh
+ID_MESH_CLOSE_HOLE|MESHCAP|Close Hole|3D Tools|Mesh
+ID_SectionPlaneSettings|SECTIONPLANESETTINGS|Section, Section Plane Settings|3D Tools|Section
+MM_1719|SECTIONPLANE|Modeling, Section Plane|3D Tools|Section
+ID_Livesection|LIVESECTION|Live Section|3D Tools|Section
+ID_Jogsection|SECTIONPLANEJOG|Modeling, Section Plane Jog|3D Tools|Section
+ID_SECTIONPLANETOBLOCK|SECTIONPLANETOBLOCK|Generate Section Block|3D Tools|Section
+ID_Flatshot|FLATSHOT|Flatshot|3D Tools|Section
+ID_UCSSettings|UCSMAN|UCS, UCS Settings|3D Tools|Coordinates
+ID_UcsWorld|UCS|UCS, World|3D Tools|Coordinates
+ID_UcsXAxRot|UCS|X|3D Tools|Coordinates
+ID_UcsYAxRot|UCS|Y|3D Tools|Coordinates
+ID_UcsZAxRot|UCS|Z|3D Tools|Coordinates
+ID_Ucs3point|UCS|3 Point|3D Tools|Coordinates
+ID_UcsPrevio|UCS|UCS, Previous|3D Tools|Coordinates
+ID_UcsView|UCS|View|3D Tools|Coordinates
+ID_UcsFace|UCS|Face|3D Tools|Coordinates
+ID_UcsObject|UCS|Object|3D Tools|Coordinates
+ID_NEWVIEW|NEWVIEW|New View|Visualize|Named Views
+ID_Ddview|VIEW|Named Views...|Visualize|Named Views
+ID_UcsiconPr|UCSICON|UCS Icon, Properties...|Visualize|Coordinates
+ID_Ucs|UCS|UCS|Visualize|Coordinates
+ID_Dducs|UCSMAN|UCS, Named UCS...|Visualize|Coordinates
+ID_UcsOrigin|UCS|Origin|Visualize|Coordinates
+ID_UcsZAxVec|UCS|Z Axis Vector|Visualize|Coordinates
+MM_1724||Visual Style Manager...|Visualize|Visual Styles
+ID_Hide|HIDE|Hide|Visualize|Visual Styles
+MM_0424||Tiled Viewports, Single|Visualize|Model Viewports
+MM_0428||Tiled Viewports, Two:   Vertical|Visualize|Model Viewports
+MM_0432||Tiled Viewports, Two:   Horizontal|Visualize|Model Viewports
+MM_0429||Tiled Viewports, Three: Right|Visualize|Model Viewports
+MM_0430||Tiled Viewports, Three: Left|Visualize|Model Viewports
+MM_0433||Tiled Viewports, Three: Above|Visualize|Model Viewports
+MM_0434||Tiled Viewports, Three: Below|Visualize|Model Viewports
+MM_0425||Tiled Viewports, Three: Vertical|Visualize|Model Viewports
+MM_0426||Tiled Viewports, Three: Horizontal|Visualize|Model Viewports
+MM_0427||Tiled Viewports, Four:  Equal|Visualize|Model Viewports
+MM_0435||Tiled Viewports, Four:  Right|Visualize|Model Viewports
+MM_0431||Tiled Viewports, Four:  Left|Visualize|Model Viewports
+ID_Ai_tiledv|+VPORTS|Viewports, Named Viewports...|Visualize|Model Viewports
+MM_190_068EF|-VPORTS|Restore Viewports|Visualize|Model Viewports
+ID_LightList|LIGHTLIST|Lights in Model|Visualize|Lights
+ID_PointLight|POINTLIGHT|Light, New Point Light|Visualize|Lights
+ID_SpotLight|SPOTLIGHT|Light, New Spotlight|Visualize|Lights
+ID_DistantLight|DISTANTLIGHT|Light, New Distant Light|Visualize|Lights
+ID_WEBLIGHT|WEBLIGHT|Weblight|Visualize|Lights
+ID_SunProperties|SUNPROPERTIES|Sun Properties|Visualize|Sun & Location
+ID_MaterialsEditor|MATEDITOROPEN|Materials Editor|Visualize|Materials
+ID_PlanarMapping|MATERIALMAP|Material Map, Planar Mapping|Visualize|Materials
+ID_BoxMapping|MATERIALMAP|Material Map, Box Mapping|Visualize|Materials
+ID_CylindricalMapping|MATERIALMAP|Material Map, Cylindrical Mapping|Visualize|Materials
+ID_SphericalMapping|MATERIALMAP|Material Map, Spherical Mapping|Visualize|Materials
+ID_ABL|MATERIALATTACH|Attach By Layer|Visualize|Materials
+ID_Copy_Map|MATERIALMAP|Copy Mapping Coordinates|Visualize|Materials
+ID_Reset_Map|MATERIALMAP|Reset Mapping Coordinates|Visualize|Materials
+ID_Camera|CAMERA|Create Camera|Visualize|Camera
+ID_AniPath|ANIPATH|Animation Motion Path|Visualize|Animations
+ID_3DWalk|3DWALK|3D Walk|Visualize|Animations
+ID_3DFLY|3DFLY|3D Fly|Visualize|Animations
+ID_3DWalk_Settings|WALKFLYSETTINGS|3D Walk and Fly Settings|Visualize|Animations
+ID_Rpref|RPREF|Render Preset Manager|Visualize|Render
+ID_Render_Online|RENDERONLINE|Render Online|Visualize|Render
+ID_Show_Render_Gallery|SHOWRENDERGALLERY|Show Render Gallery|Visualize|Render
+ID_Adjust_Environment_And_Exposure|RENDEREXPOSURE|Adjust Environment and Exposure...|Visualize|Render
+ID_RenderWin|RENDERWINDOW|Show Render Window...|Visualize|Render
+ID_Textscr|TEXTSCR|Text Window|View|Palettes
+ID_OptionsDisplayTab|OPTIONS|Options, Display Tab|View|Interface
+ID_WINDOW_TILE_HORZ|SYSWINDOWS|Tile Horizontally|View|Interface
+ID_WINDOW_TILE_VERT|SYSWINDOWS|Tile Vertically|View|Interface
+ID_WINDOW_CASCADE|SYSWINDOWS|Cascade|View|Interface
+ID_ViewBackward|VIEWBACK|View Back|View|Navigate
+ID_ViewForward|VIEWFORWARD|View Forward|View|Navigate
+MM_1572|PAN|Pan Realtime|View|Navigate
+ID_Constrained_Orbit|3DORBIT|3D Constrained Orbit|View|Navigate
+ID_Free_Orbit|3DFORBIT|3D Free Orbit|View|Navigate
+ID_3dcorbit|3DCORBIT|3D Continuous Orbit|View|Navigate
+ID_ZoomExten|ZOOM|Zoom Extents|View|Navigate
+ID_ZoomWindo|ZOOM|Zoom Window|View|Navigate
+ID_ZoomPrevi|ZOOM|Zoom, Previous|View|Navigate
+ID_ZoomRealt|ZOOM|Zoom Realtime|View|Navigate
+ID_ZoomAll|ZOOM|Zoom, All|View|Navigate
+ID_ZoomDynam|ZOOM|Zoom, Dynamic|View|Navigate
+ID_ZoomScale|ZOOM|Zoom, Scale|View|Navigate
+ID_ZoomCente|ZOOM|Zoom, Center|View|Navigate
+ID_ZoomObjec|ZOOM|Zoom, Object|View|Navigate
+ID_ZoomIn|ZOOM|Zoom, In|View|Navigate
+ID_ZoomOut|ZOOM|Zoom, Out|View|Navigate
+ID_DWG_COMPARE|COMPARE|DWG Compare|View|Review
+ID_Menuload|CUI|Customize, Interface...|Manage|Customization
+ID_CPalette|CUSTOMIZE|Customize, Tool Palettes...|Manage|Customization
+MM_1558|CUIIMPORT|Customize, Import Customizations...|Manage|Customization
+MM_1559|CUIEXPORT|Customize, Export Customizations...|Manage|Customization
+ID_EditPGP|AI_EDITCUSTFILE|Customize, Edit Program Parameters (acad.pgp)|Manage|Customization
+MM_EditAutoCorrectList|AI_EDITCUSTFILE|Customize, Edit AutoCorrect List|Manage|Customization
+MM_EditSynmonymList|AI_EDITCUSTFILE|Customize, Edit Synonym List|Manage|Customization
+ID_Appload|APPLOAD|Load Application...|Manage|Applications
+ID_Script|SCRIPT|Run Script...|Manage|Applications
+ID_VBAIDE|VBAIDE|VBA, Visual Basic Editor|Manage|Applications
+ID_AULPIDE|VLISP|Visual LISP Editor|Manage|Applications
+ID_VBARun|VBARUN|VBA, Macros...|Manage|Applications
+ID_VBALoad|VBALOAD|VBA, Load Project...|Manage|Applications
+ID_VBAMan|VBAMAN|VBA, VBA Manager...|Manage|Applications
+ID_LayTrans|LAYTRANS|CAD Standards, Layer Translator...|Manage|CAD Standards
+ID_CheckStan|CHECKSTANDARDS|CAD Standards, Check...|Manage|CAD Standards
+ID_Standards|STANDARDS|CAD Standards, Configure...|Manage|CAD Standards
+ID_Purge|PURGE|Purge...|Manage|Cleanup
+ID_PLUSPurge||Find Non-Purgeable Items|Manage|Cleanup
+ID_Audit|AUDIT|Audit|Manage|Cleanup
+ID_PerfAnalyzer|PERFANALYZER|Record &Analyze|Manage|Performance
+ID_PlotOptionsDialog|OPTIONS|Plot, Plot Options Dialog|Output|Plot
+ID_Print|PLOT|Plot...|Output|Plot
+ID_Pub|PUBLISH|Publish...|Output|Plot
+ID_Preview|PREVIEW|Plot Preview|Output|Plot
+ID_PlotSetup|PAGESETUP|Page Setup|Output|Plot
+ID_PubDetails|VIEWPLOTDETAILS|View Plot and Publish Details...|Output|Plot
+ID_PlotMgr|PLOTTERMANAGER|Plotter Manager...|Output|Plot
+ID_Publish_Preview|EXPORTSETTINGS|Publish Preview|Output|Export to DWF/PDF
+ID_Publish_Options||Publish Option|Output|Export to DWF/PDF
+ID_Publish_PDF_Options||Publish PDF Option|Output|Export to DWF/PDF
+ID_ShareDrawing|SHARE|Share Drawing|Collaborate|Share
+ID_MarkupImport|MARKUPIMPORT|Markup Import|Collaborate|Traces
+ID_TRACECHECKOUT|CHECKOUT|Create Checkout|Collaborate|Traces
+ID_Extrude|EXTRUDE|Extrude|Home|Modeling
+ID_Loft|LOFT|Loft|Home|Modeling
+ID_Revolve|REVOLVE|Revolve|Home|Modeling
+ID_Sweep|SWEEP|Sweep|Home|Modeling
+ID_Solview|SOLVIEW|Modeling, Setup, View|Home|Modeling
+ID_Soldraw|SOLDRAW|Modeling, Setup, Drawing|Home|Modeling
+ID_Solprof|SOLPROF|Modeling, Setup, Profile|Home|Modeling
+ID_CONV2SOLID|CONVTOSOLID|Convert to Solid|Home|Solid Editing
+ID_Conv2surface|CONVTOSURFACE|Convert to Surface|Home|Solid Editing
+ID_Spline|SPLINE|Spline|Home|Draw
+ID_Mirror3d|MIRROR3D|3D Mirror|Home|Modify
+ID_3DMove|3DMOVE|3D Move|Home|Modify
+ID_3dalign|3DALIGN|3D Align|Home|Modify
+ID_3DROTATE|3DROTATE|3D Rotate|Home|Modify
+ID_3DSCALE|3DSCALE|3D Scale|Home|Modify
+ID_Single_Vport||Single viewport|Home|View
+ID_Multiple_Vports||Multiple viewports|Home|View
+ID_SECTIONPLANESETTINGS|SECTIONPLANESETTINGS|Section Plane Settings|Solid|Section
+ID_SURF_LOFT|LOFT|Loft|Surface|Create
+ID_SURF_SWEEP|SWEEP|Sweep|Surface|Create
+ID_SURF_EXTRUDE|EXTRUDE|Extrude|Surface|Create
+ID_SURF_REVOLVE|REVOLVE|Revolve|Surface|Create
+ID_ExtractIntersection|INTERFERE|Extract Intersection|Surface|Edit
+ID_SURF_3DEDITBAR|3DEDITBAR|Surface CV Edit Bar|Surface|Control Vertices
+ID_SURF_CONVTONURBS|CONVTONURBS|Convert to NURBS|Surface|Control Vertices
+ID_CV_SHOW|CVSHOW|Surface CV - Show|Surface|Control Vertices
+ID_CV_HIDE|CVHIDE|Surface CV - Hide|Surface|Control Vertices
+ID_SURF_CV_REBUILD|CVREBUILD|Surface CV - Rebuilt|Surface|Control Vertices
+ID_SURF_CV_ADD|CVADD|Surface CV - Add|Surface|Control Vertices
+ID_SURF_CV_REMOVE|CVREMOVE|Surface CV - Remove|Surface|Control Vertices
+ID_SURF_SPLINE_FREEHAND|SKETCH|Spline Freehand|Surface|Curves
+ID_EXTRACTISOLINES|SURFEXTRACTCURVE|Extract Isolines|Surface|Curves
+ID_MESH_PRIMITIVE_OPTIONS|MESHPRIMITIVEOPTIONS|Mesh Primitive Options|Mesh|Primitives
+ID_Revsurf|REVSURF|Modeling, Meshes, Revolved Surface|Mesh|Primitives
+ID_MESH_SMOOTH_CREASE|MESHCREASE|Add Crease|Mesh|Mesh
+ID_MESH_SMOOTH_UNCREASE|MESHUNCREASE|Remove Crease|Mesh|Mesh
+ID_MESH_SPLIT_FACE|MESHSPLIT|Split Mesh Face|Mesh|Mesh Edit
+ID_MESH_COLLAPSE_FACE_EDGE|MESHCOLLAPSE|Collapse Face or Edge|Mesh|Mesh Edit
+ID_MESH_SPIN_TRIANGE_FACES|MESHSPIN|Spin Triangle Face|Mesh|Mesh Edit
+ID_BigFullNavigationWheel|NAVSWHEEL|Steering Wheel, Big Full Navigation wheel|View|Navigate
+ID_MiniFullNavigationWheel|NAVSWHEEL|Steering Wheel, Mini Full Navigation wheel|View|Navigate
+ID_MiniViewObjectWheel|NAVSWHEEL|Steering Wheel, Mini View Object wheel|View|Navigate
+ID_MiniTourBuildingWheel|NAVSWHEEL|Steering Wheel, Mini Tour Building wheel|View|Navigate
+ID_BigViewObjectWheel|NAVSWHEEL|Steering Wheel, Big View Object wheel|View|Navigate
+ID_BigTourBuildingWheel|NAVSWHEEL|Steering Wheel, Big Tour Building wheel|View|Navigate
+ID_2DNavigationWheel|NAVSWHEEL|Steering Wheel, 2D Navigation wheel|View|Navigate
+MM_1696|3DDWF|3DDWF|Output|Export to DWF/PDF
+MM_1607|ARC|Arc|Home|Draw
+MM_1608|CIRCLE|Circle|Home|Draw
+MM_1609|ELLIPSE|Ellipse|Home|Draw
+ID_3darray|3DARRAY|3D Array|Home|Modify
+ID_Array|ARRAY|Array...|Home|Modify
+ID_Layer|LAYER|Layer Properties|Home|Layers & View
+ID_Arrayeditclosesave|ARRAYCLOSE|ArrayEditClose Save|Associative Array Edit|Edit Array
+ID_Arrayeditclosediscard|ARRAYCLOSE|ArrayEditClose Discard|Associative Array Edit|Edit Array
+ID_BClose|BCLOSE|Close|Block Editor - Close|Close
+ID_BSave|BSAVE|Save|Block Editor|Open/Save
+MMU_0001|BTESTBLOCK|Test Block|Block Editor|Open/Save
+ID_BSaveAs|BSAVEAS|Save Block As|Block Editor|Open/Save
+MMU_0030|BCPARAMETER|Block Constraint Parameter, Linear|Block Editor|Dimensional
+MMU_0023|BCPARAMETER|Block Constraint Parameter, Horizontal|Block Editor|Dimensional
+MMU_0024|BCPARAMETER|Block Constraint Parameter, Vertical|Block Editor|Dimensional
+MMU_0022|BCPARAMETER|Block Constraint Parameter, Aligned|Block Editor|Dimensional
+MMU_0026|BCPARAMETER|Block Constraint Parameter, Radius|Block Editor|Dimensional
+MMU_0029|BCPARAMETER|Block Constraint Parameter, Diameter|Block Editor|Dimensional
+MMU_0025|BCPARAMETER|Block Constraint Parameter, Angular|Block Editor|Dimensional
+ID_BlockConstraintParameterConvert|BCPARAMETER|Block Constraint Parameter, Convert|Block Editor|Dimensional
+ID_BlockTable|BTABLE|Block Table|Block Editor|Dimensional
+ID_BlockEditorSettings|BESETTINGS|Block Editor, Settings|Block Editor|Manage
+ID_ConstructionGeometry|BCONSTRUCTION|Construction Geometry|Block Editor|Manage
+ID_BlockParameterPoint|BPARAMETER|Block Parameter, Point|Block Editor|Action Parameters
+ID_BlockParameterLinear|BPARAMETER|Block Parameter, Linear|Block Editor|Action Parameters
+ID_BlockParameterPolar|BPARAMETER|Block Parameter, Polar|Block Editor|Action Parameters
+ID_BlockParameterXY|BPARAMETER|Block Parameter, XY|Block Editor|Action Parameters
+ID_BlockParameterRotation|BPARAMETER|Block Parameter, Rotation|Block Editor|Action Parameters
+ID_BlockParameterFlip|BPARAMETER|Block Parameter, Flip|Block Editor|Action Parameters
+ID_BlockParameterAlignment|BPARAMETER|Block Parameter, Alignment|Block Editor|Action Parameters
+ID_BlockParameterVisibility|BPARAMETER|Block Parameter, Visibility|Block Editor|Action Parameters
+ID_BlockParameterLookup|BPARAMETER|Block Parameter, Lookup|Block Editor|Action Parameters
+ID_BlockParameterBasepoint|BPARAMETER|Block Parameter, Basepoint|Block Editor|Action Parameters
+ID_BlockActionMove|BACTIONTOOL|Block Action, Move|Block Editor|Action Parameters
+ID_BlockActionStretch|BACTIONTOOL|Block Action, Stretch|Block Editor|Action Parameters
+ID_BlockActionPolarStretch|BACTIONTOOL|Block Action, Polar Stretch|Block Editor|Action Parameters
+ID_BlockActionScale|BACTIONTOOL|Block Action, Scale|Block Editor|Action Parameters
+ID_BlockActionRotate|BACTIONTOOL|Block Action, Rotate|Block Editor|Action Parameters
+ID_BlockActionFlip|BACTIONTOOL|Block Action, Flip|Block Editor|Action Parameters
+ID_BlockActionArray|BACTIONTOOL|Block Action, Array|Block Editor|Action Parameters
+ID_BlockActionLookup|BACTIONTOOL|Block Action, Lookup|Block Editor|Action Parameters
+ID_BAttdef|ATTDEF|Define Attribute|Block Editor|Action Parameters
+ID_ShowAllActions|BACTIONBAR|Show All Actions|Block Editor|Action Parameters
+ID_HideAllActions||Hide All Actions|Block Editor|Action Parameters
+ID_DGNNewClippingBoundary|DGNCLIP|DGN, New Clipping Boundary|DGN Underlay|Clipping
+ID_DGNDeleteClippingBoundary|DGNCLIP|DGN, Delete Clipping Boundary|DGN Underlay|Clipping
+ID_DWFNewClippingBoundary|DWFCLIP|DWF, New Clipping Boundary|DWF Underlay|Clipping
+ID_DWFDeleteClipBoundary|DWFCLIP|DWF, Delete Clipping Boundary|DWF Underlay|Clipping
+ID_RefSave|REFCLOSE|Xref and Block, Save Reference Edits|Edit Reference|Edit Reference
+ID_RefDscrd|REFCLOSE|Xref and Block, Close Reference|Edit Reference|Edit Reference
+ID_RefAdd|REFSET|Xref and Block, Add to Working set|Edit Reference|Edit Reference
+ID_RefRemove|REFSET|Xref and Block, Remove from Working set|Edit Reference|Edit Reference
+ID_XOpen|XOPEN|Xref and Block, Open Reference|External Reference|Edit
+ID_XREFNewClipBoundary|XCLIP|Xref, New Clip Boundary|External Reference|Clipping
+ID_XrefDeleteClipBoundary|XCLIP|Xref, Delete Clip Boundary|External Reference|Clipping
+MM_1928||Close Hatch Creation|Hatch Creation|Close
+MM_1932||Close Hatch Editor|Drawing View Hatch Editor|Close
+MM_1927|IMAGECLIP|Image, New Clip Boundary|Image|Clipping
+ID_ImageDeleteClipBoundary|IMAGECLIP|Image, Delete Clip Boundary|Image|Clipping
+ID_PDFNewClippingBoundary|PDFCLIP|PDF, New Clipping Boundary|PDF Underlay|Clipping
+ID_PDFDeleteClipBoundary|PDFCLIP|PDF, Delete Clipping Boundary|PDF Underlay|Clipping
+ID_PDFIMPORTCMD|PDFIMPORT|PDFIMPORT|PDF Underlay|PDF Import
+ID_SECTIONSPINNERS|SECTIONSPINNERS|Section Spinner Increment|Section Plane|Adjust
+MM_201_69253|PCEXTRACTSECTION|Extract Section lines|Section Plane|Generate
+ID_TestBlockClose||Close Test Block Window|Test Block|Close
+ID_CellMergeAll|EDITTABLECELL|Merge All|Table Cell|Merge
+ID_CellMergeByRow||Merge By Row|Table Cell|Merge
+ID_CellMergeByColumn||Merge By Column|Table Cell|Merge
+ID_ASSOCARRAY_POLAR_BASEPOINT|ARRAYEDIT|Base Point|Array|Properties
+ID_ASSOCARRAY_POLAR_EDITSOURCE|ARRAYEDIT|Edit Source|Array|Options
+ID_ASSOCARRAY_POLAR_REPLACEITEM|ARRAYEDIT|Replace Item|Array|Options
+ID_ASSOCARRAY_POLAR_RESETARRAY|ARRAYEDIT|Reset Array|Array|Options
+ID_CloseArrayEditor||Close Array|Array|Close
+ID_ASSOCARRAY_PATH_BASEPOINT|ARRAYEDIT|Base Point|Array|Properties
+ID_ASSOCARRAY_PATH_EDITSOURCE|ARRAYEDIT|Edit Source|Array|Options
+ID_ASSOCARRAY_PATH_REPLACEITEM|ARRAYEDIT|Replace Item|Array|Options
+ID_ASSOCARRAY_PATH_RESETARRAY|ARRAYEDIT|Reset Array|Array|Options
+ID_ASSOCARRAY_RECT_BASEPOINT|ARRAYEDIT|Base Point|Array|Properties
+ID_ASSOCARRAY_RECT_EDITSOURCE|ARRAYEDIT|Edit Source|Array|Options
+ID_ASSOCARRAY_RECT_REPLACEITEM|ARRAYEDIT|Replace Item|Array|Options
+ID_ASSOCARRAY_RECT_RESETARRAY|ARRAYEDIT|Reset Array|Array|Options
+ID_ASSOCARRAY_CREATION_POLAR_BASEPOINT||Base Point|Array Creation|Properties
+ID_ASSOCARRAY_CREATION_PATH_BASEPOINT||Base Point|Array Creation|Properties
+ID_ASSOCARRAY_CREATION_PATH_TANGENT||TangentDirection|Array Creation|Properties
+ID_ASSOCARRAY_CREATION_RECT_BASEPOINT||Base Point|Array Creation|Properties
+ID_GeoLocation_Edit_Esri_Map|GEOGRAPHICLOCATION|Geographic Location from Esri Maps|Geolocation|Location
+ID_GeoLocation_Edit_Bing_Map|GEOGRAPHICLOCATION|Geographic Location from Bing Maps|Geolocation|Location
+ID_GeoLocation_Edit_From_File|GEOGRAPHICLOCATION|Geographic Location from File|Geolocation|Location
+ID_GeoReorientMarker|GEOREORIENTMARKER|Reorient Marker|Geolocation|Location
+ID_GeoRemove|GEOREMOVE|Remove Location|Geolocation|Location
+ID_GeoLocation_MarkLocation_SpecifyLatLong|GEOMARKLATLONG|Lat-Long|Geolocation|Tools
+ID_GeoLocation_MarkLocation_CurrentLocation|GEOMARKME|My Location|Geolocation|Tools
+ID_GeoLocation_MarkLocation_PickPoint|GEOMARKPOINT|Point|Geolocation|Tools
+ID_NewLayout|LAYOUT|Layout, New Layout|Layout|Layout
+ID_TmplLayou|LAYOUT|Layout, Layout from Template...|Layout|Layout
+ID_VportsSav|+VPORTS|Viewports, New Viewports...|Layout|Layout Viewports
+ID_VPORTS|-VPORTS|Viewports, Rectangular|Layout|Layout Viewports
+ID_VportsRes|-VPORTS|Viewports, Polygonal Viewport|Layout|Layout Viewports
+ID_VportsDel|-VPORTS|Viewports, Object|Layout|Layout Viewports
+ID_VportClip|VPCLIP|Clip, Viewport|Layout|Layout Viewports
+MM_190_61B6E|-VPORTS|Viewports, Lock, Yes|Layout|Layout Viewports
+MM_190_05DBE|-VPORTS|Viewports, Lock, No|Layout|Layout Viewports
+ID_3d_orbit|3DORBIT|3D Orbit|Point Cloud|Display
+ID_3dswivel|3DSWIVEL|3D Swivel|Point Cloud|Display
+ID_PointCloud_Colormap|POINTCLOUDCOLORMAP|Point Cloud Color Map|Point Cloud|Visualization
+ID_PC_SAVE_CROP_SATE|POINTCLOUDCROPSTATE|New Crop State|Point Cloud|Cropping
+ID_PC_Extract_Edge|PCEXTRACTEDGE|Point Cloud Extract Edge|Point Cloud|Extract
+ID_PC_Extract_Corner|PCEXTRACTCORNER|Point Cloud Extract Corner|Point Cloud|Extract
+ID_PC_Extract_Center_Line|PCEXTRACTCENTERLINE|Point Cloud Extract Center Line|Point Cloud|Extract
+ID_TouchMode||Select Mode|Touch|Touch
+ID_GeoMapImageUpdate|GEOMAPIMAGEUPDATE|Geo Map Image Update|Map Image|Update
+ID_Tracking|TT|Snap, Temporary track point||
+ID_From|FROM|Snap, From||
+ID_MidTwoPts|M2P|Snap, Mid Between 2 Points||
+ID_OsnapEndp|ENDP|Snap, Endpoint||
+ID_OsnapMidp|MID|Snap, Midpoint||
+ID_OsnapInte|INT|Snap, Intersection||
+ID_OsnapAppa|APPINT|Snap, Apparent Intersect||
+ID_OsnapExte|EXT|Snap, Extension||
+ID_OsnapCent|CEN|Snap, Center||
+ID_OsnapQuad|QUA|Snap, Quadrant||
+ID_OsnapTang|TAN|Snap, Tangent||
+ID_OsnapPerp|PER|Snap, Perpendicular||
+ID_OsnapPara|PAR|Snap, Parallel||
+ID_OsnapNode|NOD|Snap, Node||
+ID_OsnapInse|INS|Snap, Insert||
+ID_OsnapNear|NEA|Snap, Nearest||
+ID_OsnapNone|NON|Snap, None||
+ID_Osnap|OSNAP|Snap, Osnap Settings...||
+ID_3dOsnapVert|ZVER|Vertex||
+ID_3dOsnapMidEdge|ZMID|Midpoint on Edge||
+ID_3dOsnapNearFace|ZNEA|Nearest to Face||
+ID_3dOsnapKnot|ZKNO|Snap, Node||
+ID_3dOsnapCentFace|ZCEN|Center of Face||
+ID_3dOsnapPerp|ZPER|Perpendicular||
+ID_3dOsnapNone|ZNON|None||
+ID_3dOsnap|3DOSNAP|3D Osnap Settings...||
+ID_PCOsnapNode|PNOD|Node of point cloud||
+ID_PCOsnapNearPlane|PNEA|Nearest plane of point cloud||
+ID_PCOsnapPerp|PPER|Perpendicular to point cloud||
+ID_PCOsnapPint|PINT|Intersection of point cloud||
+ID_PCOsnapPedg|PEDG|Nearest to edge of point cloud||
+ID_PCOsnapPped|PPED|Perpendicular to edge of point cloud||
+ID_PCOsnapPcl|PCL|Intersection of 3 planes||
+ID_PCOsnapPcor|PCOR|nearest point on centerline of cylinder||
+ID_New|NEW|New...||
+ID_NewSheet|NEWSHEETSET|New Sheet Set...||
+ID_Open|OPEN|Open...||
+ID_OpenSheet|OPENSHEETSET|Open Sheet Set...||
+ID_OpenMarkupDWF|OPENDWFMARKUP|Load Markup Set...||
+ID_DWG_CLOSE|CLOSE|Close||
+ID_PartialOp|PARTIALOAD|Partial Load||
+ID_Save|QSAVE|Save||
+ID_UIE_Save|SAVE|Save||
+ID_Saveas|SAVEAS|Save As...||
+ID_ETransmit|ETRANSMIT|eTransmit...||
+ID_Export|EXPORT|Export...||
+ID_PlotStyMgr|STYLESMANAGER|Plot Style Manager...||
+ID_Recover|RECOVER|Recover...||
+ID_OpenDR|DRAWINGRECOVERY|Drawing Recovery Manager...||
+ID_BupdateA|BLOCKICON|Update Block Icons||
+ID_ExportLayout|EXPORTLAYOUT|Export Layout to Model...||
+ID_SendMail|SENDMAIL|Send...||
+ID_Props|DWGPROPS|Drawing Properties...||
+ID_Quit|QUIT|Exit||
+ID_U|U|Undo||
+ID_Redo|MREDO|Redo||
+ID_UIE_Redo|REDO|Redo||
+ID_Copylink|COPYLINK|Copy Link||
+ID_Links|OLELINKS|OLE Links...||
+ID_TextFind|FIND|Find...||
+ID_Count|COUNT|Count||
+ID_CountSelect|COUNT|Count Selection||
+ID_Redrawall|REDRAWALL|Redraw||
+ID_Regen|REGEN|Regen||
+ID_Regenall|REGENALL|Regen All||
+ID_Pan|PAN|Pan, Realtime||
+ID_PanPick|PAN|Pan, Point||
+ID_PanLeft|PAN|Pan, Left||
+ID_PanRight|PAN|Pan, Right||
+ID_PanUp|PAN|Pan, Up||
+ID_PanDown|PAN|Pan, Down||
+ID_CleanScreen|CLEANSCREENON|Clean Screen||
+ID_VportsSin|VPORTS|Viewports, 1 Viewport||
+ID_Vports2|-VPORTS|Viewports, 2 Viewports||
+ID_Vports3|-VPORTS|Viewports, 3 Viewports||
+ID_Vports4|-VPORTS|Viewports, 4 Viewports||
+ID_VportsJoi|-VPORTS|Viewports, Join||
+ID_Ddvpoint|VPOINT|View, Viewpoint Presets...||
+ID_CurScale|ANNOALLVISIBLE|View, CurrentScale||
+ID_AllScale|ANNOALLVISIBLE|View, AllScale||
+ID_VpointTri|-VPOINT|View, Viewpoint||
+ID_PlanCurre|PLAN|Plan, Current UCS||
+ID_PlanWorld|PLAN|Plan, World UCS||
+ID_PlanUCS|PLAN|Plan, Named UCS||
+ID_VpointTop|VIEW|View, Top||
+ID_VpointBot|VIEW|View, Bottom||
+ID_VpointLef|VIEW|View, Left||
+ID_VpointRig|VIEW|View, Right||
+ID_VpointFro|VIEW|View, Front||
+ID_VpointBac|VIEW|View, Back||
+ID_VpointSW|VIEW|View, SW Isometric||
+ID_VpointSE|VIEW|View, SE Isometric||
+ID_VpointNE|VIEW|View, NE Isometric||
+ID_VpointNW|VIEW|View, NW Isometric||
+ID_2doptim|SHADEMODE|Shademode, 2D Wireframe||
+ID_Wireframe|SHADEMODE|Shademode, 3D Wireframe||
+ID_Hidden|SHADEMODE|Shademode, Hidden||
+ID_Flat|SHADEMODE|Shademode, Flat Shaded||
+ID_Gouraud|SHADEMODE|Shademode, Gouraud Shaded||
+ID_FlatEdges|SHADEMODE|Shademode, Flat Shaded, Edges On||
+ID_GourEdges|SHADEMODE|Shademode, Gouraud Shaded, Edges On||
+ID_Scene|SCENE|Scene...||
+ID_Light|LIGHT|Light...||
+ID_Rmat|MATBROWSEROPEN|Materials Browser||
+ID_VSMM0|VSMATERIALMODE|Materials and Textures Off||
+ID_VSMM1|VSMATERIALMODE|Materials On/Textures Off||
+ID_VSMM2|VSMATERIALMODE|Materials and Textures On||
+ID_Matlib|MATLIB|Materials Library...||
+ID_Setuv|SETUV|Mapping...||
+MM_240_CF4EA|RENDERENVIRONMENT|Adjust Environment and Exposure...||
+MM_240_9D5FD|RENDERPRESETS|Render Preset Manager||
+ID_Stats|STATS|Statistics...||
+ID_UcsiconOn|UCSICON|UCS Icon, On||
+ID_UcsiconOr|UCSICON|UCS Icon, Origin||
+ID_AttdispNo|ATTDISP|Attribute Display, Normal||
+ID_AttdispOn|ATTDISP|Attribute Display, On||
+ID_AttdispOf|ATTDISP|Attribute Display, Off||
+ID_Toolbar|TOOLBAR|Toolbars...||
+ID_Ddinsert|INSERT|Block...||
+ID_Ddcountlist|COUNTLIST|Count...||
+ID_Xattach|XATTACH|DWG Reference...||
+ID_Imageatta|IMAGEATTACH|Raster Image Reference...||
+ID_LayoutWiz|LAYOUTWIZARD|Layout, Create Layout Wizard||
+ID_3dsin|3DSIN|3D Studio...||
+ID_Acisin|ACISIN|ACIS File...||
+ID_Dxbin|DXBIN|Drawing Exchange Binary...||
+ID_Wmfin|WMFIN|Windows Metafile...||
+ID_Xref|XATTACH|Attach Xref||
+ID_Image|IMAGE|Attach Image||
+ID_Ddcolor|COLOR|Color...||
+ID_Linetype|LINETYPE|Linetype...||
+ID_Linewt|LWEIGHT|Lineweight...||
+ID_Transparency|CETRANSPARENCY|Transparency||
+ID_PlotStyle|PLOTSTYLE|Plot Style...||
+ID_Mlstyle|MLSTYLE|Multiline Style...||
+ID_Units|UNITS|Units...||
+ID_Thickness|THICKNESS|Thickness||
+ID_Limits|LIMITS|Drawing Limits||
+ID_Ddrename|RENAME|Rename...||
+ID_Massprop|MASSPROP|Region/Mass Properties||
+ID_Time|TIME|Time||
+ID_Status|STATUS|Status||
+ID_Setvar|SETVAR|Set Variable||
+ID_BParameter|BPARAMETER|Parameter||
+ID_BAction|BACTION|Action||
+ID_BRegen|REGEN|Update||
+ID_BVMode|BVMODE|Visibility Mode||
+ID_BVShow|BVSHOW|Make Visible||
+ID_BVHide|BVHIDE|Make Invisible||
+ID_BVState|BVSTATE|Visibility States||
+ID_Content|ADCENTER|DesignCenter||
+ID_TPalette|TOOLPALETTES|Tool Palettes||
+ID_SSMPalette|SHEETSET|Sheet Set Manager||
+ID_dbConnect|DBCONNECT|dbConnect||
+ID_MarkupMgr|MARKUP|Markup Set Manager||
+ID_QCalc|QUICKCALC|QuickCalc||
+ID_CmdLine|COMMANDLINE|Command Line||
+ID_LockedLayerFadingToggle|LAYLOCKFADECTL|Locked Layer Fading||
+ID_XDwgFadingToggle|XDWGFADECTL|Xref fading||
+ID_VisualStyleEdgeOverhang|VSEDGEOVERHANG|Edge Overhang||
+ID_VisualStyleEdgeJitter|VSEDGEJITTER|Edge Jitter||
+ID_VisualStyleSilouetteEdges|VSSILHEDGES|Silouette Edges||
+ID_XRayMode|VSFACEOPACITY|X-Ray||
+ID_Replay|REPLAY|View...||
+ID_Saveimg|SAVEIMG|Display Image, Save...||
+ID_Dducsp|UCSMAN|Preset...||
+ID_UcsTop|UCS|UCS, Top||
+ID_UcsBottom|UCS|UCS, Bottom||
+ID_UcsRight|UCS|UCS, Right||
+ID_UcsFront|UCS|UCS, Front||
+ID_UcsBack|UCS|UCS, Back||
+ID_UcsMove|UCS|Move UCS||
+ID_UcsApply|UCS|Apply||
+ID_PenSetting|R14PENWIZARD|Add Color-Dependent Plot Style Table...||
+ID_CreateLayout|LAYOUTWIZARD|Create Layout...||
+ID_Ddrmodes|DSETTINGS|Drafting Settings...||
+ID_TabletOn|TABLET|Tablet, On||
+ID_TabletOff|TABLET|Tablet, Off||
+ID_TabletCal|TABLET|Tablet, Calibrate||
+ID_TabletCfg|TABLET|Tablet, Configure||
+ID_UIE_Menuload|QUICKCUI|Customize, Interface...||
+ID_Preferenc|OPTIONS|Options...||
+ID_Mline|MLINE|Multiline||
+ID_PointSing|POINT|Point, Single Point||
+ID_UIE_Bhatch|BHATCH|Hatch...||
+ID_Solid|SOLID|Modeling, Meshes, 2D Solid||
+ID_3dface|3DFACE|Modeling, Meshes, 3D Face||
+ID_3dmesh|3DMESH|Modeling, Meshes, 3D Mesh||
+ID_Section|SECTION|Section||
+ID_Leader|QLEADER|Dimension, Leader||
+ID_Dimcenter|DIMCENTER|Dimension, Center Mark||
+ID_DimeditH|DIMEDIT|Dimension, Align Text, lHome||
+ID_Ai_propch|PROPERTIES|Properties||
+ID_UIE_Ai_propch|CHPROP|Chprop||
+ID_UIE_Ai_propch2|CHANGE|Change||
+ID_Xbind|XBIND|Xref, Bind...||
+ID_Xclipfram|XCLIPFRAME|Xref, Frame||
+ID_Imageadju|IMAGEADJUST|Image, Adjust...||
+ID_Imagequal|IMAGEQUALITY|Image, Quality||
+ID_Transpare|TRANSPARENCY|Image, Background Transparency||
+ID_Imagefram|IMAGEFRAME|Image, Frame||
+ID_Mledit|MLEDIT|Multiline Edit...||
+ID_Ddedit|TEXTEDIT|Text, Edit...||
+ID_ImageClip|IMAGECLIP|Clip, Image||
+ID_XrefClip|XCLIP|Clip, Xref||
+ID_Rotate3d|ROTATE3D|Rotate 3D||
+ID_WINDOW_CLOSEALL|CLOSEALL|Close All||
+ID_WINDOW_CLOSEALLOTHER|CLOSEALLOTHER|Close All Other||
+ID_LockToolbarFloat|LOCKUI|Lock, Floating Toolbars||
+ID_LockToolbarDock|LOCKUI|Lock, Docked Toolbars||
+ID_LockWindowFloat|LOCKUI|Lock, Floating Windows||
+ID_LockWindowDock|LOCKUI|Lock, Docked Windows||
+ID_WINDOW_ARRANGE|SYSWINDOWS|Arrange Icons||
+ID_Help|HELP|Help\tF1||
+ID_SCELearn|ACCESS_SUBCTR|Subscription e-Learning Catalog||
+ID_About|ABOUT|About||
+ID_GripMove|MOVE|Grips, Move||
+ID_GripMirro|MIRROR|Grips, Mirror||
+ID_GripRotat|ROTATE|Grips, Rotate||
+ID_GripScale|SCALE|Grips, Scale||
+ID_GripStret|STRETCH|Grips, Stretch||
+ID_GripBase|BASE|Grips, Base Point||
+ID_GripCopy|COPY|Grips, Copy||
+ID_GripRefer|REFERENCE|Grips, Reference||
+ID_GripExit|EXIT|Grips, Exit||
+ID_UNDO|U|Undo||
+ID_UIE_UNDO|UNDO|Undo||
+ID_Deselectall|AI_DESELECT|Deselect All||
+ID_DimAbove|_AI_DIM_TEXTABOVE|Dimension, Text, Above dim line||
+ID_DimTxtCen|AI_DIM_TEXTCENTER|Dimension, Text, Centered||
+ID_DimHome|AI_DIM_TEXTHOME|Dimension, Text, Home text||
+ID_DimTxtMove2|AIDIMTEXTMOVE|Dimension, Text, Move text alone||
+ID_DimSty2|AIDIMSTYLE|Dim Style, Save as New Style...||
+ID_DimFlipArrow|AIDIMFLIPARROW|Dimension, Flip Arrow||
+ID_VpMax|VPMAX|Maximize Viewport||
+ID_Vport_dispon|-VPORTS|Viewports, Display, Yes||
+ID_Vport_dispoff|-VPORTS|Viewports, Display, No||
+ID_Vport_lockon|-VPORTS|Viewports, Lock, Yes||
+ID_Vport_lockoff|-VPORTS|Viewports, Lock, No||
+ID_Vport_asdisp|-VPORTS|Viewports, Shade, As Displayed||
+ID_Vport_wframe|-VPORTS|Viewports, Shade, Wireframe||
+ID_Vport_hidden|-VPORTS|Viewports, Shade, Hidden||
+ID_Vport_render|-VPORTS|Viewports, Shade, Rendered||
+ID_Mtedit|MTEDIT|Mtext Edit...||
+ID_RefEdit|REFEDIT|Edit Block In-place||
+ID_ResetBlock|RESETBLOCK|Reset Block||
+ID_VpMin|VPMIN|Minimize Viewport||
+MM_0125|QLEADER|Quick Leader||
+ID_Dimedit|DIMEDIT|Dimension Edit||
+ID_Dimtedit|DIMTEDIT|Dimension Text Edit||
+ID_Import|IMPORT|Import||
+ID_VpDialog|VPORTS|Viewports, Display Viewports Dialog||
+ID_Draworder|DRAWORDER|Draw Order||
+ID_3dpan|3DPAN|3D Pan||
+ID_3dzoom|3DZOOM|3D Zoom||
+ID_3ddistanc|3DDISTANCE|3D Adjust Distance||
+ID_3dclip|3DCLIP|3D Adjust Clip Planes||
+ID_3dclipfr|DVIEW|Front Clip On/Off||
+ID_3dclipbk|DVIEW|Back Clip On/Off||
+ID_QNew|QNEW|QNew||
+MM_0278|ZOOM|Zoom Previous||
+MM_0284|QUICKCALC|QuickCalc||
+ID_Spacetran|SPACETRANS|Convert distance between spaces||
+ID_WsSettings|WSSETTINGS|Workspaces, Workspace Settings...||
+ID_VpSingle|-VPORTS|Viewports, Single Viewport||
+ID_VpPoly|-VPORTS|Viewports, Polygonal Viewport||
+ID_VpConvert|-VPORTS|Viewports, Convert Object to Viewport||
+ID_HlnkBack|HYPERLINKBACK|Go Back||
+ID_HlnkFwd|HYPERLINKFWD|Go Forward||
+ID_HlnkStop|HYPERLINKSTOP|Stop Navigation||
+ID_Browser|BROWSER|Browse the Web||
+MM_0358|CIRCLE|Circle Center Radius||
+MM_0371|ETRANSMIT|eTransmit||
+ID_DTbStandar|-TOOLBAR|Standard Toolbar||
+ID_Seladd|SELECT|Select Add||
+MM_0526|REDRAW|Redraw||
+MM_0534|MSPACE|Mspace||
+MM_0535|PLAN|Pspace||
+MM_0563|XREF|Xref||
+MM_0584|DIST|Dist||
+MM_0606|CUILOAD|Cuiload||
+MM_0631|DTEXT|Dtext||
+MM_0678|ATTEDIT|Attedit||
+MM_0884|OOPS|Oops:||
+MM_1120|CAL|Calibrat||
+MM_1561|ERASE|Delete\tDel||
+MM_1562|PAN|Pan||
+MM_1563|ZOOM|Zoom||
+MM_1564|WSCURRENT|My Workspace||
+ID_LockAll|LOCKUI|Lock, All, Locked||
+ID_UnlockAll|LOCKUI|Lock, All, Unlocked||
+MM_1565|-BEDIT|Block Editor||
+ID_CopySelect|COPY|Copy Selection||
+MM_1569|WSSAVE|Workspaces, Save Current As...||
+MM_1570|CUI|Customize...||
+ID_WorkspaceLabelToggle|WORKSPACELABEL|Display Workspace Label||
+ID_SPACETRANS|SPACETRANS|Convert PS to MS||
+MM_1571|VPCLIP|Clip existing viewport||
+MM_1573|ZOOM|Zoom Realtime||
+MM_1574|ZOOM|Zoom Window||
+MM_1575|ZOOM|Zoom Dynamic||
+MM_1576|ZOOM|Zoom Scale||
+MM_1577|ZOOM|Zoom Center||
+MM_1578|ZOOM|Zoom Object||
+MM_1579|ZOOM|Zoom In||
+MM_1580|ZOOM|Zoom Out||
+MM_1582|ZOOM|Zoom Extents||
+MM_1583|HATCHEDIT|Hatch Edit...||
+MM_1584|HATCHEDIT|Edit Hatch||
+MM_1585|PEDIT|Edit Polyline||
+MM_1586|SPLINEDIT|Edit Spline||
+MM_1587|EATTEDIT|Edit Attribute...||
+MM_1588|BLOCK|Make Block||
+MM_1589|BLOCK|Block Description...||
+MM_1610|ELLIPSE|Ellipse Arc||
+MM_1612|ID|Locate Point||
+MM_1613|LAYER|Layer Properties Manager||
+MM_1614|INSERT|Insert Block||
+MM_1685|VPCLIP|Viewport Clip||
+ID_Block_DoubleClick|-BEDIT|Block - Double Click||
+ID_DynBlock_DoubleClick|-BEDIT|Dynamic Block - Double Click||
+ID_CAMERAS_OnOf|CAMERADISPLAY|Camera Display||
+ID_ViewPrevious|ZOOM|Previous View||
+ID_GeoMap|GEOMAP|Map Type||
+ID_GeoLocation_MarkLocation|GEOMARKPOSITION|Place a Marker||
+ID_GeoMapImage|GEOMAPIMAGE|Geo Map Image||
+ID_GEOMETRYCLEANUP|GEOMETRYCLEANUPOPEN|Geometry Cleanup||
+ID_SunStatus|SUNSTATUS|Sun Status||
+ID_Skylight_Off|SKYSTATUS|Lights, Sky Off||
+ID_Skylight_Background|SKYSTATUS|Lights, Sky Background||
+ID_Skylight_Illumination|SKYSTATUS|Lights, Sky Background and Illumination||
+ID_DefaultLighting|DEFAULTLIGHTING|Default Lighting||
+ID_LightGlyphsShow|LIGHTGLYPHDISPLAY|Light Glyphs||
+ID_ShadowDrag|SHADOWDRAG|Shadow Drag||
+ID_XPARENT_Orbit|3DORBITTRANSPARENT|Transparent Orbit||
+ID_XPARENT_WALK|3DWALKTRANSPARENT|Transparent Walk||
+ID_XPARENT_SWIVEL|3DSWIVELTRANSPARENT|Transparent Swivel||
+MM_1697|DWFATTACH|DWF Underlay...||
+MM_1700|DWFCLIP|DWF Clip...||
+MM_1701|DWFOSNAP|DWF Object Snap||
+ID_SubObjectAll|SUBOBJSELECTIONMODE|Subobject Selection, No Filter||
+ID_SubObjectVertex|SUBOBJSELECTIONMODE|Subobject Selection, Vertex||
+ID_SubObjectEdge|SUBOBJSELECTIONMODE|Subobject Selection, Edge||
+ID_SubObjectFace|SUBOBJSELECTIONMODE|Subobject Selection, Face||
+ID_SubObjectSolidHistory|SUBOBJSELECTIONMODE|Solid History||
+ID_SubObjectAll2|SUBOBJSELECTIONMODE|Subobject Selection, No Filter||
+ID_SubObjectVertex2|SUBOBJSELECTIONMODE|Subobject Selection, Vertex||
+ID_SubObjectEdge2|SUBOBJSELECTIONMODE|Subobject Selection, Edge||
+ID_SubObjectFace2|SUBOBJSELECTIONMODE|Subobject Selection, Face||
+ID_SubObjectSolidHistory2|SUBOBJSELECTIONMODE|Solid History||
+ID_DEFAULTGIZMO_MOVE|DEFAULTGIZMO(0)|Move||
+ID_DEFAULTGIZMO_ROTATE|DEFAULTGIZMO|Rotate||
+ID_DEFAULTGIZMO_SCALE|DEFAULTGIZMO|Scale||
+ID_DEFAULTGIZMO_NO|DEFAULTGIZMO|No Gizmo||
+ID_VSSHADOWS_GROUND|VSSHADOWS|Visual Styles, Shadows, Ground||
+MM_1706|EXTERNALREFERENCES|External References||
+ID_Materials|MATBROWSEROPEN|Materials Browser||
+ID_VisualStyles|VISUALSTYLES|Visual Styles||
+ID_Ribbon|RIBBON|Ribbon||
+ID_VSSHADOWS_OFF|VSSHADOWS|Visual Styles, Shadows, Off||
+ID_VSEDGES_FACET|VSEDGES|Visual Styles, Edges, Facet edges||
+ID_VSSHADOWS_FULL|VSSHADOWS|Visual Styles, Shadows, Full||
+ID_VSFACECOLORMODE_REGU|VSFACECOLORMODE|Visual Styles, Face Color Mode, Regular||
+ID_VSFACECOLORMODE_MONO|VSFACECOLORMODE|Visual Styles, Face Color Mode, Monochrome||
+ID_VSFACECOLORMODE_TINT|VSFACECOLORMODE|Visual Styles, Face Color Mode, Tint||
+ID_VSFACECOLORMODE_DESA|VSFACECOLORMODE|Visual Styles, Face Color Mode, Desaturate||
+ID_VSPERFDLG|3DCONFIG|Visual Styles, Tuning Dialog||
+ID_VSFACESTYLE_NONE|VSFACESTYLE|Visual Styles, Face Style, None||
+ID_VSFACESTYLE_REAL|VSFACESTYLE|Visual Styles, Face Style, Realistic||
+ID_VSFACESTYLE_WARMCOOL|VSFACESTYLE|Visual Styles, Face Style, Gooch||
+ID_VSEDGES_NONE|VSEDGES|Visual Styles, Edges, No edges||
+ID_VSEDGES_ISOLINES|VSEDGES|Visual Styles, Edges, Isolines||
+ID_VSLIGHTINGQUALITY_FACET|VSQUALITYLIGHTING|Visual Styles, Facet Lighting||
+ID_VSLIGHTINGQUALITY_SMOOTH|VSLIGHTINGQUALITY|Visual Styles, Smooth Lighting||
+ID_VSSILHEDGES|VSSILHEDGES|Visual Styles, Silhouette Edges||
+ID_Render_Region|RENDERCROP|Render Region||
+ID_DWFLAYERS|DWFLAYERS|Edit Layers||
+MM_1727|ATTIPEDIT|ATTIPEDIT||
+MM_1728|DGNATTACH|DGN Underlay...||
+MM_1729|DGNCLIP|DGN Clip...||
+MM_1730|DGNOSNAP|DGN Object Snap||
+ID_IMPORT|IMPORT|Import...||
+MM_1732|-VPORTS|Remove Viewport Overrides for All Layers||
+MM_1733|OBJECTSCALE|Add Current Scale||
+MM_1734|OBJECTSCALE|Delete Current Scale||
+ID_LayerStatesMgr|LAYERSTATE|Layer States Manager||
+ID_RecoverAll|RECOVERALL|Recover drawing and xrefs...||
+ID_Mleader_Edit|MLEADEREDIT|Multileader Edit||
+ID_VSLIGHTINGQUALITY_SMOOTHEST|VSLIGHTINGQUALITY|Visual Styles, Smoothest Lighting||
+ID_MacroRecord|ACTRECORD|Action Recorder, Record||
+ID_MacroStop|ACTSTOP|Action Recorder, Stop||
+MM_1902|QUICKPROPERTIES|Toggles Quick Properties||
+ID_QUICKPROPERTIES|QUICKPROPERTIES|Quick Properties||
+ID_TOGGLEQPMODE|TOGGLEQPMODE|Toggle QPMODE||
+MM_Toggle_Selection_Cycling|SELECTIONCYCLING|Toggles Selection Cycling||
+MM_1904|Show/Hide|Toggle HIDEPALETTES||
+ID_SteeringWheel|NAVSWHEEL|SteeringWheels||
+ID_ShowMotion|NAVSMOTION|ShowMotion||
+ID_ViewcubeOn|NAVVCUBE|ViewCube Display||
+ID_ViewcubePr|NAVVCUBE|Viewcube, Settings...||
+ID_NavBarOn|NAVBAR|NavBar Display||
+ID_MESH_CONVERT_TO_FACETED_SOLID|CONVTOSOLID|Convert to Faceted Solid||
+ID_MESH_CONVERT_TO_FACETED_SURFACE|CONVTOSURFACE|Convert to Faceted Surface||
+ID_MESH_CONVERT_TO_SMOOTH_SOLID|CONVTOSOLID|Convert to Smooth Solid||
+ID_MESH_CONVERT_TO_SMOOTH_SURFACE|CONVTOSURFACE|Convert to Smooth Surface||
+ID_MESH_SMOOTH_CREASE_LEVEL|SMOOTHMESHCREASELEV|Default Crease Level||
+ID_SURF_MODELINGMODE|SURFACEMODELINGMODE|Surface Modeling Mode||
+ID_SURF_SURFACEAUTOTRIM|SURFACEAUTOTRIM|Surface Auto Trimming||
+ID_SURF_ASSOCIATIVITY|SURFACEASSOCIATIVITY|Surface Associativity||
+ID_SOLIDHISTORY|SOLIDHIST|Solid History||
+ID_DGNLAYERS|DGNLAYERS|DGN Layers...||
+ID_CellMatch|MATCHCELL|Match Cell||
+MM_1905|QVDrawing|QVDrawing||
+MM_1906|QVLayout|QVLayout||
+MM_1909|QVDrawingClose|QVDrawingClose||
+MM_1910|QVLayoutClose|QVLayoutClose||
+MM_ConstraintBarSettings|CONSTRAINTSETTINGS|Constraint Settings...||
+MM_Parameters|PARAMETERS|Parameters Manager||
+ID_SendTo3DPrintService|3DPRINTSERVICE|Publish, Send to 3D Print Service||
+ID_EditConstraintText|TEXTEDIT|Edit Constraint||
+ID_Export_DWF|EXPORTDWF|Export to DWF||
+ID_Export_PDF|EXPORTPDF|Export to PDF||
+ID_Export_DWFX|EXPORTDWFX|Export to DWFx||
+ID_INSERT_PDFIMPORT|PDFIMPORT|Import PDF file||
+ID_FRAME_OFF|FRAME|Frame Off||
+ID_FRAME_ON|FRAME|Frame On||
+ID_FRAME_DISPLAYNOPLOT|FRAME|Frame DispalyNoPlot||
+ID_FRAME_VARIES|FRAME|Frame Varies||
+ID_UOSNAP_OFF|UOSNAP|UOsnap off||
+ID_UOSNAP_ON|UOSNAP|UOsnap On||
+ID_UOSNAP_VARIES|UOSNAP|UOsnap Varies||
+ID_PDFCLIP|PDFCLIP|Pdf Clip...||
+ID_PDFLAYERS|PDFLAYERS|Pdf Layers...||
+ID_PDFOSNAP|PDFOSNAP|Pdf Object Snap...||
+ID_PDFATTACH|PDFATTACH|PDF Underlay...||
+ID_INSERT_ATTACH|ATTACH|Attach...||
+MM_CONSTRAINTNAMEFORMAT_1|CONSTRAINTNAMEFORMAT|Value||
+MM_CONSTRAINTNAMEFORMAT_0|CONSTRAINTNAMEFORMAT|Name||
+MM_CONSTRAINTNAMEFORMAT_2|CONSTRAINTNAMEFORMAT|Name and Expression||
+MM_Toggle_Infer_Constr|CONSTRAINTINFER|Toggles Infer Constraints||
+ID_PEdit_Close|PEDIT|Polyline Edit, Close||
+ID_Pedit_Join|PEDIT|Polyline Edit, Join||
+ID_Pedit_Width|PEDIT|Polyline Edit, Width||
+ID_Pedit_Fit|PEDIT|Polyline Edit, Fit||
+ID_Pedit_Spline|PEDIT|Polyline Edit, Spline||
+ID_Pedit_Decurve|PEDIT|Polyline Edit, Decurve||
+ID_Pedit_Reverse|PEDIT|Polyline Edit, Reverse||
+ID_Pedit_Open|PEDIT|Polyline Edit, Open||
+ID_PointCloudAttach|POINTCLOUDATTACH|Attach Point Cloud||
+ID_PointCloudDensity|POINTCLOUDDENSITY|Point Cloud Density||
+ID_PointCloudAutoUpdate|POINTCLOUDAUTOUPDATE|Point Cloud Auto Update||
+ID_PointCloudRTDensity|POINTCLOUDRTDENSITY|Point Cloud Realtime Density||
+ID_PointCloud_Stylization_RGB|POINTCLOUDSTYLIZE|Point Cloud Color Map||
+ID_PointCloud_Stylization_Object|POINTCLOUDSTYLIZE|Point Cloud Color Map||
+ID_PointCloud_Stylization_Intensity|POINTCLOUDSTYLIZE|Point Cloud Color Map||
+ID_PointCloud_Stylization_Elevation|POINTCLOUDSTYLIZE|Point Cloud Color Map||
+ID_PointCloud_Stylization_Normal|POINTCLOUDSTYLIZE|Point Cloud Color Map||
+ID_PointCloud_Stylization_Classification|POINTCLOUDSTYLIZE|Point Cloud Color Map||
+ID_Crop_Rectangular|POINTCLOUDCROP|Point Cloud Crop Rectangular||
+ID_Crop_Polygonal|POINTCLOUDCROP|Point Cloud Crop Polygonal||
+ID_Crop_Circular|POINTCLOUDCROP|Point Cloud Crop Circular||
+ID_PointCloud_Uncrop|POINTCLOUDUNCROP|Point Cloud Uncrop||
+ID_PointCloud_Uncrop_Last|POINTCLOUDUNCROP|Point Cloud Uncrop||
+ID_PointCloud_Crop_Invert|POINTCLOUDUNCROP|Point Cloud Crop Invert||
+ID_PointCloud_Manager|POINTCLOUDMANAGER|PointCloud Manager||
+ID_PointCloud_Manager_Close|POINTCLOUDMANAGERCLOSE|PointCloud Manager Close||
+ID_PointCloud_Manager_Dash|-POINTCLOUDMANAGER|PointCloud Manager Dash||
+ID_PointCloud_Crop|POINTCLOUDCROP|PointCloud Crop||
+ID_PointCloud_UnCrop|POINTCLOUDUNCROP|PointCloud UnCrop||
+ID_PointCloud_Stylize|POINTCLOUDSTYLIZE|PointCloud Stylize||
+MM_1929|HATCHSETORIGIN|Set Origin||
+MM_1930|HATCHSETBOUNDARY|Set Boundary||
+MM_1931|HATCHGENERATEBOUNDARY|Generate Boundary||
+ID_IsolateObjects|ISOLATEOBJECTS|Isolate Objects||
+ID_HideObjects|HIDEOBJECTS|Hide Objects||
+ID_UnIsolateObjects|UNISOLATEOBJECTS|End Object Isolation||
+ID_SelSimilar|SELECTSIMILAR|Select Similar||
+ID_AddSelected|ADDSELECTED|Add Selected||
+ID_GroupEditAdd|GROUPEDIT|Add to Group||
+ID_GroupEditRemove|GROUPEDIT|Remove from Group||
+ID_GroupSelection|PICKSTYLE|Group Selection On/Off||
+ID_GroupBoundBox|GROUPDISPLAYMODE|Group Bound Box||
+ID_ArrayColumns|ARRAYEDIT|Array Columns||
+ID_DWGCVRT|DWGCONVERT|DWG Convert||
+ID_PathArrayMethodMeasure|ARRAYEDIT|Array Method Measure||
+ID_PLANGRID|PUSHTOFORMAOPEN|Push to Forma Data Management||
+ID_ACCOMMANDMACROS|COMMANDMACROS|Command Macros||
+ID_PARKER|ACTIVITYINSIGHTSOPEN|Activity Insights||
+ID_PARKER_STARTPAGE|ACTIVITYINSIGHTSSTARTPAGEOPEN|Activity Insights StartPage||
+ID_ASSISTANT|ASSISTANTOPEN|Autodesk Assistant||
+ID_ACTRACE|TRACEPALETTEOPEN|Traces||
+ID_AutoCAD360|ONLINEAUTOCAD360|AutoCAD 360||
+MM_1836|VIEWPROJ|Projected View||
+MM_1837|VIEWUPDATE|Update View||
+MM_1840|VIEWEDIT|Edit View||
+ID_PathArrayMethodDivide|ARRAYEDIT|Array Method Divide||
+MM_SECTIONVIEW|VIEWSECTION|Section View||
+MM_PROJECTEDVIEW|VIEWPROJ|Projected View||
+MM_DETAILVIEW|VIEWDETAIL|Detail View||
+MM_EDITVIEWSKETCH|VIEWSYMBOLSKETCH|Edit View Sketch||
+ID_SubObjectViewComponent|SUBOBJSELECTIONMODE|Drawing View Component||
+ID_ADCClose|ADCCLOSE|Closes Design Center||
+ID_AIDimPrec|AIDIMPREC|Dimension Precision||
+ID_AIObjectScaleAdd|AIOBJECTSCALEADD|Annotation Scale||
+ID_Arx|ARX|Arx||
+ID_AttExt|ATTEXT|Extract Attribute||
+ID_AutoPublish|AUTOPUBLISH|Publish Drawing||
+ID_BmpOut|BMPOUT|Save to BMP||
+ID_ClassicLayer|CLASSICLAYER|Layer Properties Manager||
+ID_ClassicXref|CLASSICXREF|XREF||
+ID_CommandlineHide|COMMANDLINEHIDE|Hide Command Line||
+ID_CuiUnload|CUIUNLOAD|Unload CUI||
+ID_Delay|DELAY|Delay||
+ID_Dim|DIM|Dim||
+ID_DimDisassociate|DIMDISASSOCIATE|Removes associativity||
+ID_DxfOut|DXFOUT|Dxfout||
+ID_Elev|ELEV|Elevation||
+ID_Fill|FILL|Fill||
+ID_Filter|FILTER|Filter||
+ID_LayerClose|LAYERCLOSE|Close Layer Properties Manager||
+ID_LayerStateSave|LAYERSTATESAVE|Save Layer State||
+ID_MaterialAssign|MATERIALASSIGN|Assign Material||
+ID_MenuUnload|MENUUNLOAD|Unload Menu||
+ID_Model|MODEL|Model||
+ID_MSlide|MSLIDE|MSlide||
+ID_Multiple|MULTIPLE|Multiple||
+ID_MVSetup|MVSETUP|MVSetup||
+ID_Netload|NETLOAD|Netload||
+ID_OLEOpen|OLEOPEN|Open OLE||
+ID_PlotStamp|PLOTSTAMP|Open OLE||
+ID_PNGOut|PNGOUT|Export as PNG||
+ID_PropertiesClose|PROPERTIESCLOSE|Close Properties Palette||
+ID_PSetupIn|PSETUPIN|Import setup||
+ID_PSpace|PSPACE|Paper Space||
+ID_QCClose|QCCLOSE|Close Quick Calculator||
+ID_Redefine|REDEFINE|Redefine||
+ID_RegenAuto|REGENAUTO|Regeneration||
+ID_RibbonClose|RIBBONCLOSE|Close Ribbon||
+ID_Tablet|TABLET|TABLET||
+ID_TableEdit|TABLEDIT|Edit Table||
+ID_Taskbar|TASKBAR|Taskbar||
+ID_ToolPalettesClose|TOOLPALETTESCLOSE|Close Tool Palettes||
+ID_Undefine|UNDEFINE|Undefine Command||
+ID_ViewRes|VIEWRES|Viewport Resolution||
+ID_VPLayer|VPLAYER|Viewport Layer||
+ID_VSCurrent|VSCURRENT|Current Visual Style||
+ID_VSlide|VSLIDE|Display Image Slide||
+ID_WMFOut|WMFOUT|Save as WMF||
+ID_Xplode|XPLODE|Xplode||
+ID_Menu_MenuLoad|MENULOAD|Load Menu||
+MM_201_7A2D1|SECTIONPLANE|section plane back||
+MM_201_E2F8C|SECTIONPLANE|section plane bottom||
+MM_201_F2FEC|SECTIONPLANE|section plane right||
+MM_201_7EA12|SECTIONPLANE|Section plane left||
+MM_201_64A93|SECTIONPLANE|section plane top||
+MM_201_4A578|SECTIONPLANE|section plane front||
+MM_201_3C399|SECTIONPLANE|section plane 2 points||
+ID_BlocksPalette|BlocksPalette|Blocks||
+ID_BlocksPaletteClose|BlocksPaletteClose|Close Blocks Palette||
+ID_CenterDisassociate|CENTERDISASSOCIATE|Center Disassociate||
+ID_CenterReset|CENTERRESET|Center Reset||
+ID_CenterReassociate|CENTERREASSOCIATE|Center Reassociate||
+ID_SYSVARMONITOR|SYSVARMONITOR|SYSVARMONITOR||
+ID_Osnap_GeoCenter|GCE|Snap, Geometric Center||
+ID_PrintStudio|3DPRINT|Publish, Print Studio||
+ID_RESET_EXTENSION_LENGTH|Reset|Reset Extension Length||
+ID_Detectpalette|DETECTPALETTE|DetectPalette||
+ID_CLASSICINSERT|CLASSICINSERT|Insert Block - Classic||
+ID_ACETXRFLST|XLIST|List Xref/Block Properties|Express Tools|Blocks
+ID_ACETTRMBLK|BTRIM|Trim to Nested Objects|Express Tools|Blocks
+ID_ACETEXTBLK|BEXTEND|Extend to Nested Objects|Express Tools|Blocks
+ID_ACETBURST|BURST|Explode Attributes to Text|Express Tools|Blocks
+ID_ACETSHPBLK|SHP2BLK|Convert Shape to Block|Express Tools|Modify
+ID_ACETATTOUT|ATTOUT|Export Attribute Information|Express Tools|Blocks
+ID_ACETATTIN|ATTIN|Import Attribute Information|Express Tools|Blocks
+ID_ACETBLOCKTOXREF|BLOCKTOXREF|Convert block to xref|Express Tools|Blocks
+ID_ACETBLOCKREPLACE|BLOCKREPLACE|Replace block with another block|Express Tools|Blocks
+ID_ACETRTEXT|RTEXT|Remote Text|Express Tools|Text
+ID_ACETTXTFIT|TEXTFIT|Text Fit|Express Tools|Text
+ID_ACETTXTMSK|TEXTMASK|Text Mask|Express Tools|Text
+ID_ACETTXTUMSK|TEXTUNMASK|Unmask Text|Express Tools|Text
+ID_ACETTXTEXP|TXTEXP|Explode Text|Express Tools|Text
+ID_ACETTXT2MT|TXT2MTXT|Convert Text to Mtext|Express Tools|Text
+ID_ACETARCTXT|ARCTEXT|Arc-Aligned Text|Express Tools|Text
+ID_ACETTJUST|TJUST|Justify Text|Express Tools|Text
+ID_ACETTORIEN|TORIENT|Rotate Text|Express Tools|Text
+ID_ACETTCIRCL|TCIRCLE|Enclose Text with Object|Express Tools|Text
+ID_ACETTCOUNT|TCOUNT|Automatic Text Numbering|Express Tools|Text
+ID_MNACETTCASE|TCASE|Change Text Case|Express Tools|Text
+ID_ACETASPACE|ALIGNSPACE|Align Space|Express Tools|Layout
+ID_ACETVPSYNC|VPSYNC|Synchronize Viewports|Express Tools|Layout
+ID_ACETVPSCAL|VPSCALE|List Viewport Scale|Express Tools|Layout
+ID_ACETLAYOUTMRG|LAYOUTMERGE|Merge Layout|Express Tools|Layout
+ID_ACETQLATCH|QLATTACH|Attach Leader to Annotation|Express Tools|Dimension
+ID_ACETQLDTCH|QLDETACHSET|Detach Leaders from Annotation|Express Tools|Dimension
+ID_ACETQLATAL|QLATTACHSET|Global Attach Leader to Annotation|Express Tools|Dimension
+ID_ACETDIMEX|DIMEX|Dimstyle Export...|Express Tools|Dimension
+ID_ACETDIMIM|DIMIM|Dimstyle Import...|Express Tools|Dimension
+ID_ACETDIMASSOC|DIMREASSOC|Reset Dim Text Value|Express Tools|Dimension
+ID_ACETGETSEL|GETSEL|Get Selection Set||
+ID_ACETFSTSEL|FS|Fast Select||
+ID_ACETMSTRCH|MSTRETCH|Multiple Object Stretch|Express Tools|Modify
+ID_ACETMOCORO|MOCORO|Move/Copy/Rotate|Express Tools|Modify
+ID_ACETCLIPIT|CLIPIT|Extended Clip|Express Tools|Modify
+ID_ACETCDORDER|CDORDER|DrawOrder by color||
+ID_ACETFLATTEN|FLATTEN|Flatten objects|Express Tools|Modify
+ID_ACETCOPYM|COPYM|Multiple Copy||
+ID_MNACETEXOFFSET|EXOFFSET|Extended Offset|Express Tools|Modify
+ID_ACETBREAKL|BREAKLINE|Break-line Symbol|Express Tools|Draw
+ID_ACETSHATCH|SUPERHATCH|Super Hatch...|Express Tools|Draw
+ID_ACETMOVEBAK|MOVEBAK|Move Backup Files||
+ID_ACETPLT2DW|PLT2DWG|Convert PLT to DWG||
+ID_ACETIMGEDT|IMAGEEDIT|Edit Image||
+ID_ACETREDIR|REDIR|Redefine Path||
+ID_ACETPROPULATE|PROPULATE|Update Drawing Property Data||
+ID_ACETSAVEALL|SAVEALL|Save All Drawings||
+ID_ACETCLOSEALL|CLOSEALL|Close All Drawings||
+ID_ACETQQUIT|QQUIT|Quick Exit||
+ID_ACETREVERT|REVERT|Revert to Original||
+ID_ACETSHWURL|SHOWURLS|Show URLs|Express Tools|Web
+ID_ACETCHGURL|CHURLS|Change URLs|Express Tools|Web
+ID_ACETREPURL|REPURLS|Find and Replace URLs|Express Tools|Web
+ID_ACETALIAS|ALIASEDIT|Command Alias Editor...|Express Tools|Tools
+ID_ACETSYSVAR|SYSVDLG|System Variable Editor...|Express Tools|Tools
+ID_ACETMKLTYP|MKLTYPE|Make Linetype|Express Tools|Tools
+ID_ACETMKSHAP|MKSHAPE|Make Shape|Express Tools|Tools
+ID_ACETRTUCS|RTUCS|Real-Time UCS||
+ID_ACETXDATA|XDATA|Attach Xdata|Express Tools|Tools
+ID_ACETXDLIST|XDLIST|List Object Xdata|Express Tools|Tools
+ID_MNACETEXPLAN|EXPLAN|Extended Plan|Express Tools|Tools
+ID_ACETEDITTIME|EDITTIME|Dwg Editing Time||
+ID_ACETTFRAME|TFRAMES|Toggle Frames||

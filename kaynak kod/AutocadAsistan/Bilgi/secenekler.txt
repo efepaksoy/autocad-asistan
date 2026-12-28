@@ -1,0 +1,174 @@
+; Seçenek | Türkçesi    (KOMUT>seçenek yalnızca o komutta)
+Close | başlangıca kapat
+Undo | son adımı geri al
+uNdo | son adımı geri al
+Exit | bitir
+eXit | bitir
+LINE>eXtend | uzat
+Arc | yay çizmeye geç
+Line | düz çizgiye dön
+Halfwidth | yarım kalınlık
+PLINE>Length | aynı yönde uzunluk ver
+PLINE>Width | kalınlık ver
+MTEXT>Width | kutu genişliği
+Width | genişlik
+3P | üç noktadan
+2P | çapın iki ucundan
+Ttr (tan tan radius) | iki nesneye teğet, yarıçaplı
+Ttr | iki nesneye teğet, yarıçaplı
+Diameter | çap gir
+Radius | yarıçap gir
+Center | merkezden
+CEnter | merkezden
+Angle | açı gir
+Direction | yön göster
+Second point | ikinci nokta
+CEnter | merkezden
+Chamfer | köşeler pahlı
+Fillet | köşeler yuvarlak
+Elevation | yükseklik (Z)
+Thickness | 3B kalınlık
+RECTANG>Width | çizgi kalınlığı
+Area | alan vererek
+Dimensions | en ve boyu ayrı gir
+RECTANG>Rotation | eğik çiz
+Rotation | döndür
+Edge | kenarından çiz
+Inscribed in circle | çemberin içinde
+Circumscribed about circle | çemberin dışında
+Copy | kopyasını bırak
+Reference | ölçüyü göstererek
+Displacement | X,Y farkı yaz
+COPY>mOde | tekli ya da çoklu mod
+TRIM>mOde | hızlı ya da standart mod
+EXTEND>mOde | hızlı ya da standart mod
+TRIM>Quick | hızlı (sınır seçmeden)
+TRIM>Standard | standart (önce sınır seçilir)
+EXTEND>Quick | hızlı (sınır seçmeden)
+EXTEND>Standard | standart (önce sınır seçilir)
+Multiple | art arda
+mUltiple | art arda
+Array | eşit aralıkla çoğalt
+Base point | tutma noktasını değiştir
+Basepoint | tutma noktasını değiştir
+cuTting edges | sınırı elle seç
+Boundary edges | sınırı elle seç
+Crossing | kesişen pencereyle seç
+Fence | çizgiyle seç
+Project | 3B izdüşüm
+eRase | nesneyi sil
+FILLET>Polyline | bütün köşelere uygula
+CHAMFER>Polyline | bütün köşelere uygula
+WIPEOUT>Polyline | kapalı polyline'ı maske yap
+WIPEOUT>Frames | maske çerçevesini göster / gizle
+Distance | mesafe
+Trim | kırpma ayarı
+mEthod | yöntem
+Method | yöntem
+Through | bir noktadan geçir
+OFFSET>Erase | aslını sil
+OFFSET>Layer | hangi katmanda oluşsun
+Current | geçerli katman
+Source | asıl katman
+First point | ilk noktayı yeniden göster
+DElta | belli miktar ekle
+Percent | yüzdeyle
+Total | toplam uzunluk ver
+DYnamic | fareyle çek
+Join | birleştir
+Edit vertex | köşeleri düzenle
+PEDIT>Fit | yumuşat
+MVIEW>Fit | kâğıdı kaplayan pencere
+VPORTS>Fit | kâğıdı kaplayan pencere
+TEXT>Fit | iki nokta arasına sığdır
+TEXT>Center | ortala
+SPLINE>Fit | noktalardan geçir
+Spline | eğriye çevir
+Decurve | düzleştir
+Ltype gen | çizgi tipini düzgün dağıt
+Reverse | yönünü çevir
+Yes | evet
+No | hayır
+Rectangular | dikdörtgen
+ARRAY>Rectangular | satır-sütun
+PAth | yol boyunca
+POlar | dairesel
+ASsociative | sonradan düzenlenebilir
+COUnt | sayı
+Spacing | aralık
+COLumns | sütunlar
+Rows | satırlar
+Levels | katlar
+Items | adet
+Fill angle | toplam açı
+Justify | hizalama
+Justification | hizalama
+Style | stil
+STyle | stil
+Scale | ölçek
+MLINE>Scale | duvar kalınlığı
+MLINE>Justification | üst, orta ya da alt hiza
+Height | yükseklik
+Line spacing | satır aralığı
+Columns | sütun
+Mtext | yazıyı elle yaz
+Text | yazıyı elle yaz
+Horizontal | yatay
+Vertical | düşey
+Hor | yatay
+Ver | düşey
+Ang | açılı
+Bisect | açıortay
+Offset | paralel
+Rotated | açılı
+Select | nesne seç
+Select object | nesne seç
+Select objects | nesne seçerek
+Continuous | zincir
+Continue | zincir
+Baseline | tabandan
+Settings | ayarlar
+seTtings | ayarlar
+Object | nesne seç
+Add area | alanları topla
+Subtract area | alan çıkar
+Quick | gezdirerek ölç
+ARea | alan
+Volume | hacim
+All | hepsi
+Extents | tamamını sığdır
+Window | pencereyle
+Previous | önceki
+Dynamic | dinamik
+World | ana koordinat sistemi
+View | ekrana göre
+NAmed | kayıtlı
+Face | yüze göre
+X | X ekseninde
+Y | Y ekseninde
+Z | Z ekseninde
+Lock | ölçeği kilitle
+ON | aç
+OFF | kapat
+Polygonal | çokgen
+Layer | katman
+leader Landing first | önce çizgi
+Content first | önce yazı
+Options | seçenekler
+Origin | başlangıç noktası
+ANnotative | ölçeğe uyan
+LAyer | katman
+Transparency | saydamlık
+Properties | özellikler
+draW boundary | sınırı çiz
+remove Boundaries | sınır çıkar
+Both sides | iki taraf da
+keep Both sides | iki taraf da kalsın
+Taper angle | eğim
+Path | yol boyunca
+UNDO>Auto | menü komutunu tek adım say
+UNDO>Control | geri alma ayarı
+UNDO>BEgin | grubu başlat
+UNDO>End | grubu bitir
+UNDO>Mark | buraya işaret koy
+UNDO>Back | son işarete kadar geri al

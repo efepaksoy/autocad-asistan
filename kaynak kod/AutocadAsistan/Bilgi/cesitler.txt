@@ -1,0 +1,166 @@
+; Makro kimliği | komut | başlık | açıklama
+ID_CircleRad | CIRCLE | Çember: merkez, yarıçap | Merkeze tıklayıp yarıçapı girerek çember çizer.
+ID_CircleDia | CIRCLE | Çember: merkez, çap | Merkeze tıklayıp çapı girerek çember çizer.
+ID_Circle2pt | CIRCLE | Çember: 2 nokta | Çapın iki ucunu göstererek çember çizer.
+ID_Circle3pt | CIRCLE | Çember: 3 nokta | Gösterdiğin üç noktadan geçen çemberi çizer.
+ID_CircleTTR | CIRCLE | Çember: teğet, teğet, yarıçap | İki nesneye teğet olan, yarıçapını senin verdiğin çemberi çizer.
+ID_CircleTTT | CIRCLE | Çember: üç teğet | Gösterdiğin üç nesneye birden teğet olan çemberi çizer.
+ID_Arc3point | ARC | Yay: 3 nokta | Başlangıç, ara ve bitiş noktasından geçen yayı çizer.
+ID_ArcStCeEn | ARC | Yay: başlangıç, merkez, bitiş | Sırayla başlangıcı, merkezi ve bitişi göstererek yay çizer.
+ID_ArcStCeAn | ARC | Yay: başlangıç, merkez, açı | Başlangıcı ve merkezi gösterip açıyı girerek yay çizer. 90° kapı açılışı için uygundur.
+ID_ArcStCeLe | ARC | Yay: başlangıç, merkez, kiriş boyu | Başlangıcı ve merkezi gösterip iki uç arasındaki düz mesafeyi girerek yay çizer.
+ID_ArcStEnAg | ARC | Yay: başlangıç, bitiş, açı | İki ucu gösterip yayın açısını girerek çizer.
+ID_ArcStEnDi | ARC | Yay: başlangıç, bitiş, yön | İki ucu gösterip başlangıçtaki teğet yönünü seçerek çizer.
+ID_ArcStEnRa | ARC | Yay: başlangıç, bitiş, yarıçap | İki ucu gösterip yarıçapı girerek çizer.
+ID_ArcCeStEn | ARC | Yay: merkez, başlangıç, bitiş | Önce merkezi, sonra başlangıcı ve bitişi göstererek çizer.
+ID_ArcCeStAn | ARC | Yay: merkez, başlangıç, açı | Önce merkezi, sonra başlangıcı gösterip açıyı girerek çizer.
+ID_ArcCeStLe | ARC | Yay: merkez, başlangıç, kiriş boyu | Önce merkezi, sonra başlangıcı gösterip iki uç arasındaki düz mesafeyi girerek çizer.
+ID_ArcContin | ARC | Yay: devam et | Son çizdiğin çizginin ya da yayın ucundan, ona teğet yeni bir yay çizer.
+ID_EllipseCe | ELLIPSE | Elips: merkezden | Merkezi, sonra iki yarı ekseni vererek elips çizer.
+ID_EllipseAx | ELLIPSE | Elips: eksen uçları | Bir eksenin iki ucunu, sonra diğer eksenin yarısını vererek çizer.
+ID_EllipseAr | ELLIPSE | Elips yayı | Elipsin yalnızca bir bölümünü çizer.
+ID_SURF_SPLINE_KNOT | SPLINE | Eğri: noktalardan geçen | Tıkladığın noktaların tam üzerinden geçen yumuşak eğri çizer.
+ID_SURF_SPLINECV | SPLINE | Eğri: denetim noktalı | Eğriyi, noktalara doğru çekerek çizer; eğri noktalardan geçmez.
+ID_Revcloud_Rectangle | REVCLOUD | Revizyon bulutu: dikdörtgen | İki köşe göstererek dikdörtgen biçiminde revizyon bulutu çizer.
+ID_Revcloud_Polygon | REVCLOUD | Revizyon bulutu: çokgen | Köşeleri tek tek göstererek revizyon bulutu çizer.
+ID_Revcloud | REVCLOUD | Revizyon bulutu: serbest | Fareyi gezdirerek serbest biçimli revizyon bulutu çizer.
+ID_DrawordeF | DRAWORDER | En öne getir | Seçili nesneyi bütün nesnelerin önüne getirir.
+ID_DrawordeB | DRAWORDER | En arkaya gönder | Seçili nesneyi bütün nesnelerin arkasına gönderir. Tarama ve altlık için kullanışlıdır.
+ID_DrawordeA | DRAWORDER | Bir nesnenin önüne al | Seçili nesneyi, göstereceğin nesnenin önüne getirir.
+ID_DrawordeU | DRAWORDER | Bir nesnenin arkasına al | Seçili nesneyi, göstereceğin nesnenin arkasına gönderir.
+ID_TextOnly | TEXTTOFRONT | Yazıları öne al | Çizimdeki bütün yazıları diğer nesnelerin önüne getirir.
+ID_DimsOnly | TEXTTOFRONT | Ölçüleri öne al | Bütün ölçüleri diğer nesnelerin önüne getirir.
+ID_LeaderOnly | TEXTTOFRONT | Ok açıklamalarını öne al | Bütün oklu açıklamaları diğer nesnelerin önüne getirir.
+ID_TxtAllAnno | TEXTTOFRONT | Bütün açıklamaları öne al | Yazı, ölçü ve oklu açıklamaların hepsini öne getirir.
+ID_Mleader_Add | MLEADEREDIT | Açıklamaya ok ekle | Var olan oklu açıklamaya bir ok daha ekler; aynı notla birden çok yeri gösterirsin.
+ID_Mleader_Remove | MLEADEREDIT | Açıklamadan ok çıkar | Oklu açıklamadaki oklardan birini kaldırır.
+ID_QuickMeasure | MEASUREGEOM | Hızlı ölç | İmleci gezdirdikçe yakındaki nesnelerin ölçü, mesafe ve açılarını gösterir. Kapalı alana tıklarsan alanını yazar.
+ID_Dist | MEASUREGEOM | Mesafe ölç | İki nokta arasındaki mesafeyi ölçer.
+ID_Radius | MEASUREGEOM | Yarıçap ölç | Çember ya da yayın yarıçapını ve çapını gösterir.
+ID_Angle | MEASUREGEOM | Açı ölç | İki çizgi arasındaki açıyı gösterir.
+ID_Area | MEASUREGEOM | Alan ölç | Köşelerini gösterdiğin bölgenin ya da nesnenin alanını ve çevresini hesaplar.
+ID_Volume | MEASUREGEOM | Hacim ölç | 3B katının ya da taban ve yüksekliğini verdiğin bölgenin hacmini hesaplar.
+ID_WriteDataLinks | DATALINKUPDATE | Değişikliği Excel'e yaz | Çizimdeki bağlı tabloda yaptığın değişiklikleri Excel dosyasına aktarır.
+ID_GeoLocation_Map | GEOGRAPHICLOCATION | Konumu haritadan seç (Esri) | Çizimin dünyadaki yerini Esri haritasından seçersin.
+ID_GeoLocation_Bing_Map | GEOGRAPHICLOCATION | Konumu haritadan seç (Bing) | Çizimin dünyadaki yerini Bing haritasından seçersin.
+ID_GeoLocation_File | GEOGRAPHICLOCATION | Konumu dosyadan al | Çizimin dünyadaki yerini KML ya da KMZ dosyasından alır.
+ID_DimteditA | DIMTEDIT | Ölçü yazısını döndür | Ölçü yazısını verdiğin açıya çevirir.
+ID_DimteditL | DIMTEDIT | Ölçü yazısını sola al | Ölçü yazısını ölçü çizgisinin soluna kaydırır.
+ID_DimteditC | DIMTEDIT | Ölçü yazısını ortala | Ölçü yazısını ölçü çizgisinin ortasına alır.
+ID_DimteditR | DIMTEDIT | Ölçü yazısını sağa al | Ölçü yazısını ölçü çizgisinin sağına kaydırır.
+MM_1900 | OBJECTSCALE | Geçerli ölçeği ekle | Seçtiğin annotative yazı ve ölçülere şu anki açıklama ölçeğini ekler; o ölçekte de görünürler.
+MM_1901 | OBJECTSCALE | Geçerli ölçeği çıkar | Seçtiğin annotative yazı ve ölçülerden şu anki açıklama ölçeğini kaldırır.
+MM_1735 | OBJECTSCALE | Ölçek ekle / çıkar | Annotative nesnenin hangi ölçeklerde görüneceğini listeden seçersin.
+MM_GeomConstraint_Coincident | GEOMCONSTRAINT | Kısıt: çakışık | İki noktayı birbirine yapıştırır; biri taşınınca diğeri de gider.
+MM_GeomConstraint_Colinear | GEOMCONSTRAINT | Kısıt: aynı doğru üzerinde | İki çizgiyi aynı doğru üzerinde tutar.
+MM_GeomConstraint_Concentric | GEOMCONSTRAINT | Kısıt: eş merkezli | İki çember ya da yayın merkezini aynı yerde tutar.
+MM_GeomConstraint_Fix | GEOMCONSTRAINT | Kısıt: sabitle | Noktayı ya da eğriyi olduğu yere sabitler.
+MM_GeomConstraint_Parallel | GEOMCONSTRAINT | Kısıt: paralel | İki çizgiyi sürekli paralel tutar.
+MM_GeomConstraint_Perpendicular | GEOMCONSTRAINT | Kısıt: dik | İki çizgiyi sürekli birbirine dik tutar.
+MM_GeomConstraint_Horizontal | GEOMCONSTRAINT | Kısıt: yatay | Çizgiyi sürekli yatay tutar.
+MM_GeomConstraint_Vertical | GEOMCONSTRAINT | Kısıt: düşey | Çizgiyi sürekli düşey tutar.
+MM_GeomConstraint_Tangent | GEOMCONSTRAINT | Kısıt: teğet | İki eğriyi birbirine teğet tutar.
+MM_Geomconstraint_smooth | GEOMCONSTRAINT | Kısıt: yumuşak geçiş | Spline eğrisini diğer eğriyle kesintisiz birleştirir.
+MM_GeomConstraint_Symmetric | GEOMCONSTRAINT | Kısıt: simetrik | İki nesneyi bir çizgiye göre simetrik tutar.
+MM_GeomConstraint_Equal | GEOMCONSTRAINT | Kısıt: eşit | Çizgilerin boyunu ya da çemberlerin yarıçapını eşit tutar.
+MM_SelectObject | CONSTRAINTBAR | Kısıtları göster / gizle | Seçtiğin nesnelerin kısıt simgelerini gösterir ya da gizler.
+MM_Show_All | CONSTRAINTBAR | Bütün kısıtları göster | Çizimdeki bütün geometrik kısıt simgelerini gösterir.
+MM_Hide_All | CONSTRAINTBAR | Bütün kısıtları gizle | Geometrik kısıt simgelerini gizler; kısıtlar çalışmaya devam eder.
+MMU_0031 | DIMCONSTRAINT | Ölçüsel kısıt: doğrusal | İki nokta arasındaki yatay ya da düşey mesafeyi bir değere bağlar.
+MM_DimConstraint_Horizontal | DIMCONSTRAINT | Ölçüsel kısıt: yatay | Yatay mesafeyi bir değere bağlar.
+MM_DimConstraint_Vertical | DIMCONSTRAINT | Ölçüsel kısıt: düşey | Düşey mesafeyi bir değere bağlar.
+MM_DimConstraint_Aligned | DIMCONSTRAINT | Ölçüsel kısıt: eğik | İki nokta arasındaki gerçek mesafeyi bir değere bağlar.
+MM_DimConstraint_Radius | DIMCONSTRAINT | Ölçüsel kısıt: yarıçap | Çemberin yarıçapını bir değere bağlar.
+MM_DimConstraint_Diameter | DIMCONSTRAINT | Ölçüsel kısıt: çap | Çemberin çapını bir değere bağlar.
+MM_DimConstraint_Angular | DIMCONSTRAINT | Ölçüsel kısıt: açı | İki çizgi arasındaki açıyı bir değere bağlar.
+ID_DimensionalConstraintConvert | DIMCONSTRAINT | Ölçüyü kısıta çevir | Var olan bir ölçüyü, şekli yöneten ölçüsel kısıta dönüştürür.
+MM_Show_All_Dyn_Constr | DCDISPLAY | Bütün ölçüsel kısıtları göster | Çizimdeki bütün ölçüsel kısıtları gösterir.
+MM_Hide_All_Dyn_Constr | DCDISPLAY | Bütün ölçüsel kısıtları gizle | Ölçüsel kısıtları gizler; çalışmaya devam ederler.
+ID_Shell | SOLIDEDIT | Katının içini boşalt | Katıyı, verdiğin kalınlıkta duvarları olan içi boş bir kabuğa çevirir.
+ID_Separate | SOLIDEDIT | Ayrık parçaları ayır | Tek nesne sayılan ama birbirine değmeyen hacimleri ayrı katılara böler.
+ID_BodyCln | SOLIDEDIT | Katıyı temizle | Katıdaki gereksiz kenar ve köşeleri siler.
+ID_BodyChk | SOLIDEDIT | Katıyı denetle | Katının geçerli olup olmadığını kontrol eder.
+ID_EdgeCopy | SOLIDEDIT | Kenarı kopyala | Katının seçtiğin kenarlarından çizgi oluşturur.
+ID_EdgeColor | SOLIDEDIT | Kenar rengini değiştir | Katının seçtiğin kenarlarının rengini değiştirir.
+ID_FaceExtru | SOLIDEDIT | Yüzü uzat | Katının düz yüzünü verdiğin mesafe kadar uzatır.
+ID_FaceTaper | SOLIDEDIT | Yüzü eğ | Katının yüzüne eğim verir.
+ID_FaceMove | SOLIDEDIT | Yüzü taşı | Katının yüzünü ya da içindeki deliği başka yere taşır.
+ID_FaceCopy | SOLIDEDIT | Yüzü kopyala | Katının yüzünden bölge ya da yüzey kopyası çıkarır.
+ID_FaceOffse | SOLIDEDIT | Yüzü ötele | Katının yüzlerini eşit mesafede içeri ya da dışarı alır.
+ID_FaceRotat | SOLIDEDIT | Yüzü döndür | Katının yüzünü bir eksen etrafında döndürür.
+ID_FaceDel | SOLIDEDIT | Yüzü sil | Katıdaki yüzü, yuvarlatmayı ya da pahı kaldırır.
+ID_FaceColor | SOLIDEDIT | Yüz rengini değiştir | Katının seçtiğin yüzlerinin rengini değiştirir.
+ID_SURF_PROJECTGEOMETRY_UCS | PROJECTGEOMETRY | Yüzeye izdüşür: Z yönünde | Çizgiyi, geçerli koordinat sisteminin Z ekseni yönünde yüzeye yansıtır.
+ID_SURF_PROJECTGEOMETR_VIEW | PROJECTGEOMETRY | Yüzeye izdüşür: bakış yönünde | Çizgiyi, ekrandan baktığın yönde yüzeye yansıtır.
+ID_SURF_PROJECTGEOMETR_VECTOR | PROJECTGEOMETRY | Yüzeye izdüşür: iki nokta yönünde | Çizgiyi, iki noktayla gösterdiğin yönde yüzeye yansıtır.
+ID_UcsWorld | UCS | Dünya koordinatına dön | Koordinat sistemini AutoCAD'in ilk açıldığı haline getirir.
+ID_UcsXAxRot | UCS | X ekseni etrafında çevir | Koordinat sistemini X ekseni etrafında döndürür; düşey yüzeyde çizmek için kullanılır.
+ID_UcsYAxRot | UCS | Y ekseni etrafında çevir | Koordinat sistemini Y ekseni etrafında döndürür.
+ID_UcsZAxRot | UCS | Z ekseni etrafında çevir | Koordinat sistemini planda döndürür; eğik binalarda işe yarar.
+ID_Ucs3point | UCS | 3 noktayla koordinat sistemi | Başlangıcı, X yönünü ve Y yönünü göstererek koordinat sistemi kurar.
+ID_UcsPrevio | UCS | Önceki koordinat sistemi | Bir önceki koordinat sistemine döner.
+ID_UcsView | UCS | Ekrana paralel koordinat sistemi | Koordinat sistemini ekrana paralel yapar.
+ID_UcsFace | UCS | Yüze göre koordinat sistemi | Koordinat sistemini 3B katının seçtiğin yüzüne oturtur.
+ID_UcsObject | UCS | Nesneye göre koordinat sistemi | Koordinat sistemini seçtiğin nesneye hizalar.
+ID_UcsOrigin | UCS | Başlangıç noktasını taşı | Koordinat sisteminin yönünü değiştirmeden sıfır noktasını taşır; kot verirken kullanılır.
+ID_UcsZAxVec | UCS | Z yönünü seç | Koordinat sistemini, Z ekseninin yönünü göstererek kurar.
+MM_1724 | VISUALSTYLES | Görsel stil yöneticisi | 3B modelin tel kafes, gerçekçi gibi görünüm ayarlarını düzenler.
+MM_0424 | VPORTS | Tek pencere | Bölünmüş çizim ekranını tek pencereye döndürür.
+MM_0428 | VPORTS | İki pencere, yan yana | Çizim ekranını yan yana iki pencereye böler.
+MM_0432 | VPORTS | İki pencere, alt alta | Çizim ekranını alt alta iki pencereye böler.
+MM_0429 | VPORTS | Üç pencere, büyük sağda | Ekranı üçe böler; büyük pencere sağda olur.
+MM_0430 | VPORTS | Üç pencere, büyük solda | Ekranı üçe böler; büyük pencere solda olur.
+MM_0433 | VPORTS | Üç pencere, büyük üstte | Ekranı üçe böler; büyük pencere üstte olur.
+MM_0434 | VPORTS | Üç pencere, büyük altta | Ekranı üçe böler; büyük pencere altta olur.
+MM_0425 | VPORTS | Üç pencere, yan yana | Ekranı yan yana üç eşit pencereye böler.
+MM_0426 | VPORTS | Üç pencere, alt alta | Ekranı alt alta üç eşit pencereye böler.
+MM_0427 | VPORTS | Dört eşit pencere | Ekranı dört eşit pencereye böler.
+MM_0435 | VPORTS | Dört pencere, büyük sağda | Ekranı dörde böler; büyük pencere sağda olur.
+MM_0431 | VPORTS | Dört pencere, büyük solda | Ekranı dörde böler; büyük pencere solda olur.
+MM_190_068EF | VPORTS | Tek / çok pencere arasında geç | Bölünmüş ekranla tek pencere arasında geçiş yapar.
+ID_Single_Vport | VPORTS | Tek pencere | Bölünmüş çizim ekranını tek pencereye döndürür.
+ID_Multiple_Vports | VPORTS | Çok pencere | Çizim ekranını birden çok pencereye böler.
+ID_ZoomExten | ZOOM | Tamamını göster | Çizimdeki bütün nesneleri ekrana sığdırır. Çizimi ekranda kaybettiysen ilk deneyeceğin düğme budur.
+ID_ZoomWindo | ZOOM | Pencereyle yaklaş | İki köşesini gösterdiğin bölgeye yaklaşır.
+ID_ZoomPrevi | ZOOM | Önceki görünüş | Bir önceki yakınlığa döner.
+ID_ZoomRealt | ZOOM | Sürükleyerek yaklaş | Fareyi yukarı sürükleyince yaklaşır, aşağı sürükleyince uzaklaşır. Esc ile çık.
+ID_ZoomAll | ZOOM | Hepsi | Çizim sınırlarını ve bütün nesneleri ekrana sığdırır.
+ID_ZoomDynam | ZOOM | Dinamik yaklaş | Bir çerçeveyi gezdirip boyutlandırarak bakılacak yeri seçersin.
+ID_ZoomScale | ZOOM | Çarpanla yaklaş | Verdiğin çarpana göre yaklaşır ya da uzaklaşır.
+ID_ZoomCente | ZOOM | Merkeze göre yaklaş | Gösterdiğin noktayı ortaya alıp yaklaşır.
+ID_ZoomObjec | ZOOM | Nesneye yaklaş | Seçtiğin nesneleri ekranı kaplayacak kadar büyütür.
+ID_ZoomIn | ZOOM | Yakınlaştır | Görüntüyü iki kat yakınlaştırır.
+ID_ZoomOut | ZOOM | Uzaklaştır | Görüntüyü yarı yarıya uzaklaştırır.
+ID_OptionsDisplayTab | OPTIONS | Görünüm ayarları | Arka plan rengi ve imleç boyutunun da bulunduğu ayar sekmesini açar.
+ID_PlotOptionsDialog | OPTIONS | Baskı ayarları | Yazdırma ve yayınlama ayar sekmesini açar.
+ID_EditPGP | AI_EDITCUSTFILE | Komut kısayollarını düzenle | Komut kısaltmalarının (L, TR gibi) yazılı olduğu acad.pgp dosyasını açar.
+MM_EditAutoCorrectList | AI_EDITCUSTFILE | Otomatik düzeltme listesi | Yanlış yazılan komutların hangi komuta çevrileceğini tutan listeyi açar.
+MM_EditSynmonymList | AI_EDITCUSTFILE | Eş anlamlı komut listesi | Başka bir kelimeyle komut çağırmanı sağlayan listeyi açar.
+ID_PLUSPurge | PURGE | Silinemeyenleri bul | Hangi öğelerin neden silinemediğini gösterir.
+ID_Publish_Options | EXPORTSETTINGS | Dışa aktarma seçenekleri | DWF ve PDF çıktısının ayarlarını açar.
+ID_Publish_PDF_Options | EXPORTSETTINGS | PDF seçenekleri | PDF çıktısının çözünürlük ve katman ayarlarını açar.
+ID_Publish_Preview | EXPORTSETTINGS | Çıktı önizleme | Dışa aktarılacak PDF ya da DWF'nin nasıl görüneceğini gösterir.
+ID_NewLayout | LAYOUT | Yeni pafta sayfası | Boş bir Layout sayfası ekler.
+ID_TmplLayou | LAYOUT | Şablondan pafta | Başka bir çizim ya da şablondaki hazır pafta düzenini getirir.
+ID_VPORTS | -VPORTS | Dikdörtgen pafta penceresi | İki köşe göstererek paftaya, çizimin göründüğü bir pencere ekler.
+ID_VportsRes | -VPORTS | Çokgen pafta penceresi | Köşelerini tek tek göstererek dikdörtgen olmayan pencere ekler.
+ID_VportsDel | -VPORTS | Nesneden pafta penceresi | Çizdiğin kapalı şekli (örneğin çember) pafta penceresine çevirir.
+MM_190_61B6E | -VPORTS | Pencere ölçeğini kilitle | Pafta penceresinin ölçeğini kilitler; içinde yakınlaşınca ölçek bozulmaz.
+MM_190_05DBE | -VPORTS | Pencere kilidini aç | Pafta penceresinin ölçek kilidini kaldırır.
+ID_BigFullNavigationWheel | NAVSWHEEL | Tam gezinme çarkı | Bütün gezinme araçlarını büyük bir çarkta toplar.
+ID_2DNavigationWheel | NAVSWHEEL | 2B gezinme çarkı | Kaydırma, yakınlaştırma ve geri sarmayı imlecin yanına getirir.
+ID_RefSave | REFCLOSE | Referans değişikliklerini kaydet | Yerinde düzenlemeyi bitirir ve değişiklikleri referans dosyasına kaydeder.
+ID_RefDscrd | REFCLOSE | Referans değişikliklerinden vazgeç | Yerinde düzenlemeyi kaydetmeden bitirir.
+ID_CellMergeAll | EDITTABLECELL | Hücreleri birleştir | Seçtiğin tablo hücrelerini tek hücre yapar.
+ID_CellMergeByRow | EDITTABLECELL | Satır satır birleştir | Seçtiğin hücreleri her satırda ayrı ayrı birleştirir.
+ID_CellMergeByColumn | EDITTABLECELL | Sütun sütun birleştir | Seçtiğin hücreleri her sütunda ayrı ayrı birleştirir.
+MM_1928 | HATCH | Taramayı bitir | Taramayı onaylayıp Hatch Creation sekmesini kapatır.
+ID_HideAllActions | BACTIONBAR | Eylem simgelerini gizle | Blok düzenleyicide bütün eylem simgelerini gizler.
+MM_1932 | HATCHEDIT | Tarama düzenlemeyi bitir | Tarama düzenlemesini bitirip sekmeyi kapatır.
+ID_TestBlockClose | BTESTBLOCK | Deneme penceresini kapat | Blok deneme penceresini kapatıp blok düzenleyiciye döner.
+ID_CloseArrayEditor | ARRAYEDIT | Diziyi bitir | Dizi ayarlarını onaylayıp sekmeyi kapatır.
+ID_ASSOCARRAY_CREATION_POLAR_BASEPOINT | ARRAYPOLAR | Dizinin taban noktası | Dizideki nesnelerin hangi noktasından yerleştirileceğini değiştirir.
+ID_ASSOCARRAY_CREATION_PATH_BASEPOINT | ARRAYPATH | Dizinin taban noktası | Dizideki nesnelerin hangi noktasından yola oturacağını değiştirir.
+ID_ASSOCARRAY_CREATION_RECT_BASEPOINT | ARRAYRECT | Dizinin taban noktası | Dizideki nesnelerin hangi noktasından yerleştirileceğini değiştirir.
+ID_ASSOCARRAY_CREATION_PATH_TANGENT | ARRAYPATH | Yola göre yön | Nesnelerin yola göre hangi yöne bakacağını iki nokta göstererek belirler.
+

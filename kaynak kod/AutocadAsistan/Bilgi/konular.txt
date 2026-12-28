@@ -1,0 +1,374 @@
+; # Başlık | grup
+; d: kısa yanıt  s: adım  i: ipucu  k: anahtar kökler  q: örnek sorular  r: ilgili komutlar
+
+# AutoCAD'e nereden başlamalıyım? | Başlangıç
+d: Önce ekranda gezinmeyi, sonra çizgi çizip düzeltmeyi, en son ölçü ve çıktıyı öğren. Üstteki Dersler sekmesi bu sırayla ilerler.
+s: Yeni çizim aç: Ctrl+N, acadiso.dwt.
+s: Şu 10 komut işin büyük bölümünü çözer: L, PL, REC, C, O, TR, M, CO, H, DLI.
+s: F3 (nesne yakalama) hep açık, F8 (dik mod) duvar ve aks çizerken açık olsun.
+s: Dersler sekmesindeki "İlk adımlar" dersini yap.
+k: başla, öğren, yeni başlayan, hiç bilmiyorum, sıfırdan, nereden
+q: nereden başlamalıyım | autocad i sıfırdan öğrenmek istiyorum | hiç bilmiyorum ne yapmalıyım | ilk ne öğrenmeliyim
+r: LINE, TRIM, OFFSET, DIM
+
+# En çok kullanılan kısayollar | Başlangıç
+d: Kısayolu yazıp Enter'a (ya da boşluk tuşuna) basman yeterli.
+s: Çizim: L çizgi, PL birleşik çizgi, REC dikdörtgen, C çember, A yay, H tarama.
+s: Değiştirme: M taşı, CO kopyala, RO döndür, SC ölçekle, MI aynala, O ötele, TR kırp, EX uzat, F köşe, X patlat, E sil.
+s: Yazı ve ölçü: T yazı, DLI düz ölçü, DAL eğik ölçü, DCO zincir ölçü, D ölçü ayarı.
+s: Diğer: LA katman, B blok, I blok ekle, MA özellik kopyala, DI mesafe, AA alan.
+s: Tuşlar: F3 yakalama, F7 ızgara, F8 dik mod, F12 dinamik giriş, Ctrl+1 özellikler, Ctrl+Z geri al.
+k: kısayol, kısayollar, kısaltma, tuş, shortcut
+q: kısayollar neler | en çok kullanılan komutlar | autocad kısayolları listesi | temel komutlar
+
+# Belirli uzunlukta çizmek | Çizim
+d: Yönü fareyle göster, uzunluğu klavyeden yaz ve Enter'a bas.
+s: L yazıp Enter'a bas, ilk noktaya tıkla.
+s: Yatay ya da düşey gidecekse F8'i aç.
+s: Fareyi gideceğin yöne götür, 500 yazıp Enter'a bas.
+s: Açılı çizmek için uzunluktan sonra Tab'a bas ve açıyı yaz.
+k: ölçülü çiz, uzunluk vererek, tam ölçü, belirli uzunluk, kaç cm çiz
+q: ölçülü çizgi nasıl çizilir | uzunluk vererek çizmek | çizgiye uzunluk yazmak | tam 5 metre çizmek | 250 cm uzunluğunda çizgi çizmek
+r: LINE, RECTANG, LENGTHEN
+
+# Koordinatla çizmek (@ işareti) | Çizim
+d: @x,y son noktadan itibaren ne kadar gidileceğini, @uzunluk<açı ise belli açıda gidişi anlatır.
+s: @300,0 : 300 birim sağa.
+s: @0,250 : 250 birim yukarı.
+s: @500<30 : 30° yönünde 500 birim.
+s: Mutlak koordinat için başına # koy: #0,0.
+i: Dinamik giriş (F12) açıkken ikinci noktada @ yazmana gerek yoktur.
+k: koordinat gir, et işareti, @, bağıl koordinat, mutlak
+q: koordinat girerek çizmek | @ işareti ne işe yarar | belirli açı ve uzunlukta çizmek
+r: LINE, ID, UCS
+
+# Bir noktadan belli uzaklıkta başlamak | Çizim
+d: Komut nokta istediğinde FROM yaz; bir noktayı referans alıp ondan uzaklık verirsin.
+s: Örneğin L yazıp Enter'a bas.
+s: FROM yazıp Enter'a bas, referans noktaya (köşeye) tıkla.
+s: Uzaklığı @90,0 gibi yazıp Enter'a bas; çizgi oradan başlar.
+k: from, köşeden uzaklıkta, referans nokta, başlangıç uzaklık
+q: köşeden 90 cm uzakta başlamak | bir noktadan belli mesafede çizmeye başlamak | kapıyı duvardan 20 cm uzağa koymak
+r: LINE, OFFSET, INSERT
+
+# İki noktanın tam ortasını bulmak | Çizim
+d: Komut nokta istediğinde M2P yaz ve iki noktaya tıkla; AutoCAD ortasını kullanır.
+s: Komutu başlat (örneğin C).
+s: M2P yazıp Enter'a bas.
+s: İki noktaya sırayla tıkla.
+k: iki nokta ortası, tam ortası, ortala, m2p, merkez bul, orta nokta
+q: iki noktanın ortasını bulmak | odanın tam ortasına koymak | ortalamak istiyorum | dikdörtgenin merkezini bulmak
+r: CIRCLE, LINE, MOVE
+
+# Aks sistemi çizmek | İnşaat
+d: İlk aksları çiz, diğerlerini açıklık kadar ötele, sonra balon ve ölçü ekle.
+s: LA ile AKS katmanı aç, çizgi tipini CENTER yap ve katmanı geçerli yap.
+s: CENTER listede yoksa Load de, CENTER'ı seçip OK de, sonra listeden seç.
+s: F8 açıkken bir yatay ve bir düşey aks çiz (L).
+s: O yazıp açıklığı gir (örneğin 500), aksı sırayla ötele.
+s: Aks uçlarına çember (C) ve içine harf (DT, J, MC) koy.
+s: Aks aralarını DLI ve ardından DCO ile ölçülendir.
+i: Aks çizgisi düz görünüyorsa LTS değerini büyüt.
+k: aks, aks sistemi, aks çiz, aks balonu, açıklık
+q: aks nasıl çizilir | aks sistemi kurmak istiyorum | aks çizgilerini çizmek | kolon aksları çizmek
+r: OFFSET, LAYER, DIMCONTINUE, LTSCALE
+
+# Kolon yerleştirmek | İnşaat
+d: Bir kolon çiz, tara, blok yap; sonra aks kesişimlerine kopyala.
+s: LA ile KOLON katmanını aç ve geçerli yap.
+s: REC ile kolonu çiz: ilk köşeye tıkla, 30,60 yaz.
+s: H ile içini SOLID ya da AR-CONC tara.
+s: B ile blok yap; taban noktası olarak kolonun merkezini (M2P) göster.
+s: CO ile aks kesişimlerine kopyala.
+i: TBDY 2018'e göre dikdörtgen kolonun küçük kenarı en az 30 cm olmalıdır.
+k: kolon, kolon yerleştir, kolon çiz, taşıyıcı
+q: kolon nasıl çizilir | kolonları akslara yerleştirmek | kolon yerleşim planı
+r: RECTANG, HATCH, BLOCK, COPY
+
+# Kiriş kesiti ve donatı çizmek | İnşaat
+d: Dış çerçeveyi çiz, paspayı kadar içeri ötele, etriye köşelerini yuvarlat, donatıyı dolu daire olarak koy.
+s: REC ile kesiti çiz (cm): 25,50.
+s: O ile paspayı kadar (örneğin 3) içeri ötele; bu etriyedir.
+s: F ile R değerini 2 yapıp P (Polyline) seçerek etriye köşelerini yuvarlat.
+s: DO ile iç çap 0, dış çap 1.6 vererek Ø16 donatıları köşelere koy.
+s: MLD ile donatı açıklaması yaz: 4%%c16.
+k: kiriş, kiriş kesiti, donatı, etriye, paspayı, kesit çiz, betonarme
+q: kiriş kesiti nasıl çizilir | donatı nasıl çizilir | etriye çizmek | betonarme kesit çizmek | kolon kesiti donatı
+r: RECTANG, OFFSET, FILLET, DONUT, MLEADER
+
+# Duvar çizmek ve kapı boşluğu açmak | İnşaat
+d: Duvarı tek çizgiyle çizip duvar kalınlığı kadar ötele, kapı yerini kırp.
+s: L ya da PL ile duvarın dış çizgisini çiz.
+s: O ile duvar kalınlığı kadar (örneğin 20) içeri ötele.
+s: Kapının iki kenarına duvarı kesen kısa çizgiler çiz (aralık 90).
+s: TR ile bu iki çizgi arasında kalan duvar parçalarını sil.
+s: Kapı kanadını L ile, açılışını A ile çiz.
+k: duvar, kapı, pencere, kapı boşluğu, duvar çiz
+q: duvar ve kapı nasıl çizilir | duvarda kapı boşluğu açmak | pencere boşluğu açmak | ev planı çizmek
+r: OFFSET, TRIM, ARC, MLINE
+
+# Merdiven çizmek | İnşaat
+d: Bir basamağı çiz, basamak genişliği kadar dizerek çoğalt.
+s: L ile ilk basamak çizgisini çiz.
+s: O ile 28 (basamak genişliği) öteleyerek ya da AR ile diziyle çoğalt.
+s: Kesitte yükseklik için @28,0 ve @0,17 değerlerini sırayla kullanarak PL ile bir basamak çiz, CO ile uçtan uca kopyala.
+s: Çıkış yönünü MLD ya da PL ile okla göster.
+k: merdiven, basamak, rıht
+q: merdiven nasıl çizilir | basamak çizmek istiyorum
+r: OFFSET, ARRAYRECT, PLINE, COPY
+
+# Toplam uzunluk ve alan metrajı | İnşaat
+d: Kapalı alanlar için AA (A seçeneğiyle toplar), aynı türdeki çok sayıda nesne için DATAEXTRACTION kullan.
+s: Alan toplamak için AA, Enter, A, Enter, O, Enter; sonra kapalı nesnelere sırayla tıkla. Toplam komut satırında yazar.
+s: Uzunluk toplamak için çizgileri J ile tek polyline yap, seçip Ctrl+1'den Length değerine bak.
+s: Çok sayıda nesne için DATAEXTRACTION sihirbazı uzunluk ve alanları Excel'e yazar.
+s: Adet için COUNT kullan.
+k: metraj, toplam, toplam uzunluk, toplam alan, keşif
+q: metraj nasıl çıkarılır | toplam uzunluk hesaplamak | çizgilerin toplam boyu | alanları toplamak
+r: AREA, DATAEXTRACTION, COUNT, JOIN
+
+# Çizimi ölçekli çıktı almak (1/50, 1/100) | Çıktı
+d: Model'de gerçek ölçüyle çiz; ölçeği Layout'taki pencereye ver ve Layout'u 1:1 yazdır.
+s: Layout sekmesine geç, sağ tıkla, Page Setup Manager ile kâğıdı seç.
+s: MV ile pencere aç, içine çift tıkla.
+s: Z yazıp Enter'a bas ve ölçeği xp ile gir. cm ile çizdiysen 1/50 için 0.2xp, 1/100 için 0.1xp.
+s: Metre ile çizdiysen 1/50 için 20xp, 1/100 için 10xp. mm ile çizdiysen 1/50 için 0.02xp, 1/100 için 0.01xp.
+s: Dışarı çift tıkla, pencereyi seçip durum çubuğundaki kilitle ölçeği kilitle.
+s: Ctrl+P ile Plot area: Layout, Scale 1:1 yazdır.
+i: Listedeki "1:100" yalnızca mm ile çizenler için 1/100 demektir. cm ile çiziyorsan 1/100 için listeden 1:10 seçilir.
+i: Akslar paftada düz görünüyorsa Layout'tayken PSLTSCALE değerini 0 yap ve REGENALL yaz.
+k: ölçek, ölçekli, 1/50, 1/100, 1/20, ölçek ayarla, pafta ölçeği, viewport ölçeği
+q: 1/50 ölçekli çıktı nasıl alınır | 1/100 ölçek ayarlamak | ölçekli yazdırmak | paftada ölçek vermek | viewport ölçeği
+r: LAYOUT, MVIEW, PLOT, PAGESETUP
+
+# Çıktıda çizgiler renkli ya da soluk çıkıyor | Çıktı
+d: Baskı penceresinde kalem tablosunu monochrome.ctb seç; bütün renkler siyah basılır.
+s: Ctrl+P'ye bas.
+s: Sağ altta oku açıp Plot style table: monochrome.ctb seç.
+s: Preview ile kontrol et, Apply to Layout de.
+k: renkli çıkıyor, soluk, siyah bas, ctb, monochrome
+q: çıktı renkli çıkıyor siyah olsun | yazılar soluk çıkıyor | çizgiler gri basılıyor
+r: PLOT, PAGESETUP
+
+# Çıktıda çizimin bir kısmı görünmüyor | Çıktı
+d: Katman yazdırmaya kapalı olabilir ya da nesneler Defpoints katmanındadır; bu katman hiçbir zaman basılmaz.
+s: LA ile katman paletini aç, Plot sütununda yazıcı simgesi kapalı katmanı aç.
+s: Nesne Defpoints katmanındaysa başka katmana al.
+s: Plot penceresinde doğru alanı (Layout ya da Window) seçtiğinden emin ol.
+k: basılmıyor, çıktıda görünmüyor, defpoints, yazdırınca çıkmıyor
+q: ekranda var çıktıda yok | yazdırınca bazı çizgiler çıkmıyor | pdf de görünmüyor
+r: LAYER, PLOT, LAYMCH
+
+# Tarama yapılmıyor, sınır bulunamıyor | Sorun çözme
+d: Alan tam kapalı değildir; köşelerden birinde boşluk vardır.
+s: Alanın tamamı ekranda görünecek kadar uzaklaş.
+s: Köşelere yaklaşıp boşluk ara; F (yarıçap 0) ile köşeleri kapat.
+s: Bulamıyorsan alanın üstüne PL ile kapalı bir polyline çiz ve taramada Select ile onu seç.
+s: Küçük boşlukları görmezden gelmek için HPGAPTOL yazıp izin verilen boşluğu gir.
+k: sınır bulunamadı, tarama olmuyor, kapalı değil, boundary not found, valid hatch
+q: tarama yapamıyorum | sınır bulunamadı hatası | hatch olmuyor | kapalı alan bulunamadı
+r: HATCH, FILLET, BOUNDARY
+
+# Nesneyi seçemiyorum | Sorun çözme
+d: En sık neden kilitli katman ya da açık kalmış bir seçim filtresidir.
+s: Nesnenin üzerinde kilit simgesi çıkıyorsa LAYULK ile katmanın kilidini aç.
+s: Seçtikçe bir önceki seçim bırakılıyorsa PICKADD yazıp değerini 2 yap.
+s: Komuttan önce hiç seçemiyorsan PICKFIRST değerini 1 yap.
+s: Alttaki nesne için Shift+Boşluk ile sırayla gez ya da durum çubuğundan seçim döngüsünü aç.
+k: seçemiyorum, seçilmiyor, seçim çalışmıyor, pickadd, pickfirst, tek tek seçiyor
+q: nesneyi seçemiyorum | birden fazla nesne seçilmiyor | çizgiyi seçemiyorum | seçince önceki bırakılıyor | nesne silinmiyor | çizgi silinmiyor | yazı silinmiyor | blok silinmiyor
+r: LAYULK, QSELECT
+
+# Mavi ve yeşil seçim penceresi farkı | Seçim
+d: Soldan sağa çizilen MAVİ pencere yalnızca tamamı içinde kalanları, sağdan sola çizilen YEŞİL pencere dokunduğu her şeyi seçer.
+s: Boş bir yere tıkla, sağa doğru aç: mavi pencere.
+s: Boş bir yere tıkla, sola doğru aç: yeşil pencere.
+s: Fazla seçileni Shift ile tıklayarak seçimden çıkar.
+i: Tıklayıp basılı tutarak sürüklersen serbest (kement) seçim yapılır.
+k: mavi pencere, yeşil pencere, seçim penceresi, toplu seç, kement, çoklu seç
+q: birden fazla nesne nasıl seçilir | mavi ve yeşil pencere farkı | toplu seçim yapmak | seçimden çıkarmak | birçok nesneyi aynı anda seçmek | hepsini birden seçmek
+r: QSELECT, SELECTSIMILAR
+
+# Komutu iptal etmek ve tekrarlamak | Başlangıç
+d: Esc komutu iptal eder. Boş komut satırında Enter ya da boşluk tuşu son komutu yeniden başlatır.
+s: Takılırsan iki kez Esc'e bas.
+s: Aynı komutu tekrar kullanmak için Enter ya da boşluk.
+s: Daha eski komutlar için yukarı ok tuşuna bas.
+k: iptal, esc, komuttan çık, tekrarla komut, son komut, bitir
+q: komuttan nasıl çıkarım | son komutu tekrarlamak | komutu iptal etmek | komut bitmiyor
+r: UNDO
+
+# Komut satırı kayboldu | Sorun çözme
+d: Ctrl+9'a bas; komut satırı geri gelir.
+s: Ctrl+9'a bas; komut satırı sorusuz geri gelir. Gizlensin mi diye soran bir pencere çıkarsa komut satırı zaten açıktır: No de ve ekranın başka bir yerine kaymış mı diye bak.
+s: Ekranın ortasında kaldıysa sol kenarından tutup alta sürükle.
+k: komut satırı kayboldu, komut satırı yok, command line yok, alttaki yazma yeri
+q: komut satırı kayboldu | alttaki yazı çubuğu gitti | komut satırını geri getirmek | alttaki komut yazma yeri yok oldu
+r: RIBBON
+
+# Şerit menü kayboldu | Sorun çözme
+d: RIBBON yazıp Enter'a bas. Her şey birden kaybolduysa Ctrl+0'a bas.
+s: Yalnızca şerit yoksa RIBBON yaz.
+s: Şerit ve paletlerin hepsi gittiyse Ctrl+0 (temiz ekran) açık kalmıştır.
+s: Şeritte yalnızca sekme adları varsa sekmelerin sağındaki küçük oka tıkla.
+s: Yanlış düğmeler varsa sağ alttaki dişliden Drafting & Annotation seç.
+k: şerit kayboldu, ribbon yok, menü kayboldu, üst menü gitti, araçlar kayboldu
+q: ribbon kayboldu | üstteki menü gitti | araç çubuğu kayboldu | menüler görünmüyor | ribbon görünmüyor
+r: RIBBON
+
+# Dosya açma penceresi çıkmıyor | Sorun çözme
+d: FILEDIA değeri 0 kalmıştır; 1 yapınca pencere geri gelir.
+s: FILEDIA yazıp Enter'a bas.
+s: 1 yazıp Enter'a bas.
+k: dosya penceresi, filedia, aç penceresi gelmiyor
+q: dosya aç penceresi gelmiyor | kaydet penceresi çıkmıyor | dosya adını komut satırında soruyor | open deyince pencere açılmıyor
+r: OPTIONS
+
+# Aynalayınca yazı ters dönüyor | Sorun çözme
+d: MIRRTEXT değerini 0 yap; yazılar okunur kalır.
+s: MIRRTEXT yazıp Enter'a bas.
+s: 0 yazıp Enter'a bas, sonra yeniden aynala.
+k: yazı ters, ayna yazı, mirrtext
+q: aynalayınca yazılar ters çıkıyor | yazı ters döndü
+r: MIRROR
+
+# Türkçe harfler bozuk ya da soru işareti çıkıyor | Sorun çözme
+d: Yazı stilindeki font Türkçe harfleri içermiyordur; Arial gibi bir font seç.
+s: ST yazıp Enter'a bas.
+s: Kullanılan stili seç, Font Name: Arial yap, Apply de.
+s: Başkasının dosyasıysa eksik .shx fontlarını da istemen gerekebilir.
+k: soru işareti, türkçe karakter, harf bozuk, font eksik, ğ ş ı
+q: türkçe karakterler çıkmıyor | yazılar soru işareti görünüyor | ş ve ğ harfleri bozuk | fontlar bozuk
+r: STYLE
+
+# Ölçü yazıları çok küçük ya da çok büyük | Sorun çözme
+d: Ölçü stilindeki genel ölçeği (Fit > Use overall scale of) değiştir.
+s: D yazıp Enter'a bas, Modify de.
+s: Fit sekmesinde "Use overall scale of" değerini artır ya da azalt.
+s: cm ile çizip 1/50 basacaksan 5, 1/100 basacaksan 10 iyi bir başlangıçtır.
+k: ölçü küçük, ölçü büyük, ölçü görünmüyor, ölçü yazısı
+q: ölçü yazıları görünmüyor | ölçü yazısı çok büyük | ölçüler çok küçük çıkıyor
+r: DIMSTYLE
+
+# Çizim cm yerine mm geldi, ölçüsü yanlış | Sorun çözme
+d: SCALE ile birim farkı kadar çarp: mm'den cm'ye 0.1, m'den cm'ye 100.
+s: SC yazıp Enter'a bas, hepsini seç, Enter'a bas.
+s: Taban noktası olarak 0,0 yaz.
+s: Çarpanı gir: mm→cm 0.1, cm→m 0.01, m→cm 100.
+s: UN ile Insertion scale değerini de düzelt.
+k: birim çevir, mm den cm ye, yanlış ölçüde, 10 kat büyük, 100 kat
+q: çizimi mm den cm ye çevirmek | çizim 10 kat büyük geldi | metreyi santimetreye çevirmek | birim dönüştürmek
+r: SCALE, UNITS
+
+# Taranmış planı ya da PDF'yi gerçek ölçüsüne getirmek | İnşaat
+d: SCALE komutunun R (Reference) seçeneğini, bildiğin bir ölçü üzerinde kullan.
+s: SC yazıp Enter'a bas, altlığı seçip Enter'a bas, bir köşesine tıkla.
+s: R yazıp Enter'a bas.
+s: Uzunluğunu bildiğin yerin (örneğin 90 cm'lik kapı) iki ucuna tıkla.
+s: Olması gereken uzunluğu yazıp Enter'a bas.
+k: altlık ölçekle, taranmış plan, referans ölçek, gerçek ölçüsüne getir
+q: taranmış planı gerçek ölçüye getirmek | resmi ölçeklendirmek | pdf ölçüsü tutmuyor
+r: SCALE, ALIGN, ATTACH
+
+# AutoCAD yavaşladı, çizim kasıyor | Sorun çözme
+d: Gereksiz öğeleri ve üst üste binen çizgileri temizle.
+s: PU yazıp Purge All de.
+s: OVERKILL yazıp bütün çizime uygula.
+s: AUDIT yazıp Y ile hataları düzelt.
+s: Kullanmadığın katmanları kapatmak yerine LAYFRZ ile dondur.
+k: yavaş, kasıyor, donuyor, ağır, takılıyor
+q: autocad çok yavaş | çizim kasıyor | program donuyor | program sürekli donuyor
+r: PURGE, OVERKILL, AUDIT, LAYFRZ
+
+# Çizim ekranda kayboldu | Sorun çözme
+d: Fare tekerleğine çift tıkla; bütün çizim ekrana sığar.
+s: Tekerleğe çift tıkla ya da Z, Enter, E, Enter yaz.
+s: Hâlâ yoksa LAYON ve LAYTHW ile katmanları aç.
+s: Çizim çok küçük bir leke gibi görünüyorsa uzakta unutulmuş bir nesne vardır; seçip sil.
+k: çizim kayboldu, çizim yok, bulamıyorum, ekran boş
+q: çizimim kayboldu | ekran bomboş oldu | çizdiğim şeyi göremiyorum
+r: ZOOM, LAYON
+
+# Tekerlekle kaydırma çalışmıyor | Sorun çözme
+d: MBUTTONPAN değerini 1 yap; tekerleğe basılı tutunca ekran yine kayar.
+s: MBUTTONPAN yazıp Enter'a bas.
+s: 1 yazıp Enter'a bas.
+s: Tekerlek yakınlaştırmada takılıyorsa RE (REGEN) yaz.
+k: tekerlek, mouse orta tuş, mbuttonpan, fare tekerleği
+q: fare tekerleği çalışmıyor | orta tuşla kaydıramıyorum
+r: PAN, REGEN
+
+# Arka plan rengini değiştirmek | Arayüz
+d: Options > Display > Colors yolundan değiştirilir.
+s: OP yazıp Enter'a bas.
+s: Display sekmesinde Colors düğmesine bas.
+s: 2D model space > Uniform background için rengi seç, Apply & Close de.
+k: arka plan, siyah ekran, beyaz ekran, tema
+q: arka planı beyaz yapmak | arka plan rengi nasıl değişir | ekran siyah olsun
+r: OPTIONS
+
+# Antet hazırlamak | Çıktı
+d: Anteti Layout'ta gerçek kâğıt ölçüsünde (mm) çiz, değişen yazıları ATTDEF ile tanımla, blok yap.
+s: Layout'ta kâğıt sınırına göre REC ile çerçeve çiz.
+s: Kutuları ve sabit yazıları ekle.
+s: Ad, tarih, ölçek gibi alanları ATT ile ekle.
+s: Hepsini B ile blok yap; sonra W ile ayrı dosyaya kaydedip her projede kullan.
+k: antet, çerçeve, pafta çerçevesi, kapak
+q: antet nasıl çizilir | pafta anteti hazırlamak | çerçeve eklemek
+r: RECTANG, ATTDEF, BLOCK, WBLOCK
+
+# Derece, çap, artı-eksi ve metrekare işareti yazmak | Yazı ve ölçü
+d: Yazının içine %%c (Ø), %%d (°), %%p (±) yaz. m² için MTEXT içinde Alt+0178 kullan.
+s: Donatı için 4%%c16 yazınca 4Ø16 olur.
+s: MTEXT düzenlerken üstteki @ (Symbol) düğmesinde bütün işaretler vardır.
+k: çap işareti, fi işareti, derece işareti, sembol, özel karakter, üst simge, metrekare işareti
+q: çap işareti nasıl yapılır | fi işareti yazmak | derece işareti koymak | m2 yazmak üst simge
+r: MTEXT, MLEADER
+
+# Excel tablosunu çizime almak | Yazı ve ölçü
+d: Excel'de kopyala, AutoCAD'de PASTESPEC ile "AutoCAD Entities" seç.
+s: Excel'de hücreleri seçip Ctrl+C'ye bas.
+s: AutoCAD'de PA yazıp Enter'a bas.
+s: Bağımsız tablo için Paste, Excel'le birlikte güncellensin diye Paste Link seç; tür olarak AutoCAD Entities de.
+k: excel, tablo aktar, excel tablosu
+q: excel tablosunu autocade almak | excelden tablo yapıştırmak | exceldeki veriyi çizime taşımak | exceldeki tabloyu autocade aktarmak
+r: PASTESPEC, TABLE, DATALINK
+
+# Her nesneyi ayrı renkte mi, katmanla mı renklendirmeliyim? | Katman
+d: Katmanla. Nesne rengi ByLayer kalsın, rengi katmana ver; sonra tek yerden değiştirirsin.
+s: LA ile AKS, KOLON, KIRIS, DUVAR, OLCU, YAZI gibi katmanlar aç.
+s: Her katmana renk ve çizgi kalınlığı ver.
+s: Eldeki nesneleri düzeltmek için SETBYLAYER kullan.
+k: bylayer, katmana göre renk, katman düzeni, katman isimleri, renk mi katman mı
+q: bylayer ne demek | hangi katmanları açmalıyım | katman düzeni nasıl olmalı | inşaat katmanları
+r: LAYER, SETBYLAYER
+
+# Otomatik kayıt ayarı | Dosya
+d: SAVETIME yazıp kaç dakikada bir kaydedileceğini gir.
+s: SAVETIME yazıp Enter'a bas, 5 yaz.
+s: Kurtarma dosyalarının yerini SAVEFILEPATH gösterir.
+s: Beklenmedik kapanmadan sonra DRM ile kurtarma listesini aç.
+i: Otomatik kayıt Ctrl+S'nin yerini tutmaz; dosyayı düzgün kapatınca kurtarma kopyası silinir.
+k: otomatik kayıt, savetime, autosave, yedek, otomatik kaydet
+q: otomatik kayıt nasıl ayarlanır | kaç dakikada bir kaydediyor | yedek dosya nerede | otomatik kaydetme süresi
+r: DRAWINGRECOVERY, OPTIONS
+
+# Bir bloğu başka blokla değiştirmek | Değiştirme
+d: Kapı, kolon gibi blokları silip yeniden koymana gerek yok; yerleri korunarak başka blokla değişir.
+s: Değiştireceğin bloklardan birini seç, sağ tıklayıp Select Similar de; aynı bloğun bütün kopyaları seçilir.
+s: Yeniden sağ tıkla, Replace de ya da BREPLACE yaz.
+s: Açılan listeden yeni bloğu seç.
+s: Bütün kopyaların yalnızca şekli değişecekse bloğa çift tıkla (BE), düzenle ve kaydederek çık.
+i: Yeni bloğun taban noktası eskisinden farklıysa bloklar kayar; ikisini de aynı noktadan tanımla.
+k: blok değiştir, kapı değiştir, başka blok, toplu değiştir
+q: bütün kapıları başka kapıyla değiştirmek | bloğu başka blokla değiştirmek | blokları tek seferde değiştirmek | bir bloğun yerine başka blok koymak
+r: BREPLACE, BEDIT, SELECTSIMILAR
+
+# Dikdörtgenin ya da yazının ölçüsünü sonradan değiştirmek | Değiştirme
+d: Nesneyi seç; tutamaçlarından çek, Ctrl+1'den değeri yaz ya da STRETCH kullan.
+s: Tek kenarı oynatmak için kenarın ortasındaki mavi tutamaca tıkla, yeni mesafeyi yaz.
+s: Çemberin yarıçapı ya da yazının yüksekliği için Ctrl+1'de değeri değiştir.
+s: Orantılı büyütme için SC kullan.
+k: sonradan ölçü değiştir, boyutunu düzenle, ölçüsünü değiştir
+q: çizdiğim dikdörtgenin ölçüsünü değiştirmek | sonradan boyut değiştirmek | yarıçapı sonradan değiştirmek
+r: STRETCH, PROPERTIES, SCALE

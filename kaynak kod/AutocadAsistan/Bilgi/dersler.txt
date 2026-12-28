@@ -1,0 +1,135 @@
+; # Ders | süre | açıklama
+; a: adım metni | beklenen komutlar (virgülle; boşsa elle işaretlenir) | gösterilecek komut | ölçü kontrolü (boş olabilir)
+
+# İlk adımlar | 10 dk | Ekranda gezinmeyi, çizgi çizmeyi ve silmeyi öğren.
+a: Ctrl+N ile yeni çizim aç ve acadiso.dwt şablonunu seç. | NEW, QNEW | |
+a: L yazıp Enter'a bas. Bir yere tıkla, fareyi sağa götür, 500 yazıp Enter'a bas. Bitirmek için bir kez daha Enter. | LINE | LINE | çizgi 500
+a: F8'e bas (dik mod). L ile yatay ve düşey çizgilerden 500 x 300 bir kutu çiz. | LINE | LINE | çizgi 300
+a: Fare tekerleğini çevirerek yaklaş ve uzaklaş; tekerleğe basılı tutarak kaydır. Sonra Z, Enter, E, Enter ile hepsini göster. | ZOOM | ZOOM |
+a: Kutunun bir kenarına tıklayıp Delete'e bas. | ERASE | ERASE |
+a: Ctrl+Z ile sildiğin kenarı geri getir. | U, UNDO, MREDO | |
+a: C yazıp kutunun içine yarıçapı 50 olan bir çember çiz. | CIRCLE | CIRCLE | çember 50
+a: M ile çemberi kutunun köşesine taşı. Merkezinden tutup köşeye yapıştır (F3 açık olsun). | MOVE | MOVE |
+a: Ctrl+S ile dosyayı kaydet. | QSAVE, SAVEAS | |
+
+# Basit oda planı | 20 dk | 400 x 300 cm bir odayı duvar, kapı ve ölçüleriyle çiz.
+a: UN yazıp Insertion scale değerini Centimeters yap. | UNITS | UNITS |
+a: REC ile iç ölçüsü 400,300 olan odayı çiz. | RECTANG | RECTANG | dikdörtgen 400 300
+a: O ile 20 cm dışarı ötele; duvar kalınlığı oluştu. | OFFSET | OFFSET | dikdörtgen 440 340
+a: Kapı için, alt duvarın köşesinden 20 cm içeride duvarı kesen kısa bir düşey çizgi çiz (L, sonra FROM). | LINE | LINE | çizgi
+a: O ile bu çizgiyi 90 cm ötele; kapının genişliği budur. | OFFSET | OFFSET | çizgi
+a: TR ile iki kısa çizginin arasında kalan duvar parçalarını sil. | TRIM | TRIM |
+a: L ile kapı kanadını (90 cm) çiz. | LINE | LINE | çizgi 90
+a: A ile kapının açılış yayını çiz. | ARC | ARC |
+a: H ile duvarın içini ANSI31 deseniyle tara. | HATCH, BHATCH | HATCH | tarama
+a: D yaz, Modify de, Fit sekmesinde Use overall scale of değerini 5 yap, OK ve Close de; ölçü yazıları 1/50 baskıda okunur. | DIMSTYLE | DIMSTYLE |
+a: DLI ile odanın enini ve boyunu ölçülendir. | DIMLINEAR, DIM | DIMLINEAR | ölçü
+a: DT ile odanın ortasına adını yaz. | TEXT, MTEXT | TEXT | yazı
+
+# Statik 1: Kalıp planı | 35 dk | İki açıklıklı küçük bir katın kalıp planını katmanlarıyla çiz (cm).
+a: LA ile AKS (kırmızı, CENTER), KOLON, KIRIS, OLCU ve YAZI katmanlarını aç. CENTER için AKS satırında Linetype'a tıkla, Load de, CENTER'ı seçip OK de; sonra listeden CENTER'ı seçip yeniden OK de. | | LAYER | katmanvar AKS KOLON KIRIS OLCU YAZI
+a: AKS katmanına çift tıklayıp geçerli yap. F8 açıkken 1200 boyunda yatay bir aks çiz. | LINE | LINE | çizgi 1200; katman AKS
+a: O ile yatay aksı 400 yukarı ötele. Bunlar 1 ve 2 aksları. | OFFSET | OFFSET | çizgi 1200
+a: Yatay aksları soldan kesecek biçimde 600 boyunda düşey bir aks çiz. | LINE | LINE | çizgi 600; katman AKS
+a: O ile düşey aksı 500 aralıkla iki kez sağa ötele. Bunlar A, B ve C aksları. | OFFSET | OFFSET | çizgi 600
+a: LTS ile çizgi tipi ölçeğini 5 yap; akslar kesik-noktalı görünür. | LTSCALE | LTSCALE |
+a: KOLON katmanını geçerli yap. REC ile boş bir yere 30,60 kolon çiz. | RECTANG | RECTANG | dikdörtgen 30 60; katman KOLON
+a: H ile kolonun içini SOLID doldur. | HATCH, BHATCH | HATCH | tarama
+a: B ile kolonu taramasıyla birlikte blok yap. Taban noktası için M2P yazıp karşılıklı iki köşesine tıkla. | BLOCK, -BLOCK | BLOCK |
+a: M yaz, bloğu seçip Enter'a bas. Taban noktası için INS yazıp Enter'a bas ve bloğa tıkla (tam ortasından tutar), sonra A-1 kesişimine tıkla. | MOVE | MOVE |
+a: CO ile kolonu, yine INS ile ortasından tutup diğer beş aks kesişimine kopyala. | COPY | COPY | blok; adet 5
+a: KIRIS katmanını geçerli yap. O yaz, önce L sonra C de (kopya geçerli katmanda olsun), 12.5 yazıp yatay aksların iki yanına ötele. Kiriş 25 cm oldu. | OFFSET | OFFSET | çizgi; katman KIRIS
+a: Aynı işi düşey akslar için de yap. | OFFSET | OFFSET | çizgi; katman KIRIS
+a: TR ile kiriş çizgilerinin kolon içinde kalan parçalarını ve en dıştaki kolonların dışına taşan uçlarını sil. Kirişler yalnızca kolonların arasında kalsın; aks çizgilerine dokunma. | TRIM | TRIM |
+a: YAZI katmanında DT ile yükseklik 15 seçip kolonların yanına S101 30/60, S102 30/60 diye yaz. | TEXT, MTEXT | TEXT | yazı; katman YAZI
+a: Aynı biçimde kirişlere K101 25/50, döşemelerin ortasına D101 d=15 yaz. | TEXT, MTEXT | TEXT | yazı; katman YAZI
+a: D yaz, Modify de, Fit sekmesinde Use overall scale of değerini 5 yap, OK ve Close de; ölçü yazıları 1/50 baskıda okunur. | DIMSTYLE | DIMSTYLE |
+a: OLCU katmanında DLI ile A-B aralığını ölçülendir. 500 yazmalı. | DIMLINEAR, DIM | DIMLINEAR | ölçü; katman OLCU
+a: DCO ile B-C aralığını zincir halinde ekle. | DIMCONTINUE | DIMCONTINUE | ölçü
+a: Sor sekmesindeki "Çizimimi kontrol et" düğmesine bas ve bulunan hataları düzelt. | | |
+
+# Statik 2: Kolon kesiti | 20 dk | 30 x 60 cm kolonun kesitini 10Ø16 donatısıyla çiz (cm).
+a: REC ile 30,60 kesiti çiz. | RECTANG | RECTANG | dikdörtgen 30 60
+a: O ile 3 cm içeri ötele; bu etriyedir. | OFFSET | OFFSET | dikdörtgen 24 54
+a: F yaz, R ile 2 gir, P (Polyline) deyip etriyeye tıkla; köşeler yuvarlanır. | FILLET | FILLET |
+a: DO ile iç çapı 0, dış çapı 1.6 yapıp dört köşeye, etriyenin içine değecek biçimde Ø16 donatı koy. | DONUT | DONUT | halka 1.6; adet 4
+a: Uzun kenarların her birine üçer donatı daha koy. Köşedekilerden CO ile kopyalayabilirsin. Toplam 10 çubuk olmalı. | DONUT, COPY | COPY | halka 1.6
+a: MLD ile bir donatıyı gösterip 10%%c16 yaz. | MLEADER | MLEADER | yazı
+a: MLD ile etriyeyi gösterip %%c8/20/10 yaz. | MLEADER | MLEADER | yazı
+a: DLI ile kesitin enini ve boyunu ölçülendir. | DIMLINEAR, DIM | DIMLINEAR | ölçü
+a: Soru çubuğuna "S101 30/60 10Ø16" yaz; donatı oranının %1 ile %4 arasında olduğunu gör. Gerçek projede uzun kenardaki çubuklar çirozla da bağlanır. | | |
+
+# Statik 3: Tekil temel | 20 dk | 150 x 150 x 50 cm tekil temelin planını ve kesitini çiz (cm).
+a: REC ile 150,150 temeli çiz. Bu, üstten görünüştür. | RECTANG | RECTANG | dikdörtgen 150 150
+a: O ile 10 cm dışarı ötele. Bu, altındaki grobetondur. | OFFSET | OFFSET | dikdörtgen 170 170
+a: REC ile 30,60 kolonu çiz ve M ile temelin tam ortasına taşı. Ortayı bulmak için M2P kullan. | MOVE | MOVE |
+a: Planın altına kesiti çiz: REC ile 170,10 grobeton. | RECTANG | RECTANG | dikdörtgen 170 10
+a: Grobetonun üstüne, 10 cm içeriden başlayarak REC ile 150,50 temel gövdesini çiz. | RECTANG | RECTANG | dikdörtgen 150 50
+a: Temelin ortasından yukarı çıkan kolonu L ile çiz. | LINE | LINE | çizgi
+a: PL ile temelin altından 5 cm yukarıda, uçları yukarı kıvrılan donatıyı çiz. | PLINE | PLINE | çizgi
+a: DO ile diğer yöndeki donatıyı dolu daireler olarak koy (iç çap 0, dış çap 1.2). | DONUT | DONUT | halka 1.2
+a: MLD ile %%c12/15 yaz. | MLEADER | MLEADER | yazı
+a: DLI ile temelin genişliğini ve yüksekliğini ölçülendir. | DIMLINEAR, DIM | DIMLINEAR | ölçü
+
+# Statik 4: Döşeme donatı planı | 25 dk | 500 x 400 cm, 15 cm kalınlığında bir döşemenin donatısını planda göster (cm).
+a: LA ile KIRIS, DONATI (kırmızı), YAZI ve OLCU katmanlarını aç. | | LAYER | katmanvar KIRIS DONATI YAZI OLCU
+a: KIRIS katmanını geçerli yap. REC ile 500,400 döşemeyi çiz; kenarları kirişlerin iç yüzüdür. | RECTANG | RECTANG | dikdörtgen 500 400; katman KIRIS
+a: O ile 25 cm dışarı ötele. Aradaki şerit, döşemeyi çevreleyen 25 cm'lik kirişlerdir. | OFFSET | OFFSET | dikdörtgen 550 450
+a: DONATI katmanını geçerli yap. F8 açıkken L ile soldaki kirişin içinden sağdakinin içine uzanan 540 boyunda yatay bir çizgi çiz. Bu alt donatıdır; iki uçta kirişin içine girer. | LINE | LINE | çizgi 540; katman DONATI
+a: Aynı işi öteki yönde yap: 440 boyunda düşey bir çizgi. Uzun kenarın kısa kenara oranı 2'yi geçmediği için (500 / 400 = 1.25) bu döşeme çift doğrultuda çalışır; iki yöndeki donatı da yük taşır. | LINE | LINE | çizgi 440; katman DONATI
+a: YAZI katmanında DT ile yükseklik 12, açı 0 verip yatay donatının üstüne %%c8/15 L=540 yaz. | TEXT, MTEXT | TEXT | yazı; katman YAZI
+a: DT ile bu kez açıyı 90 verip düşey donatının yanına %%c8/15 L=440 yaz. | TEXT, MTEXT | TEXT | yazı; katman YAZI
+a: DONATI katmanında, sağdaki kirişin üstünden geçen 250 boyunda yatay bir çizgi çiz. Bu mesnet donatısıdır: üsttedir ve komşu döşemeye de uzanır. | LINE | LINE | çizgi 250; katman DONATI
+a: YAZI katmanında DT ile, açıyı yeniden 0 yapıp yanına "%%c8/15 üst L=250" yaz; planda alt ve üst donatı bu yazıyla ayrılır. | TEXT, MTEXT | TEXT | yazı; katman YAZI
+a: DT ile döşemenin boş bir yerine D101 d=15 yaz. | TEXT, MTEXT | TEXT | yazı; katman YAZI
+a: D yaz, Modify de, Fit sekmesinde Use overall scale of değerini 5 yap, OK ve Close de; ölçü yazıları 1/50 baskıda okunur. | DIMSTYLE | DIMSTYLE |
+a: OLCU katmanında DLI ile döşemenin 500 ve 400 olan açıklıklarını ölçülendir. | DIMLINEAR, DIM | DIMLINEAR | ölçü; katman OLCU
+a: Soru çubuğuna "Ø8/15" yaz; 1 metreye 3,35 cm² donatı düştüğünü gör. Gerçek projede çapı ve aralığı hesap belirler. | | |
+
+# Statik 5: Kiriş açılımı | 35 dk | Tek açıklıklı 25/50 kirişin boy görünüşünü, etriyelerini ve donatı açılımını çiz (cm).
+a: REC ile 30,150 sol kolonu çiz. | RECTANG | RECTANG | dikdörtgen 30 150
+a: F8 açıkken CO ile kolonu 500 sağa kopyala. İki kolon arasındaki net açıklık 470 olur. | COPY | COPY | dikdörtgen 30 150
+a: Kirişin altı: L yaz, FROM yazıp Enter'a bas, sol kolonun sağ alt köşesine tıkla, @0,50 yaz. Sonra sağa 470 çiz. | LINE | LINE | çizgi 470
+a: O ile bu çizgiyi 50 yukarı ötele. Kirişin yüksekliği 50 oldu. | OFFSET | OFFSET | çizgi 470
+a: İlk etriye: L ile sol kolonun yüzünden 5 cm sağda, kirişin altından ve üstünden 3'er cm içeride kalan 44 boyunda düşey bir çizgi çiz. | LINE | LINE | çizgi 44
+a: AR yaz, etriyeyi seç, R (Rectangular) de. Şeritte Columns 11, Between 10, Rows 1 yap. Kolona yakın 100 cm'lik bu bölge sarılma bölgesidir. | ARRAYRECT, ARRAY | ARRAYRECT |
+a: MI ile bu etriyeleri sağ uca aynala. Eksen için kirişin üst ve alt çizgilerinin ortasına tıkla (MID yazıp Enter); "Erase source" sorusuna N de. | MIRROR | MIRROR |
+a: Orta bölge: soldaki son etriyeden 20 cm sağa 44 boyunda bir etriye daha çiz. | LINE | LINE | çizgi 44
+a: AR ile bunu Columns 12, Between 20, Rows 1 yaparak çoğalt. Ortada etriyeler daha seyrektir. | ARRAYRECT, ARRAY | ARRAYRECT |
+a: Alt donatıyı kirişin altına aç: PL ile aşağı 20, sağa 520, yukarı 20 çiz. Uçlardaki 20'ler kancadır. | PLINE | PLINE | çizgi 560
+a: Üst donatıyı onun üstüne aç: PL ile yukarı 20, sağa 520, aşağı 20 çiz. | PLINE | PLINE | çizgi 560
+a: DT ile yükseklik 12 verip alt donatının yanına 3%%c16 L=560, üst donatının yanına 4%%c16 L=560 yaz. | TEXT, MTEXT | TEXT | yazı
+a: DT ile kirişin üstüne K101 25/50 ve %%c8/20/10 yaz: uçlarda 10, ortada 20 cm arayla etriye. | TEXT, MTEXT | TEXT | yazı
+a: D yaz, Modify de, Fit sekmesinde Use overall scale of değerini 5 yap, OK ve Close de; ölçü yazıları 1/50 baskıda okunur. | DIMSTYLE | DIMSTYLE |
+a: DLI ile net açıklığı ve uçtaki sarılma bölgesini ölçülendir. Sarılma bölgesi en az kiriş yüksekliğinin iki katıdır: 2 x 50 = 100. | DIMLINEAR, DIM | DIMLINEAR | ölçü
+
+# Kiriş kesiti ve donatı | 15 dk | 25 x 50 cm kirişin kesitini donatısıyla çiz (cm).
+a: REC ile 25,50 kesiti çiz. | RECTANG | RECTANG | dikdörtgen 25 50
+a: O ile 3 cm içeri ötele; bu etriyedir. | OFFSET | OFFSET | dikdörtgen 19 44
+a: F yaz, R ile 2 gir, P (Polyline) seçip etriyeye tıkla; köşeler yuvarlanır. | FILLET | FILLET |
+a: DO ile iç çapı 0, dış çapı 1.6 yapıp dört köşeye Ø16 donatı koy. | DONUT | DONUT | halka 1.6; adet 4
+a: MLD ile bir donatıyı göster ve 4%%c16 yaz. | MLEADER | MLEADER | yazı
+a: DLI ile kesitin enini ve yüksekliğini ölçülendir. | DIMLINEAR, DIM | DIMLINEAR | ölçü
+
+# Merdiven kesiti | 25 dk | 17 cm rıhtlı, 28 cm basamaklı bir merdiven kolunun kesitini çiz (cm).
+a: F8 açıkken PL ile bir basamak çiz: yukarı 17, sağa 28. | PLINE | PLINE | çizgi 45
+a: CO yaz, basamağı seç, alt ucuna tıkla. A (Array) yaz, 9 gir, sonra basamağın üst ucuna tıkla. Dokuz basamak uç uca dizilir. | COPY | COPY | çizgi 45; adet 8
+a: J yaz, bütün basamakları seçip Enter'a bas; tek parça olur. | JOIN | JOIN |
+a: F8'i kapat. L ile en alttaki basamağın başlangıcından en üstteki basamağın iç köşesine (dikey ve yatay çizginin altta birleştiği yer) bir çizgi çiz. | LINE | LINE | çizgi 262.05
+a: O ile bu çizgiyi 15 cm aşağı ötele. Merdiven plağının alt yüzü budur. | OFFSET | OFFSET | çizgi 262.05
+a: Köşelerden geçen ilk çizgiyi seçip Delete'e bas; o yalnızca yardımcıydı. | ERASE | ERASE |
+a: L ile plağın alt ve üst ucunu kapat: alt yüzün uçlarını basamakların başlangıcına ve bitişine bağla. | LINE | LINE | çizgi
+a: H ile içini ANSI31 deseniyle tara. Taranmazsa bir köşe açık kalmıştır; "Çizimimi kontrol et" yerini gösterir. | HATCH, BHATCH | HATCH | tarama
+a: D yaz, Modify de, Fit sekmesinde Use overall scale of değerini 5 yap, OK ve Close de; ölçü yazıları 1/50 baskıda okunur. | DIMSTYLE | DIMSTYLE |
+a: DLI ile bir basamağın 17 olan rıhtını ve 28 olan genişliğini ölçülendir. | DIMLINEAR, DIM | DIMLINEAR | ölçü
+a: MLD ile plağı gösterip d=15 yaz. | MLEADER | MLEADER | yazı
+a: Rahatlığı denetle: 2 x rıht + basamak genişliği 60 ile 64 cm arasında, basamak genişliği en az 27 cm olmalı. Burada 2 x 17 + 28 = 62. | | |
+
+# Paftaya yerleştir ve PDF al | 15 dk | Çizimini 1/50 ölçekli A3 paftaya koyup PDF yap.
+a: Alttaki Layout1 sekmesine geç. | | |
+a: Sekmeye sağ tıkla, Page Setup Manager > Modify ile DWG To PDF.pc3, ISO full bleed A3 ve monochrome.ctb seç. | PAGESETUP | PAGESETUP |
+a: Hazır pencereyi silip MV ile kâğıda yeni bir pencere aç. | MVIEW, VPORTS, -VPORTS | MVIEW |
+a: Pencerenin içine çift tıkla. Z, Enter, 0.2xp, Enter yaz (cm ile çizim, 1/50 ölçek). | ZOOM | ZOOM |
+a: Dışarı çift tıkla, pencereyi seç ve durum çubuğundaki kilide bas. | | |
+a: PSLTSCALE yazıp 0 gir, sonra REGENALL yaz; LTS değeri 5 olan akslar paftada da kesik-noktalı görünür. | | |
+a: Ctrl+P'ye bas, Plot area: Layout, Scale 1:1 seçip PDF'i kaydet. | PLOT | PLOT |
