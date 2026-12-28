@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="AutoCAD" ProductType="Application"
+  Name="AutoCAD Asistan" Description="AutoCAD icinde Turkce rehber paneli" AppVersion="1.3.1" Author="Efe"
+  ProductCode="{5E0C2C0B-3E0C-4C55-9E0B-2A7C2F3D8A11}" UpgradeCode="{B1B7E0B4-6B55-4E57-8A43-0C6A9D1F7E22}">
+  <CompanyDetails Name="Kisisel proje" />
+  <Components Description="AutoCAD 2027 icin">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R26.0" />
+    <ComponentEntry AppName="AutocadAsistan" Version="1.3.1" ModuleName="./Contents/AutocadAsistan.dll"
+      AppDescription="Turkce rehber paneli" LoadOnAutoCADStartup="True" />
+  </Components>
+</ApplicationPackage>
