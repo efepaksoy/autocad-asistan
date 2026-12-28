@@ -1,0 +1,19 @@
+﻿Bu klasör yalnızca eklentiyi geliştirmek isteyenler içindir; kullanmak için gerekmez.
+
+Gerekenler: .NET 10 SDK ve kurulu AutoCAD 2027.
+
+AutocadAsistan klasöründe:
+  dotnet build -c Release
+
+Çıkan AutocadAsistan.dll dosyasını AutocadAsistan.bundle\Contents içine kopyala,
+sonra KUR.bat dosyasını yeniden çalıştır.
+
+Komut açıklamaları Bilgi klasöründeki .txt dosyalarındadır. Her dosyanın başında
+biçimi yazar. Yeni soru ve açıklamaları oraya ekleyip yeniden derlemek yeter.
+
+Soru motorunu denemek için SoruTesti klasöründe:
+  dotnet run
+  dotnet run -- "çizgiyi kesmek istiyorum"
+
+Çeviri, donatı, çizim denetimi ve ders ölçüsü sınamaları:
+  dotnet run -- -b
