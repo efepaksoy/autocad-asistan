@@ -1,0 +1,214 @@
+AUTOCAD ASİSTAN - İLERLEME NOTLARI
+==================================
+
+26 Aralık 2026 - Sürüm 1.3.1
+----------------------------
+
+GERÇEK KULLANIM
+- 1.3 AutoCAD 2027'nin içine kuruldu ve çalıştı. Kayıt dosyasında
+  eklentiden kaynaklanan hata yoktu; iki eksik görüldü.
+
+YAPILANLAR
+- "iki nesneyi birbirine göre konumlarını ayarlamak" gibi sorular artık
+  ALIGN kartını açar.
+- UNDO komutunun sorusu ve altı seçeneği Türkçeye çevrildi.
+- "yazıları hizalamak" sorusu nesne hizalamaya gidiyordu; TEXTALIGN için
+  adım adım bir kart yazıldı.
+
+DENENENLER
+- 513 küçük sınamanın hepsi geçti. 364 soruluk sınamanın sonucu değişmedi.
+
+
+26 Aralık 2026 - Sürüm 1.3
+--------------------------
+
+EKSİKLER NASIL BULUNDU
+- 1.2'nin bütün kodu ve bilgi dosyaları baştan okundu, şüpheli yerler
+  çalıştırılarak denendi. 46 gerçek sorun çıktı; hepsi düzeltildi.
+- Bitmiş hali bir kez daha bağımsız incelendi; oradan çıkanlar da
+  düzeltildi.
+
+YENİ ÖZELLİKLER
+- Yerel yapay zekâ: Yanıt yetmezse bilgisayardaki Ollama'ya sorulur.
+  Dışarı bağlanmaz. Bilgi bankasında olmayan komut adlarını işaretler.
+  Yalnızca düğmeye basınca çalışır, ayarlardan kapatılabilir.
+- Üç yeni ders: Döşeme donatı planı, Kiriş açılımı, Merdiven kesiti.
+- Günün kısayolu ve Komutlar sekmesinde "Sık kullandıkların".
+- Denetim artık farklı yükseklikteki (Z) nesneleri, üst üste binen blok,
+  yay ve yazıları da bulur.
+- Yeni kart: Bir bloğu başka blokla değiştirmek.
+
+DÜZELTİLEN ÖNEMLİ HATALAR
+- KUR.bat, dosyalar kilitliyken eski sürümü yarım silip "Kurulum tamam"
+  diyordu. Artık önce yeni sürümü kopyalıyor; olmazsa eskisi yerinde
+  kalıyor ve nedeni yazıyor.
+- Denetim, paspayı kadar içeride biten donatıyı "birleşmiyor" sayıyordu;
+  farklı katmandaki çakışmaları da kopya sanıyordu.
+- Donatı okuyucu "4fi16", "2x4Ø16", mm ile yazılmış kesit ve birden çok
+  elemanlı yazıları yanlış okuyordu.
+- Dersler, Esc ile bitirilen LINE, COPY, OFFSET komutlarını saymıyordu.
+- Komut içinde ZOOM ya da PAN kullanınca panel dıştaki komutu unutuyordu.
+- Geri düğmesi sayfanın başına atıyordu; şimdi kalınan yere dönüyor.
+- Açık iki AutoCAD penceresi birbirinin ders ilerlemesini siliyordu.
+- LTSCALE, PSLTSCALE, ölçü ölçeği ve komut satırı anlatımlarındaki
+  yanlışlar düzeltildi.
+
+DENENENLER
+- AutoCAD 2027 kütüphanelerine karşı hatasız derlendi.
+- 504 küçük sınamanın hepsi geçti (1.2'de 225'ti).
+- Çizim okuma ve "Göster" ile yaklaşma, AutoCAD'in penceresiz çekirdeğinde
+  (accoreconsole) gerçek nesnelerle denendi: 16 denetim geçti.
+- Panel pencere benzetiminde iki temada açıldı; düğmeler, geri, ders
+  akışı ve gerçek modelle yapay zekâ denendi: 38 denetim geçti.
+  Yapay zekâ ilk yanıtı 13 saniyede, sonrakini 3 saniyede verdi.
+- 364 Türkçe soruda doğru yanıt 356'sında ilk sırada, 362'sinde ilk üçte.
+- KUR.bat sahte bir klasörde dört durumda denendi: temiz kurulum,
+  güncelleme, kilitli dosya, yarıda kalmış kurulum.
+
+HENÜZ GERÇEK AUTOCAD PENCERESİNDE DENENMEYENLER
+- Panelin AutoCAD içindeki hali: canlı çeviri, seçenek düğmeleri, ders
+  takibi, seçili yazıyı okuma, "Göster"den sonra klavyenin çizime geçmesi.
+- Yeni üç dersin adımları hesapla denetlendi, baştan sona elle çizilmedi.
+
+BİLİNEN SINIRLAR
+- Küçük yapay zekâ modelleri kendinden emin biçimde yanlış yanıt
+  verebilir. Yanıtı komutun kendi kartıyla karşılaştır.
+- Birimi mm görünen ama cm ile çizilen dosyalarda denetim, çok küçük
+  olmayan boşlukları kaçırabilir. INSUNITS doğruysa sorun olmaz.
+
+SIRADAKİ FİKİRLER
+- Denetimin bulduğu kolay hataları tek düğmeyle düzeltmek (OVERKILL,
+  FLATTEN), her seferinde onay alarak.
+- Yeni dersler: temel planı, perde kesiti.
+
+
+25 Aralık 2026 - Sürüm 1.2
+--------------------------
+
+EKSİKLER NASIL BULUNDU
+- 1.0'ın kayıt dosyasına bakıldı: hiç hata yoktu. Tanınmayan düğmelerin
+  çoğu Express Tools sekmesindendi. Hiç ders bitirilmemişti; dersler
+  yalnızca komutun bittiğine bakıyor, çizilenin doğru olup olmadığını
+  söylemiyordu.
+
+YAPILANLAR
+- Canlı çeviri: Komut çalışırken AutoCAD'in İngilizce sorusu üst bölümde
+  Türkçe görünür. Seçenekler (Undo, Radius, Copy...) Türkçe düğme olur.
+  Çevrilemeyen sorular sorun-kaydi.txt dosyasına yazılır.
+- "Çizimimi kontrol et": birleşmeyen köşe, yataya ya da düşeye çok yakın
+  ama eğri çizgi, üst üste binen nesne, elle değiştirilmiş ölçü, birim,
+  katman, Türkçe harf göstermeyen yazı tipi, kilitsiz pafta penceresi ve
+  kaydedilmemiş çizim. "Göster" hatanın yerine götürür.
+- Statik sekmesi: statik projeyi okumayı anlatan kartlar ve üç yeni ders:
+  Kalıp planı, Kolon kesiti, Tekil temel. Eski "Aks ve kolon yerleşimi"
+  dersinin yerini "Statik 1: Kalıp planı" aldı.
+- Donatı okuyucu: 8Ø16, Ø8/20/10, S101 30/60 10Ø16, C30/37, B420C, +3.00.
+  Alanı, metre ağırlığını ve kolonda donatı oranını hesaplar. Çizimde
+  böyle bir yazı seçince "ne demek?" düğmesi çıkar.
+- Dersler ölçüye bakar: 1200 yerine 1150 çizersen adımı geçmez, farkı
+  söyler. İstersen kutuyu kendin işaretleyip geçebilirsin.
+- Express Tools sekmesindeki düğmelerin açıklamaları eklendi. Şeritteki
+  637 düğmeden 636'sının açıklaması var.
+
+DENENENLER
+- AutoCAD 2027 kütüphanelerine karşı hatasız ve uyarısız derlendi.
+- Çeviri, donatı hesabı, çizim denetimi ve ders ölçüleri için 225 küçük
+  sınama yazıldı; hepsi geçti.
+- Panel Windows benzetiminde açıldı; yeni ekranların hepsi ve 582 kart
+  hatasız gösterildi. Şerit ve ipucu testi yeniden geçti.
+- 364 Türkçe soruda doğru yanıt 354'ünde ilk sırada, 361'inde ilk üçte.
+  Motor bu sorulara bakılarak ayarlandığı için gerçekte oran biraz düşer.
+- 50.000 nesnelik çizim verisinin denetimi yaklaşık 2 saniye sürdü.
+
+HENÜZ GERÇEK AUTOCAD İÇİNDE DENENMEYENLER
+- 1.2'nin AutoCAD'e bağlanan yeni parçaları: canlı çeviri, seçenek
+  düğmeleri, çizimi okuma, "Göster" ile yaklaşma, ders ölçüleri ve seçili
+  yazıyı okuma. Derlenmeleri tuttu ama AutoCAD içinde ilk kez sende
+  çalışacaklar.
+- 1.1'in yazım düzelticisi için de AutoCAD içinden kayıt gelmedi.
+
+BİLİNEN SINIRLAR
+- Bazı komutların nadir soruları çevrilmemiş olabilir; o zaman komutun
+  genel adımları görünür.
+- Denetim yalnızca Model alanındaki ilk 60.000 nesneye bakar, blokların
+  içine girmez. Taşıyıcı sistemin doğruluğunu denetlemez.
+- Statik bilgiler geneldir; ders notu ve yönetmelikle karşılaştır.
+
+
+25 Aralık 2026 - Sürüm 1.1
+--------------------------
+
+YAPILANLAR
+- Yazım düzeltici eklendi. Eksik, fazla, yer değiştirmiş ya da yan tuşa
+  basılmış harfleri, Türkçe harfsiz yazımı, sesli harfi düşmüş mesaj
+  dilini, bitişik ve ayrık yazılmış kelimeleri düzeltir.
+- İngilizce komutların okunduğu gibi yazılışlarını anlar: tirim, ofset,
+  leyır, mirör, filet. Türkçe çekilmiş hallerini de: ofsetlemek.
+- "Çizmek" ile "çizemiyorum" ayrı şeyler olarak anlaşılır.
+- Bir düzeltme yapınca "Şöyle anladım: ..." diye gösterir. Yanlışsa
+  "Yazdığım gibi ara" ile düzeltmeden aranır.
+- Bilmediği kelimeyi söyler. Komutu seçince o kelimeyi ve soruyu öğrenir.
+- Yanıt listesinden açılan kartta "Evet, hatırla" deyince aynı soruda
+  hep o kart ilk sırada gelir. Ayarlardan silinebilir.
+- Anlaşılmayan sorular "anlasilmayan-sorular.txt" dosyasında birikir.
+- Komut arama kutusu da yazım hatalarını düzeltir.
+
+ÖLÇÜMLER (doğru yanıtın ilk sırada çıkma oranı)
+                                     1.0      1.1
+  Doğru yazılmış soru               %97      %97
+  Bir kelimede bir harf hatası      %81      %94
+  Her kelimede bir harf hatası      %37      %92
+  Bir kelimede iki harf hatası      %77      %91
+  İki kelime bitişik                %62      %91
+  Mesaj dili, sesli harf düşmüş     %32      %93
+  Bozuk sorular, eldeki 232 soru rastgele bozularak üretildi.
+  Elle yazılan 71 yeni ve hatalı soruda ilk deneme: ilk sırada 65, ilk
+  üçte 68.
+
+BİLİNEN SINIRLAR
+- Çok az kullanılan bazı gerçek kelimeleri çizim kelimesine benzetip
+  yanlış düzeltebilir. Bu durumda "Yazdığım gibi ara" kullanılır.
+
+Kelime listesi: wordfreq (Robyn Speer), veri lisansı CC BY-SA 4.0.
+
+
+25 Aralık 2026 - Sürüm 1.0
+--------------------------
+
+YAPILANLAR
+- AutoCAD 2027'nin (R26.0) içinde, sağa sola yapışan bir panel yapıldı.
+  Ayrı bir program değil; AutoCAD açılınca kendiliğinden yükleniyor.
+- Üzerinde bekleme açıklamaları: AutoCAD'in arayüz dosyasından şeritteki
+  589 düğme çıkarıldı, 588'i için Türkçe açıklama var. Eksik olan yalnızca
+  dokunmatik ekran düğmesi. Durum çubuğundaki düğmeler de tanınıyor.
+- Soru çubuğu: Türkçe ekleri, yazım hatalarını ve Türkçe harfsiz yazımı
+  anlayan çevrimdışı bir arama motoru yazıldı. Seçili nesnenin türünü de
+  dikkate alıyor.
+- Bilgi bankası: 123 komut için adım adım anlatım, 288 komut için kısa
+  açıklama, 47 arayüz öğesi, 37 konu ve sorun çözümü (aks, kolon, kiriş
+  kesiti, donatı, ölçekli pafta, kayıp şerit gibi).
+- Beş ders: İlk adımlar, Basit oda planı, Aks ve kolon yerleşimi, Kiriş
+  kesiti ve donatı, Paftaya yerleştir ve PDF al.
+- "Komutu başlat" ve "Şeritte göster" düğmeleri, seçime göre öneriler,
+  AutoCAD'in koyu ve açık temasına uyum, ayarlar menüsü.
+- Kurulum (KUR.bat) ve kaldırma (KALDIR.bat) dosyaları.
+
+DENENENLER
+- Eklenti, bu bilgisayardaki AutoCAD 2027 kütüphanelerine karşı hatasız
+  ve uyarısız derlendi.
+- 247 Türkçe soruyla denendi: 239'unda doğru yanıt ilk sırada,
+  244'ünde ilk üçte. Motor bu sorulara bakılarak ayarlandığı için
+  gerçek kullanımda oran biraz daha düşük olacaktır.
+  Hiç görmediği soruların ilk denemesi: ilk sırada %80, ilk üçte %95-98.
+- Panel bir Windows benzetiminde açıldı; bütün kartlar hatasız gösterildi,
+  düğmeler ve ders takibi çalıştı.
+- Düğme tanıma, AutoCAD'in kendi şerit ve ipucu kütüphanesiyle denendi.
+
+GERÇEK KULLANIM
+- 1.0 sürümü AutoCAD 2027'nin içinde kullanıldı ve beğenildi.
+
+BİLİNEN SINIRLAR
+- Bilgi bankasında olmayan sorulara yanıt veremez.
+- Panel başlıkları içindeki gizli bölümlerde duran düğmeleri çerçeveyle
+  işaretleyemez; yerini yazıyla söyler.
+- Yalnızca AutoCAD 2027 ve sonrası içindir.

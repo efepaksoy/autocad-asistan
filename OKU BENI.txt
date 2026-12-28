@@ -1,0 +1,70 @@
+AUTOCAD ASİSTAN 1.3
+AutoCAD 2027'nin içinde açılan Türkçe rehber paneli
+
+KURULUM (güncellerken de aynı adımlar; ayarların ve ders ilerlemen kalır)
+1. AutoCAD açıksa kapat.
+2. KUR.bat dosyasına çift tıkla.
+   Windows "bilgisayarınızı korudu" derse: Ek bilgi > Yine de çalıştır.
+3. AutoCAD'i aç, yeni bir çizim başlat. Panel sağda açılır.
+   AutoCAD güvenlik uyarısı gösterirse "Always Load" seç.
+
+Panel kapandıysa: komut satırına ASISTAN yaz ya da şeritteki
+Asistan sekmesindeki düğmeye bas.
+
+NASIL KULLANILIR
+- Üst bölüm: Şeritte ya da alttaki durum çubuğunda bir düğmenin üzerinde
+  bekle; ne işe yaradığı burada yazar. Aynı açıklama AutoCAD'in kendi
+  ipucu kutusuna da eklenir.
+- Komut çalışırken: AutoCAD'in komut satırında sorduğu soru üst bölümde
+  Türkçe yazar. Seçenekler düğme olarak çıkar; tıklayınca o harf gönderilir.
+- Alttaki soru çubuğu: Ne yapmak istediğini kendi cümlenle yaz.
+  "bu line ı kesmek istiyorum", "seçili nesneyi orantılamak istiyorum" gibi.
+  Yazım hatası sorun değil: "cizgyi ksmek istyorm" da anlaşılır.
+- Şöyle anladım: Yazımını düzelttiyse burada gösterir. Yanlış anladıysa
+  "Yazdığım gibi ara" de.
+- Bilmediği kelime: Altında çıkan kutudan aradığın komutu seç; o kelimeyi
+  öğrenir. Yanıt listesinden açtığın kartta "Evet, hatırla" da aynı işi yapar.
+- Komutu başlat: Komutu senin yerine çalıştırır.
+- Şeritte göster: Düğmenin sekmesini açar ve çevresine mavi çerçeve çizer.
+- Nesne seçince soru çubuğunun üstünde o nesneyle yapılabilecekler çıkar.
+- Çizimimi kontrol et (Sor sekmesinde): Birleşmeyen köşeleri, hafif eğri
+  çizgileri, üst üste binen nesneleri, elle yazılmış ölçüleri ve benzeri
+  hataları arar. "Göster" hatanın yerine yaklaşır. Hiçbir şeyi değiştirmez.
+- Günün kısayolu (Sor sekmesinde): Çok kullandığın bir komutun kısayolunu
+  günde bir kez gösterir. "Bunu biliyorum" dersen o komut bir daha çıkmaz.
+- Yerel yapay zekâya sor: Yanıt işine yaramadıysa bilgisayarındaki
+  Ollama'ya sorar. Düğme yalnızca Ollama kuruluysa çıkar.
+- Donatı ve eleman yazıları: 8Ø16, Ø8/20/10, S101 30/60 10Ø16, K101 25/50,
+  C30/37, +3.00 gibi yazıları soru çubuğuna yaz ya da çizimde seç; ne
+  demek olduğunu, donatının alanını ve ağırlığını gösterir.
+- Statik sekmesi: Statik projeyi okumayı anlatan kartlar ve yedi çizim dersi.
+- Komutlar sekmesi: Bütün komutlar, konulara göre.
+- Arayüz sekmesi: Ekranda ne nerede; sık yaşanan sorunların çözümü.
+- Dersler sekmesi: On uygulamalı ders. Çizdiğin nesnenin ölçüsüne bakar;
+  doğruysa adımı işaretler, yanlışsa neyin farklı olduğunu söyler.
+- Üç nokta (...): Ayarlar.
+
+BİLMEN GEREKENLER
+- İnternet, hesap ve ücret gerektirmez. Hiçbir bilgi dışarı gönderilmez.
+- Yanıtlar hazır bilgi bankasından gelir; bilmediği soruda bilmediğini
+  söyler.
+- Yapay zekâ isteğe bağlıdır ve yalnızca bu bilgisayardaki Ollama ile
+  konuşur. Yanlış yanıt verebilir; bu yüzden yanıtın altında komutların
+  kendi kartları çıkar. İlk soruda modelin yüklenmesi bir iki dakika
+  sürebilir. İstemezsen üç nokta menüsünden kapat.
+- Hangi komutu kaç kez kullandığın yalnızca kendi ayar dosyanda sayılır.
+- Çizimini kendiliğinden değiştirmez. Komut yalnızca sen "Komutu başlat"
+  düğmesine basınca çalışır.
+
+- Statik bilgiler geneldir. Numaralama ve gösterim projeden projeye değişir;
+  ders notun, yönetmelik ve projenin kendi notları esastır.
+- Çizim denetimi çizim hatalarını arar; projenin taşıyıcı olarak doğru
+  olduğunu göstermez.
+
+SORUN OLURSA
+Paneldeki üç nokta > "Kayıt klasörünü aç". Oradaki sorun-kaydi.txt ve
+anlasilmayan-sorular.txt dosyalarını Claude'a gönder. Dosyalar şurada durur:
+%APPDATA%\ClaudeAutocadAsistan
+
+KALDIRMAK İÇİN
+AutoCAD'i kapat, KALDIR.bat dosyasına çift tıkla.
